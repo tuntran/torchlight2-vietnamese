@@ -67,15 +67,15 @@ Adventurer Trousers,Quần dài nhà thám hiểm
 Aenigma,Bí ẩn (Aenigma)
 Air-Cooled Battle Rifle,Súng trường chiến đấu làm mát bằng khí
 Albino Halibut,Cá bơn bạch tạng
-Alchemical  Plates,Giáp tấm giả kim
-Alchemical Belt,Thắt lưng giả kim
-Alchemical Boots,Giày giả kim
-Alchemical Chestpiece,Áo giáp giả kim
-Alchemical Gloves,Găng tay giả kim
-Alchemical Helm,Mũ trụ giả kim
-Alchemical Pants,Quần giả kim
-Alchemical Signet,Nhẫn ấn giả kim
-Alchemical Token,Tín vật giả kim
+Alchemical  Plates,Giáp tấm giả kim (Alchemical  Plates)
+Alchemical Belt,Thắt lưng giả kim (Alchemical Belt)
+Alchemical Boots,Giày giả kim (Alchemical Boots)
+Alchemical Chestpiece,Áo giáp giả kim (Alchemical Chestpiece)
+Alchemical Gloves,Găng tay giả kim (Alchemical Gloves)
+Alchemical Helm,Mũ trụ giả kim (Alchemical Helm)
+Alchemical Pants,Quần giả kim (Alchemical Pants)
+Alchemical Signet,Nhẫn ấn giả kim (Alchemical Signet)
+Alchemical Token,Tín vật giả kim (Alchemical Token)
 Alchemist Armor,Giáp nhà giả kim (Alchemist Armor)
 Alchemist Pistol,Súng lục nhà giả kim
 Alchemist Ring of Blood,Nhẫn máu nhà giả kim (Alchemist Ring of Blood)
@@ -131,14 +131,14 @@ Argonaut Ring,Nhẫn Argonaut (Argonaut Ring)
 Argonaut Shoulders,Giáp vai Argonaut (Argonaut Shoulders)
 Ariki'ku'tara kon,Ariki'ku'tara kon
 Aristocrat,Quý tộc (Aristocrat)
-Aristocrat Armor,Giáp quý tộc
-Aristocrat Belt,Thắt lưng quý tộc
-Aristocrat Boots,Giày quý tộc
-Aristocrat Gloves,Găng tay quý tộc
-Aristocrat Helm,Mũ trụ quý tộc
-Aristocrat Mantle,Áo choàng vai quý tộc
-Aristocrat Pants,Quần quý tộc
-Aristocrat Ring,Nhẫn quý tộc
+Aristocrat Armor,Giáp quý tộc (Aristocrat Armor)
+Aristocrat Belt,Thắt lưng quý tộc (Aristocrat Belt)
+Aristocrat Boots,Giày quý tộc (Aristocrat Boots)
+Aristocrat Gloves,Găng tay quý tộc (Aristocrat Gloves)
+Aristocrat Helm,Mũ trụ quý tộc (Aristocrat Helm)
+Aristocrat Mantle,Áo choàng vai quý tộc (Aristocrat Mantle)
+Aristocrat Pants,Quần quý tộc (Aristocrat Pants)
+Aristocrat Ring,Nhẫn quý tộc (Aristocrat Ring)
 Armada Cannon,Đại bác hạm đội
 Arming-Sword ,Kiếm tùy thân
 Armor Potion,Bình giáp
@@ -184,15 +184,15 @@ Badger Fish,Cá lửng
 Badgerclaw,Vuốt lửng
 Badgermask,Mặt nạ lửng (Badgermask)
 Badlands,Vùng đất hoang (Badlands)
-Badlands Amulet,Bùa hộ mệnh vùng đất hoang
-Badlands Armor,Giáp vùng đất hoang
-Badlands Belt,Thắt lưng vùng đất hoang
-Badlands Gloves,Găng tay vùng đất hoang
-Badlands Helmet,Mũ giáp vùng đất hoang
-Badlands Pants,Quần vùng đất hoang
-Badlands Ring,Nhẫn vùng đất hoang
-Badlands Sandals,Dép quai vùng đất hoang
-Badlands Shoulders,Giáp vai vùng đất hoang
+Badlands Amulet,Bùa hộ mệnh vùng đất hoang (Badlands Amulet)
+Badlands Armor,Giáp vùng đất hoang (Badlands Armor)
+Badlands Belt,Thắt lưng vùng đất hoang (Badlands Belt)
+Badlands Gloves,Găng tay vùng đất hoang (Badlands Gloves)
+Badlands Helmet,Mũ giáp vùng đất hoang (Badlands Helmet)
+Badlands Pants,Quần vùng đất hoang (Badlands Pants)
+Badlands Ring,Nhẫn vùng đất hoang (Badlands Ring)
+Badlands Sandals,Dép quai vùng đất hoang (Badlands Sandals)
+Badlands Shoulders,Giáp vai vùng đất hoang (Badlands Shoulders)
 Baldrick of Turnipz,Đai đeo của Turnipz (Baldrick of Turnipz)
 Bale Amulet,Bùa hộ mệnh tai ương (Bale Amulet)
 Bale Belt,Thắt lưng tai ương (Bale Belt)
@@ -340,9 +340,9 @@ Blood Ember Shard,Mảnh Ember máu
 Blood Ember Speck,Hạt Ember máu
 Blood Feast,Tiệc máu (Blood Feast)
 Blood Leather,Da máu (Blood Leather)
-Blood Leather Belt,Thắt lưng da máu
-Blood Leather Boots,Giày da máu
-Blood Leather Gloves,Găng tay da máu
+Blood Leather Belt,Thắt lưng da máu (Blood Leather Belt)
+Blood Leather Boots,Giày da máu (Blood Leather Boots)
+Blood Leather Gloves,Găng tay da máu (Blood Leather Gloves)
 Bloodbath,Tắm máu (Bloodbath)
 Bloodbath Bib,Yếm tắm máu (Bloodbath Bib)
 Bloodbath Kama,Liềm tắm máu (Bloodbath Kama)
@@ -351,15 +351,15 @@ Bloodcurdle,Máu đông (Bloodcurdle)
 Bloodletter,Kẻ trích máu (Bloodletter)
 Bloodstained Message,Thông điệp đẫm máu
 Bloodsteam,Hơi máu (Bloodsteam)
-Bloodsteam Amulet,Bùa hộ mệnh hơi máu
-Bloodsteam Belt,Thắt lưng hơi máu
-Bloodsteam Breastplate,Giáp ngực hơi máu
-Bloodsteam Burgonet,Mũ trụ hơi máu
-Bloodsteam Gauntlets,Găng giáp hơi máu
-Bloodsteam Pauldrons,Giáp vai hơi máu
-Bloodsteam Poleyns,Giáp gối hơi máu
-Bloodsteam Ring,Nhẫn hơi máu
-Bloodsteam Sabatons,Giày giáp hơi máu
+Bloodsteam Amulet,Bùa hộ mệnh hơi máu (Bloodsteam Amulet)
+Bloodsteam Belt,Thắt lưng hơi máu (Bloodsteam Belt)
+Bloodsteam Breastplate,Giáp ngực hơi máu (Bloodsteam Breastplate)
+Bloodsteam Burgonet,Mũ trụ hơi máu (Bloodsteam Burgonet)
+Bloodsteam Gauntlets,Găng giáp hơi máu (Bloodsteam Gauntlets)
+Bloodsteam Pauldrons,Giáp vai hơi máu (Bloodsteam Pauldrons)
+Bloodsteam Poleyns,Giáp gối hơi máu (Bloodsteam Poleyns)
+Bloodsteam Ring,Nhẫn hơi máu (Bloodsteam Ring)
+Bloodsteam Sabatons,Giày giáp hơi máu (Bloodsteam Sabatons)
 Bloodsucker,Kẻ hút máu (Bloodsucker)
 Bloody Boneyard Map (L105),Bản đồ Bloody Boneyard (L105)
 Bloody Crypt Map (L86-95),Bản đồ Bloody Crypt (L86-95)
@@ -571,15 +571,15 @@ Celestial Ring,Nhẫn thiên giới (Celestial Ring)
 Celestial Shoulders,Giáp vai thiên giới (Celestial Shoulders)
 Celh Skull,Đầu lâu Celh (Celh Skull)
 Ceremonial Brand,Kiếm lửa nghi lễ
-Ceremonial Ezrohir Belt,Thắt lưng nghi lễ Ezrohir
-Ceremonial Ezrohir Boots,Giày nghi lễ Ezrohir
-Ceremonial Ezrohir Chestpiece,Áo giáp nghi lễ Ezrohir
-Ceremonial Ezrohir Gauntlets,Găng giáp nghi lễ Ezrohir
-Ceremonial Ezrohir Helm,Mũ trụ nghi lễ Ezrohir
-Ceremonial Ezrohir Pants,Quần nghi lễ Ezrohir
-Ceremonial Ezrohir Plates,Giáp tấm nghi lễ Ezrohir
-Ceremonial Ezrohir Signet,Nhẫn ấn nghi lễ Ezrohir
-Ceremonial Ezrohir Token,Tín vật nghi lễ Ezrohir
+Ceremonial Ezrohir Belt,Thắt lưng nghi lễ Ezrohir (Ceremonial Ezrohir Belt)
+Ceremonial Ezrohir Boots,Giày nghi lễ Ezrohir (Ceremonial Ezrohir Boots)
+Ceremonial Ezrohir Chestpiece,Áo giáp nghi lễ Ezrohir (Ceremonial Ezrohir Chestpiece)
+Ceremonial Ezrohir Gauntlets,Găng giáp nghi lễ Ezrohir (Ceremonial Ezrohir Gauntlets)
+Ceremonial Ezrohir Helm,Mũ trụ nghi lễ Ezrohir (Ceremonial Ezrohir Helm)
+Ceremonial Ezrohir Pants,Quần nghi lễ Ezrohir (Ceremonial Ezrohir Pants)
+Ceremonial Ezrohir Plates,Giáp tấm nghi lễ Ezrohir (Ceremonial Ezrohir Plates)
+Ceremonial Ezrohir Signet,Nhẫn ấn nghi lễ Ezrohir (Ceremonial Ezrohir Signet)
+Ceremonial Ezrohir Token,Tín vật nghi lễ Ezrohir (Ceremonial Ezrohir Token)
 Ceremonial Fauchard,Đao cán dài nghi lễ
 Ceremonial Greataxe,Rìu lớn nghi lễ
 Ceremonial Mace,Chùy nghi lễ
@@ -678,15 +678,15 @@ Cloth Skullcap,Mũ chỏm vải
 Cloth Slippers,Dép vải
 Cloth Vest,Áo gi-lê vải
 Clovenhoof,Móng Chẻ (Clovenhoof)
-Clovenhoof Cord,Dây móng chẻ
-Clovenhoof Fetish,Bùa ngải móng chẻ
-Clovenhoof Gloves,Găng tay móng chẻ
-Clovenhoof Helm,Mũ trụ móng chẻ
-Clovenhoof Loop,Vòng móng chẻ
-Clovenhoof Mantle,Áo choàng vai móng chẻ
-Clovenhoof Pants,Quần móng chẻ
-Clovenhoof Sandals,Dép quai móng chẻ
-Clovenhoof Vest,Áo gi-lê móng chẻ
+Clovenhoof Cord,Dây móng chẻ (Clovenhoof Cord)
+Clovenhoof Fetish,Bùa ngải móng chẻ (Clovenhoof Fetish)
+Clovenhoof Gloves,Găng tay móng chẻ (Clovenhoof Gloves)
+Clovenhoof Helm,Mũ trụ móng chẻ (Clovenhoof Helm)
+Clovenhoof Loop,Vòng móng chẻ (Clovenhoof Loop)
+Clovenhoof Mantle,Áo choàng vai móng chẻ (Clovenhoof Mantle)
+Clovenhoof Pants,Quần móng chẻ (Clovenhoof Pants)
+Clovenhoof Sandals,Dép quai móng chẻ (Clovenhoof Sandals)
+Clovenhoof Vest,Áo gi-lê móng chẻ (Clovenhoof Vest)
 Clover Axe,Rìu cỏ ba lá
 Club,Gậy
 Club Hammer,Búa gậy
@@ -922,15 +922,15 @@ Dragoncoil,Cuộn Rồng (Dragoncoil)
 Dragondoom,Rồng Diệt Vong (Dragondoom)
 Dragonfang Skewer,Xiên Nanh Rồng (Dragonfang Skewer)
 Dragonrift,Khe Nứt Rồng (Dragonrift)
-Dragonrift Amulet,Bùa hộ mệnh khe nứt rồng
-Dragonrift Aventail,Giáp lưới cổ khe nứt rồng
-Dragonrift Belt,Thắt lưng khe nứt rồng
-Dragonrift Cataphract,Giáp kỵ binh khe nứt rồng
-Dragonrift Cervelliere,Mũ chỏm sắt khe nứt rồng
-Dragonrift Gauntlets,Găng giáp khe nứt rồng
-Dragonrift Poleyns,Giáp gối khe nứt rồng
-Dragonrift Ring,Nhẫn khe nứt rồng
-Dragonrift Sabatons,Giày giáp khe nứt rồng
+Dragonrift Amulet,Bùa hộ mệnh khe nứt rồng (Dragonrift Amulet)
+Dragonrift Aventail,Giáp lưới cổ khe nứt rồng (Dragonrift Aventail)
+Dragonrift Belt,Thắt lưng khe nứt rồng (Dragonrift Belt)
+Dragonrift Cataphract,Giáp kỵ binh khe nứt rồng (Dragonrift Cataphract)
+Dragonrift Cervelliere,Mũ chỏm sắt khe nứt rồng (Dragonrift Cervelliere)
+Dragonrift Gauntlets,Găng giáp khe nứt rồng (Dragonrift Gauntlets)
+Dragonrift Poleyns,Giáp gối khe nứt rồng (Dragonrift Poleyns)
+Dragonrift Ring,Nhẫn khe nứt rồng (Dragonrift Ring)
+Dragonrift Sabatons,Giày giáp khe nứt rồng (Dragonrift Sabatons)
 Dragonsbane,Khắc Tinh Của Rồng (Dragonsbane)
 Dragonskull's Balance,Thăng Bằng Sọ Rồng (Dragonskull's Balance)
 Dragoon Pistol,Súng lục kỵ binh rồng
@@ -948,15 +948,15 @@ Dungeon Key,Chìa khóa hầm ngục
 Dwarf Pulley Bow,Cung ròng rọc người lùn
 Dwarfbreaker,Kẻ Phá Người Lùn (Dwarfbreaker)
 Dwarfking,Vua Người Lùn (Dwarfking)
-Dwarfking Amulet,Bùa hộ mệnh vua người lùn
-Dwarfking Boots,Giày vua người lùn
-Dwarfking Chest,Rương vua người lùn
-Dwarfking Gauntlets,Găng giáp vua người lùn
-Dwarfking Girdle,Đai lưng vua người lùn
-Dwarfking Helmet,Mũ giáp vua người lùn
-Dwarfking Pants,Quần vua người lùn
-Dwarfking Ring,Nhẫn vua người lùn
-Dwarfking Shoulders,Giáp vai vua người lùn
+Dwarfking Amulet,Bùa hộ mệnh vua người lùn (Dwarfking Amulet)
+Dwarfking Boots,Giày vua người lùn (Dwarfking Boots)
+Dwarfking Chest,Rương vua người lùn (Dwarfking Chest)
+Dwarfking Gauntlets,Găng giáp vua người lùn (Dwarfking Gauntlets)
+Dwarfking Girdle,Đai lưng vua người lùn (Dwarfking Girdle)
+Dwarfking Helmet,Mũ giáp vua người lùn (Dwarfking Helmet)
+Dwarfking Pants,Quần vua người lùn (Dwarfking Pants)
+Dwarfking Ring,Nhẫn vua người lùn (Dwarfking Ring)
+Dwarfking Shoulders,Giáp vai vua người lùn (Dwarfking Shoulders)
 Dwarfsbane,Khắc Tinh Người Lùn (Dwarfsbane)
 Dwarven Armor,Giáp người lùn
 Dwarven Bane-Axe,Rìu khắc tinh người lùn
@@ -1118,15 +1118,15 @@ Exile Arm-Guards,Giáp tay lưu đày (Exile Arm-Guards)
 Exile Armor,Giáp lưu đày (Exile Armor)
 Exile Bracers,Hộ uyển lưu đày (Exile Bracers)
 Exorcist,Kẻ Trừ Tà (Exorcist)
-Exorcist Amulet,Bùa hộ mệnh trừ tà
-Exorcist Armor,Giáp trừ tà
-Exorcist Belt,Thắt lưng trừ tà
-Exorcist Boots,Giày trừ tà
-Exorcist Gloves,Găng tay trừ tà
-Exorcist Helm,Mũ trụ trừ tà
-Exorcist Mantle,Áo choàng vai trừ tà
-Exorcist Pants,Quần trừ tà
-Exorcist Ring,Nhẫn trừ tà
+Exorcist Amulet,Bùa hộ mệnh trừ tà (Exorcist Amulet)
+Exorcist Armor,Giáp trừ tà (Exorcist Armor)
+Exorcist Belt,Thắt lưng trừ tà (Exorcist Belt)
+Exorcist Boots,Giày trừ tà (Exorcist Boots)
+Exorcist Gloves,Găng tay trừ tà (Exorcist Gloves)
+Exorcist Helm,Mũ trụ trừ tà (Exorcist Helm)
+Exorcist Mantle,Áo choàng vai trừ tà (Exorcist Mantle)
+Exorcist Pants,Quần trừ tà (Exorcist Pants)
+Exorcist Ring,Nhẫn trừ tà (Exorcist Ring)
 Experimental Chainsword,Kiếm xích thử nghiệm (Experimental Chainsword)
 Explorer Armor,Giáp nhà thám hiểm
 Explorer Belt,Thắt lưng nhà thám hiểm
@@ -1184,8 +1184,8 @@ Ezrohir Winchbow,Nỏ tời Ezrohir
 Fael's Heart,Trái tim của Fael
 Falchion,Đao Falchion
 Falcon,Chim Ưng (Falcon)
-Falcon's Grasp,Cái nắm của chim ưng
-Falcon's Reach,Tầm với của chim ưng
+Falcon's Grasp,Cái nắm của chim ưng (Falcon's Grasp)
+Falcon's Reach,Tầm với của chim ưng (Falcon's Reach)
 Falconet,Pháo nhỏ
 Fang Rod,Gậy phép nanh
 Farmer's Greatclub,Đại chùy của nông dân
@@ -1310,15 +1310,15 @@ Formal Brigandine,Giáp vảy trang trọng
 Formal Epaulettes,Cầu vai trang trọng
 Formal Gaiters,Xà cạp trang trọng
 Formal Gauntlets,Găng giáp trang trọng
-Formal Regent Amulet,Bùa hộ mệnh Regent trang trọng
-Formal Regent Crown,Vương miện Regent trang trọng
-Formal Regent Gloves,Găng tay Regent trang trọng
-Formal Regent Mantle,Áo choàng vai Regent trang trọng
-Formal Regent Pants,Quần Regent trang trọng
-Formal Regent Sash,Đai lưng Regent trang trọng
-Formal Regent Shoes,Giày Regent trang trọng
-Formal Regent Signet,Nhẫn ấn Regent trang trọng
-Formal Regent Vest,Áo gi-lê Regent trang trọng
+Formal Regent Amulet,Bùa hộ mệnh Regent trang trọng (Formal Regent Amulet)
+Formal Regent Crown,Vương miện Regent trang trọng (Formal Regent Crown)
+Formal Regent Gloves,Găng tay Regent trang trọng (Formal Regent Gloves)
+Formal Regent Mantle,Áo choàng vai Regent trang trọng (Formal Regent Mantle)
+Formal Regent Pants,Quần Regent trang trọng (Formal Regent Pants)
+Formal Regent Sash,Đai lưng Regent trang trọng (Formal Regent Sash)
+Formal Regent Shoes,Giày Regent trang trọng (Formal Regent Shoes)
+Formal Regent Signet,Nhẫn ấn Regent trang trọng (Formal Regent Signet)
+Formal Regent Vest,Áo gi-lê Regent trang trọng (Formal Regent Vest)
 Formal Trousers,Quần dài trang trọng
 Formal Voulge,Thương lưỡi rộng trang trọng
 Forsaken Vessel,Bình bị ruồng bỏ
@@ -1390,17 +1390,17 @@ Gearspring Girdle,Đai lưng lò xo bánh răng (Gearspring Girdle)
 Gearspring Ring,Nhẫn lò xo bánh răng (Gearspring Ring)
 Gem-Studded Collar,Vòng cổ nạm ngọc
 Gem-Studded Wand,Đũa phép nạm ngọc
-General Grell's Command,Mệnh lệnh của General Grell
+General Grell's Command,Mệnh lệnh của General Grell (General Grell's Command)
 General Grell's Doomhelm,Mũ diệt vong của General Grell
 General Grell's Headpiece,Mũ của General Grell
 General Grell's Hornhelm,Mũ sừng của General Grell
 Geodetic Ring,Nhẫn trắc địa (Geodetic Ring)
 Ghastly,Ghê Rợn (Ghastly)
-Ghastly Boots,Giày ghê rợn
+Ghastly Boots,Giày ghê rợn (Ghastly Boots)
 Ghastly Crypt Map (L56-65),Bản đồ Ghastly Crypt (L56-65)
-Ghastly Gloves,Găng tay ghê rợn
+Ghastly Gloves,Găng tay ghê rợn (Ghastly Gloves)
 Ghastly Mortuary Map (L66-75),Bản đồ Ghastly Mortuary (L66-75)
-Ghastly Shoulders,Giáp vai ghê rợn
+Ghastly Shoulders,Giáp vai ghê rợn (Ghastly Shoulders)
 Ghastly Vault Map (L48-55),Bản đồ Ghastly Vault (L48-55)
 Ghostband,Vòng Ma (Ghostband)
 Ghostfang,Nanh Ma (Ghostfang)
@@ -1493,28 +1493,28 @@ Grand Architect Tunic,Áo chẽn đại kiến trúc sư (Grand Architect Tunic)
 Grand Health Potion,Bình máu lớn
 Grand Mana Potion,Bình mana lớn
 Grand Rejuvenation Potion,Bình hồi phục lớn
-Grand Wazir Amulet,Bùa hộ mệnh đại Wazir
-Grand Wazir Armor,Giáp đại Wazir
-Grand Wazir Belt,Thắt lưng đại Wazir
-Grand Wazir Boots,Giày đại Wazir
-Grand Wazir Drape,Khăn choàng đại Wazir
-Grand Wazir Gloves,Găng tay đại Wazir
-Grand Wazir Helm,Mũ trụ đại Wazir
-Grand Wazir Pants,Quần đại Wazir
-Grand Wazir Ring,Nhẫn đại Wazir
+Grand Wazir Amulet,Bùa hộ mệnh đại Wazir (Grand Wazir Amulet)
+Grand Wazir Armor,Giáp đại Wazir (Grand Wazir Armor)
+Grand Wazir Belt,Thắt lưng đại Wazir (Grand Wazir Belt)
+Grand Wazir Boots,Giày đại Wazir (Grand Wazir Boots)
+Grand Wazir Drape,Khăn choàng đại Wazir (Grand Wazir Drape)
+Grand Wazir Gloves,Găng tay đại Wazir (Grand Wazir Gloves)
+Grand Wazir Helm,Mũ trụ đại Wazir (Grand Wazir Helm)
+Grand Wazir Pants,Quần đại Wazir (Grand Wazir Pants)
+Grand Wazir Ring,Nhẫn đại Wazir (Grand Wazir Ring)
 Grandaxe,Đại rìu
 Grandstanders,Kẻ Thích Phô Trương (Grandstanders)
-Granite Armor,Giáp đá hoa cương
-Granite Belt,Thắt lưng đá hoa cương
-Granite Boots,Giày đá hoa cương
+Granite Armor,Giáp đá hoa cương (Granite Armor)
+Granite Belt,Thắt lưng đá hoa cương (Granite Belt)
+Granite Boots,Giày đá hoa cương (Granite Boots)
 Granite Cleaver,Dao phay đá hoa cương
-Granite Gloves,Găng tay đá hoa cương
-Granite Helm,Mũ trụ đá hoa cương
-Granite Mantle,Áo choàng vai đá hoa cương
-Granite Pants,Quần đá hoa cương
-Granite Ring,Nhẫn đá hoa cương
+Granite Gloves,Găng tay đá hoa cương (Granite Gloves)
+Granite Helm,Mũ trụ đá hoa cương (Granite Helm)
+Granite Mantle,Áo choàng vai đá hoa cương (Granite Mantle)
+Granite Pants,Quần đá hoa cương (Granite Pants)
+Granite Ring,Nhẫn đá hoa cương (Granite Ring)
 Granite Sledge,Búa tạ đá hoa cương
-Granite Talisman,Bùa hộ thân đá hoa cương
+Granite Talisman,Bùa hộ thân đá hoa cương (Granite Talisman)
 Grapilio Skull,Đầu lâu Grapilio (Grapilio Skull)
 Grasp's Adjunct,Trợ Thủ Của Bàn Tay (Grasp's Adjunct)
 Graveyard Maul,Búa tạ nghĩa địa
@@ -1542,14 +1542,14 @@ Green Shard Ring,Nhẫn mảnh xanh lá
 Green Vanquisher Amulet,Bùa hộ mệnh kẻ chinh phục xanh lá
 Green Vanquisher Ring,Nhẫn kẻ chinh phục xanh lá
 Grell's Arsenal,Kho Vũ Khí của Grell (Grell's Arsenal)
-Grell's Left Fist,Nắm đấm trái của Grell
-Grell's Missing Sidearm,Súng lục thất lạc của Grell
-Grell's Personal Signet,Nhẫn ấn riêng của Grell
-Grell's Right Fist,Nắm đấm phải của Grell
-Grell's Shocking Reach,Tầm với sốc của Grell
-Grell's Stone Maul,Búa tạ đá của Grell
-Grell's Toxic Reach,Tầm với độc của Grell
-Grell's Trusty Sidearm,Súng lục tin cậy của Grell
+Grell's Left Fist,Nắm đấm trái của Grell (Grell's Left Fist)
+Grell's Missing Sidearm,Súng lục thất lạc của Grell (Grell's Missing Sidearm)
+Grell's Personal Signet,Nhẫn ấn riêng của Grell (Grell's Personal Signet)
+Grell's Right Fist,Nắm đấm phải của Grell (Grell's Right Fist)
+Grell's Shocking Reach,Tầm với sốc của Grell (Grell's Shocking Reach)
+Grell's Stone Maul,Búa tạ đá của Grell (Grell's Stone Maul)
+Grell's Toxic Reach,Tầm với độc của Grell (Grell's Toxic Reach)
+Grell's Trusty Sidearm,Súng lục tin cậy của Grell (Grell's Trusty Sidearm)
 Grim Flayer,Kẻ Lột Da U Ám (Grim Flayer)
 Grimbone Wand,Đũa phép xương u ám (Grimbone Wand)
 Grimoire of Death,Ma thư tử thần
@@ -1561,9 +1561,9 @@ Grimy Work-Tunic,Áo lao động lấm lem (Grimy Work-Tunic)
 Grom's Fireblade,Kiếm lửa của Grom
 Gruefish,Cá Grue
 Grundig's Bastion,Pháo Đài của Grundig (Grundig's Bastion)
-Grundig's Chestplate,Giáp ngực của Grundig
-Grundig's Pants,Quần của Grundig
-Grundig's Roundshield,Khiên tròn của Grundig
+Grundig's Chestplate,Giáp ngực của Grundig (Grundig's Chestplate)
+Grundig's Pants,Quần của Grundig (Grundig's Pants)
+Grundig's Roundshield,Khiên tròn của Grundig (Grundig's Roundshield)
 Grunnheim Lock-Staff,Trượng khóa Grunnheim
 Guisarme,Kích móc
 Gunpowder Culverin,Súng culverin thuốc súng
@@ -1668,15 +1668,15 @@ High Wizard's Brogans,Giày da của đại phù thủy (High Wizard's Brogans)
 High Wizard's Helmet,Mũ giáp của đại phù thủy (High Wizard's Helmet)
 High-Gear Gauntlets,Găng giáp số cao (High-Gear Gauntlets)
 Highridge,Sống Núi (Highridge)
-Highridge Armor,Giáp sống núi
-Highridge Belt,Thắt lưng sống núi
-Highridge Boots,Giày sống núi
-Highridge Gloves,Găng tay sống núi
-Highridge Helmet,Mũ giáp sống núi
-Highridge Pants,Quần sống núi
-Highridge Ring,Nhẫn sống núi
-Highridge Shoulders,Giáp vai sống núi
-Highridge Talisman,Bùa hộ thân sống núi
+Highridge Armor,Giáp sống núi (Highridge Armor)
+Highridge Belt,Thắt lưng sống núi (Highridge Belt)
+Highridge Boots,Giày sống núi (Highridge Boots)
+Highridge Gloves,Găng tay sống núi (Highridge Gloves)
+Highridge Helmet,Mũ giáp sống núi (Highridge Helmet)
+Highridge Pants,Quần sống núi (Highridge Pants)
+Highridge Ring,Nhẫn sống núi (Highridge Ring)
+Highridge Shoulders,Giáp vai sống núi (Highridge Shoulders)
+Highridge Talisman,Bùa hộ thân sống núi (Highridge Talisman)
 Hill Giant Blade,Lưỡi kiếm khổng lồ đồi
 Hippe,Giáp hông
 Hog Hammer,Búa lợn
@@ -1820,16 +1820,16 @@ Inlayed Pauldrons,Giáp vai khảm
 Inlayed Sallet,Mũ sắt khảm
 Inlayed Tassets,Giáp đùi khảm
 Inquisitor,Pháp Quan (Inquisitor)
-Inquisitor Amulet,Bùa hộ mệnh pháp quan
-Inquisitor Belt,Thắt lưng pháp quan
-Inquisitor Beret,Mũ nồi pháp quan
-Inquisitor Brigandine,Giáp vảy pháp quan
-Inquisitor Epaulettes,Cầu vai pháp quan
-Inquisitor Gaiters,Xà cạp pháp quan
-Inquisitor Gauntlets,Găng giáp pháp quan
+Inquisitor Amulet,Bùa hộ mệnh pháp quan (Inquisitor Amulet)
+Inquisitor Belt,Thắt lưng pháp quan (Inquisitor Belt)
+Inquisitor Beret,Mũ nồi pháp quan (Inquisitor Beret)
+Inquisitor Brigandine,Giáp vảy pháp quan (Inquisitor Brigandine)
+Inquisitor Epaulettes,Cầu vai pháp quan (Inquisitor Epaulettes)
+Inquisitor Gaiters,Xà cạp pháp quan (Inquisitor Gaiters)
+Inquisitor Gauntlets,Găng giáp pháp quan (Inquisitor Gauntlets)
 Inquisitor Handaxe,Rìu tay pháp quan
-Inquisitor Ring,Nhẫn pháp quan
-Inquisitor Trousers,Quần dài pháp quan
+Inquisitor Ring,Nhẫn pháp quan (Inquisitor Ring)
+Inquisitor Trousers,Quần dài pháp quan (Inquisitor Trousers)
 Invincible,Bất Bại (Invincible)
 Iridian Focus,Vật tập trung Iridian
 Iron Armor,Giáp sắt
@@ -2484,8 +2484,8 @@ Old Ironmouth,Lão Mồm Sắt (Old Ironmouth)
 Old Master Q,Lão Sư Q (Old Master Q)
 Old-Tooth Wand,Đũa phép răng già
 Oldboy,Lão Già (Oldboy)
-Ole's Massive Wrench,Cờ lê khổng lồ của Ole
-Ole's Mighty Helm,Mũ trụ hùng mạnh của Ole
+Ole's Massive Wrench,Cờ lê khổng lồ của Ole (Ole's Massive Wrench)
+Ole's Mighty Helm,Mũ trụ hùng mạnh của Ole (Ole's Mighty Helm)
 Ole's Tools,Dụng cụ của Ole (Ole's Tools)
 Omen Axe,Rìu điềm báo
 Omnifas Armor,Giáp Omnifas (Omnifas Armor)
@@ -2507,8 +2507,8 @@ Outercore Mantle,Áo choàng vai lõi ngoài (Outercore Mantle)
 Outercore Pants,Quần lõi ngoài (Outercore Pants)
 Outland Bow,Cung vùng ngoại biên
 Outlaw,Kẻ Ngoài Vòng Pháp Luật (Outlaw)
-Outlaw's Badge,Huy hiệu của kẻ ngoài vòng pháp luật
-Outlaw's Pistol,Súng lục của kẻ ngoài vòng pháp luật
+Outlaw's Badge,Huy hiệu của kẻ ngoài vòng pháp luật (Outlaw's Badge)
+Outlaw's Pistol,Súng lục của kẻ ngoài vòng pháp luật (Outlaw's Pistol)
 Over-Under Crossbow,Nỏ trên-dưới
 Over-Under Gun,Súng trên-dưới
 Over-Under Pistol,Súng lục trên-dưới
@@ -3024,15 +3024,15 @@ Ringed Shoulders,Giáp vai vòng kim loại
 Ringed Skullcap,Mũ chỏm vòng kim loại
 Ringed Tunic,Áo chẽn vòng kim loại
 Ripthrasher,Kẻ Xé Quật (Ripthrasher)
-Ritual Janissary Crown,Vương miện nghi thức Janissary
-Ritual Janissary Gloves,Găng tay nghi thức Janissary
-Ritual Janissary Necklace,Vòng cổ nghi thức Janissary
-Ritual Janissary Pants,Quần nghi thức Janissary
-Ritual Janissary Sash,Đai lưng nghi thức Janissary
-Ritual Janissary Shoes,Giày nghi thức Janissary
-Ritual Janissary Signet,Nhẫn ấn nghi thức Janissary
-Ritual Janissary Tunic,Áo chẽn nghi thức Janissary
-Ritual Janissary Wrap,Khăn quấn nghi thức Janissary
+Ritual Janissary Crown,Vương miện nghi thức Janissary (Ritual Janissary Crown)
+Ritual Janissary Gloves,Găng tay nghi thức Janissary (Ritual Janissary Gloves)
+Ritual Janissary Necklace,Vòng cổ nghi thức Janissary (Ritual Janissary Necklace)
+Ritual Janissary Pants,Quần nghi thức Janissary (Ritual Janissary Pants)
+Ritual Janissary Sash,Đai lưng nghi thức Janissary (Ritual Janissary Sash)
+Ritual Janissary Shoes,Giày nghi thức Janissary (Ritual Janissary Shoes)
+Ritual Janissary Signet,Nhẫn ấn nghi thức Janissary (Ritual Janissary Signet)
+Ritual Janissary Tunic,Áo chẽn nghi thức Janissary (Ritual Janissary Tunic)
+Ritual Janissary Wrap,Khăn quấn nghi thức Janissary (Ritual Janissary Wrap)
 Ritual Scythe,Lưỡi hái nghi thức
 Ritual Voulge,Thương lưỡi rộng nghi thức
 Ritual Wrench,Cờ lê nghi thức
@@ -3068,15 +3068,15 @@ Rune-Cannon,Pháo rune
 Rune-Etched Ember Gun,Súng Ember khắc rune
 Runebelt,Đai Rune (Runebelt)
 Runemaster,Bậc Thầy Rune (Runemaster)
-Runemaster Amulet,Bùa hộ mệnh bậc thầy rune
-Runemaster Armor,Giáp bậc thầy rune
-Runemaster Belt,Thắt lưng bậc thầy rune
-Runemaster Boots,Giày bậc thầy rune
-Runemaster Gloves,Găng tay bậc thầy rune
-Runemaster Helm,Mũ trụ bậc thầy rune
-Runemaster Pants,Quần bậc thầy rune
-Runemaster Signet,Nhẫn ấn bậc thầy rune
-Runemaster Wrap,Khăn quấn bậc thầy rune
+Runemaster Amulet,Bùa hộ mệnh bậc thầy rune (Runemaster Amulet)
+Runemaster Armor,Giáp bậc thầy rune (Runemaster Armor)
+Runemaster Belt,Thắt lưng bậc thầy rune (Runemaster Belt)
+Runemaster Boots,Giày bậc thầy rune (Runemaster Boots)
+Runemaster Gloves,Găng tay bậc thầy rune (Runemaster Gloves)
+Runemaster Helm,Mũ trụ bậc thầy rune (Runemaster Helm)
+Runemaster Pants,Quần bậc thầy rune (Runemaster Pants)
+Runemaster Signet,Nhẫn ấn bậc thầy rune (Runemaster Signet)
+Runemaster Wrap,Khăn quấn bậc thầy rune (Runemaster Wrap)
 Runering,Nhẫn Rune (Runering)
 Runeshock,Sốc Rune (Runeshock)
 Runestone Maul,Búa tạ đá rune
@@ -3192,16 +3192,16 @@ Segmented Spangenhelm,Mũ trụ Spangenhelm ghép đoạn
 Segmented Spaulders,Giáp vai ghép đoạn
 Segmented Vambraces,Giáp tay ghép đoạn
 Sentinel,Lính Gác (Sentinel)
-Sentinel Armor,Giáp lính gác
-Sentinel Belt,Thắt lưng lính gác
-Sentinel Boots,Giày lính gác
-Sentinel Gloves,Găng tay lính gác
-Sentinel Helmet,Mũ giáp lính gác
-Sentinel Pants,Quần lính gác
+Sentinel Armor,Giáp lính gác (Sentinel Armor)
+Sentinel Belt,Thắt lưng lính gác (Sentinel Belt)
+Sentinel Boots,Giày lính gác (Sentinel Boots)
+Sentinel Gloves,Găng tay lính gác (Sentinel Gloves)
+Sentinel Helmet,Mũ giáp lính gác (Sentinel Helmet)
+Sentinel Pants,Quần lính gác (Sentinel Pants)
 Sentinel Pistol,Súng lục lính gác
-Sentinel Ring,Nhẫn lính gác
-Sentinel Shoulders,Giáp vai lính gác
-Sentinel Talisman,Bùa hộ thân lính gác
+Sentinel Ring,Nhẫn lính gác (Sentinel Ring)
+Sentinel Shoulders,Giáp vai lính gác (Sentinel Shoulders)
+Sentinel Talisman,Bùa hộ thân lính gác (Sentinel Talisman)
 Sentinel's Watch,Canh Gác Của Lính Gác (Sentinel's Watch)
 Serpent Spike,Gai rắn
 Serrated Axe,Rìu răng cưa
@@ -4289,15 +4289,15 @@ Troughtonius,Troughtonius
 Trousers of the Overseer,Quần Đốc Công (Trousers of the Overseer)
 Trousers of the Winter Magus,Quần Pháp Sư Mùa Đông (Trousers of the Winter Magus)
 True Blade,Lưỡi kiếm chân chính
-True Estheria Armor,Giáp Estheria chân chính
-True Estheria Belt,Thắt lưng Estheria chân chính
-True Estheria Boots,Giày Estheria chân chính
-True Estheria Broach,Trâm cài Estheria chân chính
-True Estheria Gauntlets,Găng giáp Estheria chân chính
-True Estheria Helmet,Mũ giáp Estheria chân chính
-True Estheria Pants,Quần Estheria chân chính
-True Estheria Ring,Nhẫn Estheria chân chính
-True Estheria Shoulders,Giáp vai Estheria chân chính
+True Estheria Armor,Giáp Estheria chân chính (True Estheria Armor)
+True Estheria Belt,Thắt lưng Estheria chân chính (True Estheria Belt)
+True Estheria Boots,Giày Estheria chân chính (True Estheria Boots)
+True Estheria Broach,Trâm cài Estheria chân chính (True Estheria Broach)
+True Estheria Gauntlets,Găng giáp Estheria chân chính (True Estheria Gauntlets)
+True Estheria Helmet,Mũ giáp Estheria chân chính (True Estheria Helmet)
+True Estheria Pants,Quần Estheria chân chính (True Estheria Pants)
+True Estheria Ring,Nhẫn Estheria chân chính (True Estheria Ring)
+True Estheria Shoulders,Giáp vai Estheria chân chính (True Estheria Shoulders)
 True North,Chính Bắc (True North)
 True North Armor,Giáp chính bắc (True North Armor)
 True North Boots,Giày chính bắc (True North Boots)
@@ -4322,13 +4322,13 @@ Twin Spear,Giáo song sinh
 Twinblade Claw,Vuốt song kiếm
 Twinblade Ripper,Lưỡi xé song kiếm
 Twinferno,Song Hỏa Ngục (Twinferno)
-Twinferno Wand,Đũa phép song hỏa ngục
-Twisted Bone Staff,Trượng xương xoắn
-Twisted Companion,Bạn đồng hành xoắn
+Twinferno Wand,Đũa phép song hỏa ngục (Twinferno Wand)
+Twisted Bone Staff,Trượng xương xoắn (Twisted Bone Staff)
+Twisted Companion,Bạn đồng hành xoắn (Twisted Companion)
 Twisted Fate,Số Phận Trớ Trêu (Twisted Fate)
 Twisted Tools,Dụng cụ xoắn vặn (Twisted Tools)
 Two Stroke,Hai Thì (Two Stroke)
-Two Stroke Hammer,Búa hai thì
+Two Stroke Hammer,Búa hai thì (Two Stroke Hammer)
 Two Thousand Maniacs!,Hai Nghìn Kẻ Điên! (Two Thousand Maniacs!)
 Two-Barrel Revolver,Súng ổ quay hai nòng
 Two-Finger Claw,Vuốt hai ngón (Two-Finger Claw)
@@ -4387,15 +4387,15 @@ Valgang Roundshield,Khiên tròn Valgang
 Valgang Toothpick,Tăm Xỉa Răng Valgang (Valgang Toothpick)
 Valgang War Axe,Rìu chiến Valgang
 Valkyrie,Valkyrie
-Valkyrie Amulet,Bùa hộ mệnh Valkyrie
-Valkyrie Belt,Thắt lưng Valkyrie
-Valkyrie Burgonet,Mũ trụ Burgonet Valkyrie
-Valkyrie Cataphract,Giáp kỵ binh Valkyrie
-Valkyrie Gauntlets,Găng giáp Valkyrie
-Valkyrie Pauldrons,Giáp vai Valkyrie
-Valkyrie Ring,Nhẫn Valkyrie
-Valkyrie Sabatons,Giày giáp Valkyrie
-Valkyrie Tassets,Giáp đùi Valkyrie
+Valkyrie Amulet,Bùa hộ mệnh Valkyrie (Valkyrie Amulet)
+Valkyrie Belt,Thắt lưng Valkyrie (Valkyrie Belt)
+Valkyrie Burgonet,Mũ trụ Burgonet Valkyrie (Valkyrie Burgonet)
+Valkyrie Cataphract,Giáp kỵ binh Valkyrie (Valkyrie Cataphract)
+Valkyrie Gauntlets,Găng giáp Valkyrie (Valkyrie Gauntlets)
+Valkyrie Pauldrons,Giáp vai Valkyrie (Valkyrie Pauldrons)
+Valkyrie Ring,Nhẫn Valkyrie (Valkyrie Ring)
+Valkyrie Sabatons,Giày giáp Valkyrie (Valkyrie Sabatons)
+Valkyrie Tassets,Giáp đùi Valkyrie (Valkyrie Tassets)
 Valmarken Axe,Rìu Valmarken
 Valmarken Skullsplitter,Kẻ bổ sọ Valmarken
 Vambraces of Lady Brantley,Hộ uyển của Lady Brantley (Vambraces of Lady Brantley)
@@ -4581,15 +4581,15 @@ Wightcloak,Áo choàng Ma (Wightcloak)
 Wightfang,Nanh Ma (Wightfang)
 Wightfire Amulet,Bùa hộ mệnh lửa ma (Wightfire Amulet)
 Wildwood,Rừng Hoang (Wildwood)
-Wildwood Amulet,Bùa hộ mệnh rừng hoang
-Wildwood Belt,Thắt lưng rừng hoang
-Wildwood Boots,Giày rừng hoang
-Wildwood Chest,Rương rừng hoang
-Wildwood Gloves,Găng tay rừng hoang
-Wildwood Helm,Mũ trụ rừng hoang
-Wildwood Pants,Quần rừng hoang
-Wildwood Ring,Nhẫn rừng hoang
-Wildwood Shoulders,Giáp vai rừng hoang
+Wildwood Amulet,Bùa hộ mệnh rừng hoang (Wildwood Amulet)
+Wildwood Belt,Thắt lưng rừng hoang (Wildwood Belt)
+Wildwood Boots,Giày rừng hoang (Wildwood Boots)
+Wildwood Chest,Rương rừng hoang (Wildwood Chest)
+Wildwood Gloves,Găng tay rừng hoang (Wildwood Gloves)
+Wildwood Helm,Mũ trụ rừng hoang (Wildwood Helm)
+Wildwood Pants,Quần rừng hoang (Wildwood Pants)
+Wildwood Ring,Nhẫn rừng hoang (Wildwood Ring)
+Wildwood Shoulders,Giáp vai rừng hoang (Wildwood Shoulders)
 Windchillers,Kẻ Làm Lạnh Gió (Windchillers)
 Windshear Breeches,Quần ống túm gió cắt (Windshear Breeches)
 Wine Bottle,Chai rượu vang
