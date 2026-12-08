@@ -1,0 +1,35 @@
+#!/bin/sh
+# Install the Vietnamese .MOD for Torchlight II (macOS, Steam) without touching DATA.PAK.
+#  1. backs up all saves (save/ and modsave/), modlauncher.sch and local_settings.txt
+#     into backup/<timestamp>/ and checks the copy;
+#  2. copies dist/<mod file> into the game's mods folder;
+#  3. ticks the mod in ModLauncher (modlauncher.sch), keeping other selected mods.
+# Then: start the game from Steam, press "Mods" in ModLauncher, check that "Tiếng Việt"
+# is ticked, launch the game from that window, and pick
+# "Tiếng Việt" in Settings > Game & Interface > Language (mod mode keeps its own settings).
+set -eu
+cd "$(dirname "$0")/.."
+. scripts/common.sh
+require_game_closed
+
+[ -f "dist/$MOD_FILE" ] || { echo "dist/$MOD_FILE chưa có; chạy scripts/build-mod trước." >&2; exit 1; }
+python3 -I tools/verify_mod.py "dist/$MOD_FILE" >/dev/null || {
+  echo "dist/$MOD_FILE không qua kiểm tra (python3 tools/verify_mod.py dist/$MOD_FILE để xem)." >&2; exit 1; }
+[ -d "$TL2_SAVES" ] || { echo "Không thấy thư mục save: $TL2_SAVES (đặt TL2_SAVES nếu Steam library ở chỗ khác)." >&2; exit 1; }
+[ -d "$TL2_APPDATA" ] || { echo "Không thấy $TL2_APPDATA; hãy mở game một lần trước." >&2; exit 1; }
+
+dest="backup/$(date +%Y%m%d-%H%M%S)"
+mkdir -p "$dest"
+ditto "$TL2_SAVES" "$dest/saves"
+diff -rq "$TL2_SAVES" "$dest/saves" >/dev/null || { echo "Sao lưu save không khớp bản gốc; dừng lại." >&2; exit 1; }
+for f in modlauncher.sch local_settings.txt; do
+  [ -f "$TL2_APPDATA/$f" ] && cp -p "$TL2_APPDATA/$f" "$dest/$f"
+done
+echo "Đã sao lưu save và cấu hình vào $dest"
+
+mkdir -p "$MODS_DIR"
+cp "dist/$MOD_FILE" "$MODS_DIR/$MOD_FILE"
+python3 -I tools/mod_scheme.py add "$SCHEME" "$MOD_GUID"
+echo "Đã cài $MODS_DIR/$MOD_FILE"
+echo "Mở game từ Steam > ModLauncher: bấm \"Mods\", kiểm tra đã tích \"Tiếng Việt\", bấm nút chạy game trong cửa sổ đó."
+echo "Trong game: Settings > Game & Interface > Language > Tiếng Việt (chế độ mod có cài đặt riêng)."

@@ -1,0 +1,6 @@
+#!/bin/sh
+# Pack build/payload (the built Vietnamese files) into dist/<mod file> and verify it.
+# Usage: scripts/build-mod [payload_dir]
+set -eu
+cd "$(dirname "$0")/.."
+python3 -I tools/build_mod.py --payload "${1:-build/payload}"
