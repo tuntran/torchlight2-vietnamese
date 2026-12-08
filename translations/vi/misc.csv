@@ -340,7 +340,7 @@ Ice Caves Boss,Trùm Hang băng
 "Ice damage can randomly cause enemies to |cFFFFBA00Freeze|u, slowing their attacks, skills and movement by 33% for 3 to 4 seconds.","Sát thương băng có thể ngẫu nhiên khiến kẻ địch |cFFFFBA00Đóng băng|u, làm chậm đòn đánh, kỹ năng và di chuyển 33% trong 3 đến 4 giây."
 "If you are wielding two similar weapons, like any two melee weapons or two pistols, you have a chance to |cFFFFBA00Execute|u, striking with both weapons at one time. Investing in your Focus attribute improves this chance.","Nếu bạn cầm hai vũ khí cùng loại, như hai vũ khí cận chiến bất kỳ hoặc hai khẩu súng lục, bạn có cơ hội |cFFFFBA00Kết liễu|u, đánh bằng cả hai vũ khí cùng lúc. Tăng điểm Tập trung sẽ cải thiện tỉ lệ này."
 "If you die, the chests will disappear.","Nếu bạn chết, các rương sẽ biến mất."
-"If you find good loot which your character can't use, consider trading it with another player or keeping it in your |cFFFFBA00Shared Stash|u for your other characters to use.","Nếu tìm được đồ tốt mà nhân vật không dùng được, hãy thử trao đổi với người chơi khác hoặc cất vào |cFFFFBA00Rương chung|u cho các nhân vật khác của bạn dùng."
+"If you find good loot which your character can't use, consider trading it with another player or keeping it in your |cFFFFBA00Shared Stash|u for your other characters to use.","Nếu tìm được đồ tốt mà nhân vật không dùng được, hãy thử trao đổi với người chơi khác hoặc cất vào |cFFFFBA00Kho đồ chung|u cho các nhân vật khác của bạn dùng."
 "If you find yourself dying too much, try to increase your armor. Higher armor equipment reduces damage that monsters deal to you.","Nếu bạn chết quá nhiều, hãy thử tăng giáp. Trang bị giáp cao hơn giúp giảm sát thương quái gây ra cho bạn."
 "If you're angry, count to ten then kill, kill, kill again!","Nếu bạn tức giận, hãy đếm đến mười rồi giết, giết, giết tiếp!"
 Ignite Braziers in Order,Thắp các lò lửa theo thứ tự
@@ -664,8 +664,8 @@ This character is no longer available. Choose a character to continue.,Nhân v�
 This is the |cFFFFBA00Enchantment interface|u. Place items here and pay the fee to receive random enchantments. But remember: There's a chance that all of your item's enchantments will be removed.,Đây là |cFFFFBA00giao diện Phù phép|u. Đặt vật phẩm vào đây và trả phí để nhận phù phép ngẫu nhiên. Nhưng nhớ rằng: có khả năng mọi phù phép của vật phẩm sẽ bị xóa.
 This is the |cFFFFBA00Gambling interface|u. All of the merchant's items have unknown properties; you'll have to purchase them to find out what they do. Every item is guaranteed to be magical.,Đây là |cFFFFBA00giao diện Đánh bạc|u. Mọi vật phẩm của thương nhân đều có thuộc tính ẩn; bạn phải mua mới biết chúng làm gì. Mọi vật phẩm đều chắc chắn là đồ phép.
 "This is the |cFFFFBA00Transmutation interface|u. Place items here and attempt to combine them with the transmute button. There are many recipes for transmuting items, so try different combinations.","Đây là |cFFFFBA00giao diện Biến đổi|u. Đặt vật phẩm vào đây và thử kết hợp chúng bằng nút biến đổi. Có nhiều công thức biến đổi vật phẩm, hãy thử các tổ hợp khác nhau."
-This is your |cFFFFBA00Shared Stash|u. Placing items here makes them accessible to other characters you have created.,Đây là |cFFFFBA00Rương chung|u của bạn. Vật phẩm đặt ở đây sẽ dùng được cho các nhân vật khác bạn đã tạo.
-"This is your |cFFFFBA00Stash|u. You can place items here for long-term storage. If your inventory is getting full, offload some artifacts here.","Đây là |cFFFFBA00Rương đồ|u của bạn. Bạn có thể cất vật phẩm ở đây lâu dài. Nếu túi đồ sắp đầy, hãy dỡ bớt cổ vật vào đây."
+This is your |cFFFFBA00Shared Stash|u. Placing items here makes them accessible to other characters you have created.,Đây là |cFFFFBA00Kho đồ chung|u của bạn. Vật phẩm đặt ở đây sẽ dùng được cho các nhân vật khác bạn đã tạo.
+"This is your |cFFFFBA00Stash|u. You can place items here for long-term storage. If your inventory is getting full, offload some artifacts here.","Đây là |cFFFFBA00Kho đồ|u của bạn. Bạn có thể cất vật phẩm ở đây lâu dài. Nếu túi đồ sắp đầy, hãy dỡ bớt cổ vật vào đây."
 Three Sisters,Three Sisters
 "Throw a flask containing a virulent disease, which rapidly propagates betweenfoes.","Ném một bình chứa dịch bệnh độc hại, lây lan nhanh giữa các kẻ địch."
 Tiger Lilly,Tiger Lilly
@@ -706,7 +706,7 @@ To The Witherways,Đến The Witherways
 To Tower of the Moon,Đến Tower of the Moon
 To Wellspring Treasury,Đến Wellspring Treasury
 "To provide long-term and stable operations, the game account system is upgraded to TapTap login starting today. You need to register or sign in with the new account system to continue playing online mode.","Để vận hành lâu dài và ổn định, hệ thống tài khoản game được nâng cấp sang đăng nhập TapTap kể từ hôm nay. Bạn cần đăng ký hoặc đăng nhập bằng hệ thống tài khoản mới để tiếp tục chơi chế độ trực tuyến."
-To shared\nstash,Rương\nchung
+To shared\nstash,Kho đồ\nchung
 Tolerated,Được dung thứ
 Tomb of Ligeia,Tomb of Ligeia
 Topper,Topper
