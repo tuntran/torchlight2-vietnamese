@@ -1,0 +1,11 @@
+#!/bin/sh
+# Build the Vietnamese pack and install it into Torchlight II (macOS, Steam).
+# After installing, choose "Tiếng Việt" in Settings > Game & Interface > Language.
+set -eu
+cd "$(dirname "$0")/.."
+if pgrep -x Torchlight2 >/dev/null; then
+  echo "Torchlight II is running; quit the game first." >&2; exit 1
+fi
+python3 -I tools/build.py
+python3 -I tools/pakpatch.py install "$@"
+echo "Done. In game: Settings > Game & Interface > Language > Tiếng Việt (restart when asked)."

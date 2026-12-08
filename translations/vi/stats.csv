@@ -1,0 +1,604 @@
+english,vietnamese
+% Attack Rating Bonus,% Điểm chính xác cộng thêm
+(setting HP overrides HP%) Only use this effect on shields!,(đặt HP sẽ ghi đè HP%) Chỉ dùng hiệu ứng này cho khiên!
++[VALUE] Armor,+[VALUE] Giáp
++[VALUE] Armor for [DURATION],+[VALUE] Giáp trong [DURATION]
++[VALUE] Bonus Magic Defense,+[VALUE] Phòng thủ phép cộng thêm
++[VALUE] Bonus Magic Defense for [DURATION],+[VALUE] Phòng thủ phép cộng thêm trong [DURATION]
++[VALUE] Damage to secondary targets for [DURATION],+[VALUE] sát thương lên mục tiêu phụ trong [DURATION]
++[VALUE] Dexterity Attribute bonus,+[VALUE] Khéo léo
++[VALUE] Dexterity Attribute bonus for [DURATION],+[VALUE] Khéo léo trong [DURATION]
++[VALUE] Electric Armor,+[VALUE] Giáp điện
++[VALUE] Electric Armor for [DURATION],+[VALUE] Giáp điện trong [DURATION]
++[VALUE] Fire Armor,+[VALUE] Giáp lửa
++[VALUE] Fire Armor for [DURATION],+[VALUE] Giáp lửa trong [DURATION]
++[VALUE] Focus Attribute bonus,+[VALUE] Tập trung
++[VALUE] Focus Attribute bonus for [DURATION],+[VALUE] Tập trung trong [DURATION]
++[VALUE] Health,+[VALUE] Máu
++[VALUE] Health for [DURATION],+[VALUE] Máu trong [DURATION]
++[VALUE] Health/sec for every monster within [VALUE4] meters,+[VALUE] Máu/giây cho mỗi quái vật trong phạm vi [VALUE4] mét
++[VALUE] Ice Armor,+[VALUE] Giáp băng
++[VALUE] Ice Armor for [DURATION],+[VALUE] Giáp băng trong [DURATION]
++[VALUE] Jauntiness,+[VALUE] Độ hoạt bát
++[VALUE] Knockback,+[VALUE] Đẩy lùi
++[VALUE] Mana,+[VALUE] Mana
++[VALUE] Mana for [DURATION],+[VALUE] Mana trong [DURATION]
++[VALUE] Mana/sec for every monster within [VALUE4] meters,+[VALUE] Mana/giây cho mỗi quái vật trong phạm vi [VALUE4] mét
++[VALUE] Melee weapon damage bonus,+[VALUE] sát thương vũ khí cận chiến
++[VALUE] Melee weapon damage bonus for [DURATION],+[VALUE] sát thương vũ khí cận chiến trong [DURATION]
++[VALUE] Poison Armor,+[VALUE] Giáp độc
++[VALUE] Poison Armor for [DURATION],+[VALUE] Giáp độc trong [DURATION]
++[VALUE] Pull,+[VALUE] Kéo lại
++[VALUE] Resistance to Logic,+[VALUE] Kháng logic
++[VALUE] Sight Bonus,+[VALUE] Tầm nhìn
++[VALUE] Strength Attribute bonus,+[VALUE] Sức mạnh
++[VALUE] Strength Attribute bonus for [DURATION],+[VALUE] Sức mạnh trong [DURATION]
++[VALUE] View Angle Bonus,+[VALUE] Góc nhìn
++[VALUE] Vitality Attribute bonus,+[VALUE] Thể lực
++[VALUE] Vitality Attribute bonus for [DURATION],+[VALUE] Thể lực trong [DURATION]
++[VALUE] [DMGTYPE] Damage,+[VALUE] sát thương [DMGTYPE]
++[VALUE] increased Gold Drop,+[VALUE] vàng rơi thêm
++[VALUE] increased Gold Drop for [DURATION],+[VALUE] vàng rơi thêm trong [DURATION]
++[VALUE] ranged equipment requirements for [DURATION],+[VALUE] yêu cầu trang bị tầm xa trong [DURATION]
++[VALUE] ranged weapon damage bonus,+[VALUE] sát thương vũ khí tầm xa
++[VALUE] rank to [NAME] skill,+[VALUE] bậc kỹ năng [NAME]
++[VALUE] seconds of Burn/Shock/Freeze/Poison,+[VALUE] giây Bỏng/Sốc/Đóng băng/Độc
++[VALUE] seconds of Burn/Shock/Freeze/Poison for [DURATION],+[VALUE] giây Bỏng/Sốc/Đóng băng/Độc trong [DURATION]
++[VALUE] seconds to Burn Duration,+[VALUE] giây thời gian Bỏng
++[VALUE] seconds to Burn Duration for [DURATION],+[VALUE] giây thời gian Bỏng trong [DURATION]
++[VALUE] seconds to Freeze duration,+[VALUE] giây thời gian Đóng băng
++[VALUE] seconds to Freeze duration for [DURATION],+[VALUE] giây thời gian Đóng băng trong [DURATION]
++[VALUE] seconds to Poison duration,+[VALUE] giây thời gian Độc
++[VALUE] seconds to Poison duration for [DURATION],+[VALUE] giây thời gian Độc trong [DURATION]
++[VALUE] seconds to Shock duration,+[VALUE] giây thời gian Sốc
++[VALUE] seconds to Shock duration for [DURATION],+[VALUE] giây thời gian Sốc trong [DURATION]
++[VALUE] to All Armor,+[VALUE] mọi loại Giáp
++[VALUE] to All Armor for [DURATION],+[VALUE] mọi loại Giáp trong [DURATION]
++[VALUE] to Armor equipment requirements,+[VALUE] yêu cầu trang bị Giáp
++[VALUE] to Armor equipment requirements for [DURATION],+[VALUE] yêu cầu trang bị Giáp trong [DURATION]
++[VALUE] to Attack Spell levels,+[VALUE] cấp phép Tấn công
++[VALUE] to Attack Spell levels for [DURATION],+[VALUE] cấp phép Tấn công trong [DURATION]
++[VALUE] to Charm Spell levels,+[VALUE] cấp phép Mê hoặc
++[VALUE] to Charm Spell levels for [DURATION],+[VALUE] cấp phép Mê hoặc trong [DURATION]
++[VALUE] to Defense Spell levels,+[VALUE] cấp phép Phòng thủ
++[VALUE] to Defense Spell levels for [DURATION],+[VALUE] cấp phép Phòng thủ trong [DURATION]
++[VALUE] to Spell learning requirements,+[VALUE] yêu cầu học phép
++[VALUE] to Spell learning requirements for [DURATION],+[VALUE] yêu cầu học phép trong [DURATION]
++[VALUE] to [DMGTYPE] Armor,+[VALUE] Giáp [DMGTYPE]
++[VALUE] to [DMGTYPE] Armor for [DURATION],+[VALUE] Giáp [DMGTYPE] trong [DURATION]
++[VALUE] to all item character stat requirements,+[VALUE] mọi yêu cầu chỉ số nhân vật của vật phẩm
++[VALUE] to all item character stat requirements for [DURATION],+[VALUE] mọi yêu cầu chỉ số nhân vật của vật phẩm trong [DURATION]
++[VALUE] to mage equipment requirements,+[VALUE] yêu cầu trang bị pháp sư
++[VALUE] to mage equipment requirements for [DURATION],+[VALUE] yêu cầu trang bị pháp sư trong [DURATION]
++[VALUE] to martial equipment requirements,+[VALUE] yêu cầu trang bị võ thuật
++[VALUE] to martial equipment requirements for [DURATION],+[VALUE] yêu cầu trang bị võ thuật trong [DURATION]
++[VALUE] to ranged equipment requirements,+[VALUE] yêu cầu trang bị tầm xa
++[VALUE] to ranged equipment requirements for [DURATION],+[VALUE] yêu cầu trang bị tầm xa trong [DURATION]
++[VALUE]% Attack Speed,+[VALUE]% Tốc độ đánh
++[VALUE]% Attack Speed for [DURATION],+[VALUE]% Tốc độ đánh trong [DURATION]
++[VALUE]% Cast Speed,+[VALUE]% Tốc độ thi triển
++[VALUE]% Cast Speed for [DURATION],+[VALUE]% Tốc độ thi triển trong [DURATION]
++[VALUE]% Critical Hit Chance,+[VALUE]% Tỉ lệ chí mạng
++[VALUE]% Critical Hit Chance for [DURATION],+[VALUE]% Tỉ lệ chí mạng trong [DURATION]
++[VALUE]% Damage to secondary targets,+[VALUE]% sát thương lên mục tiêu phụ
++[VALUE]% Dexterity bonus,+[VALUE]% Khéo léo
++[VALUE]% Dexterity bonus for [DURATION],+[VALUE]% Khéo léo trong [DURATION]
++[VALUE]% Dodge chance,+[VALUE]% Tỉ lệ né tránh
++[VALUE]% Dodge chance for [DURATION],+[VALUE]% Tỉ lệ né tránh trong [DURATION]
++[VALUE]% Focus bonus,+[VALUE]% Tập trung
++[VALUE]% Focus bonus for [DURATION],+[VALUE]% Tập trung trong [DURATION]
++[VALUE]% Health,+[VALUE]% Máu
++[VALUE]% Health for [DURATION],+[VALUE]% Máu trong [DURATION]
++[VALUE]% Interrupt Resistance,+[VALUE]% Kháng ngắt đòn
++[VALUE]% Interrupt chance,+[VALUE]% Tỉ lệ ngắt đòn
++[VALUE]% Interrupt chance for [DURATION],+[VALUE]% Tỉ lệ ngắt đòn trong [DURATION]
++[VALUE]% Mana,+[VALUE]% Mana
++[VALUE]% Mana for [DURATION],+[VALUE]% Mana trong [DURATION]
++[VALUE]% Melee Weapon Damage,+[VALUE]% sát thương vũ khí cận chiến
++[VALUE]% Melee Weapon Damage bonus,+[VALUE]% sát thương vũ khí cận chiến
++[VALUE]% Melee Weapon Damage bonus for [DURATION],+[VALUE]% sát thương vũ khí cận chiến trong [DURATION]
++[VALUE]% Melee Weapon Damage for [DURATION],+[VALUE]% sát thương vũ khí cận chiến trong [DURATION]
++[VALUE]% Potion effectiveness,+[VALUE]% Hiệu quả bình thuốc
++[VALUE]% Potion effectiveness for [DURATION],+[VALUE]% Hiệu quả bình thuốc trong [DURATION]
++[VALUE]% Ranged Weapon Damage,+[VALUE]% sát thương vũ khí tầm xa
++[VALUE]% Ranged Weapon Damage bonus,+[VALUE]% sát thương vũ khí tầm xa
++[VALUE]% Ranged Weapon Damage bonus for [DURATION],+[VALUE]% sát thương vũ khí tầm xa trong [DURATION]
++[VALUE]% Ranged Weapon Damage for [DURATION],+[VALUE]% sát thương vũ khí tầm xa trong [DURATION]
++[VALUE]% Strength bonus,+[VALUE]% Sức mạnh
++[VALUE]% Strength bonus for [DURATION],+[VALUE]% Sức mạnh trong [DURATION]
++[VALUE]% Vitality bonus,+[VALUE]% Thể lực
++[VALUE]% Vitality bonus for [DURATION],+[VALUE]% Thể lực trong [DURATION]
++[VALUE]% Wand and Staff Damage bonus,+[VALUE]% sát thương Đũa phép và Trượng
++[VALUE]% Wand and Staff Damage for [DURATION],+[VALUE]% sát thương Đũa phép và Trượng trong [DURATION]
++[VALUE]% [DMGTYPE] Damage Taken for each monster within [VALUE3]m,+[VALUE]% sát thương [DMGTYPE] nhận vào cho mỗi quái vật trong phạm vi [VALUE3]m
++[VALUE]% [DMGTYPE] Damage for each monster within [VALUE3]m,+[VALUE]% sát thương [DMGTYPE] cho mỗi quái vật trong phạm vi [VALUE3]m
++[VALUE]% chance to Block,+[VALUE]% tỉ lệ đỡ đòn
++[VALUE]% chance to Block for [DURATION],+[VALUE]% tỉ lệ đỡ đòn trong [DURATION]
++[VALUE]% chance to Execute,+[VALUE]% tỉ lệ kết liễu
++[VALUE]% pet and minion Armor,+[VALUE]% Giáp thú cưng và tay sai
++[VALUE]% pet and minion Armor for [DURATION],+[VALUE]% Giáp thú cưng và tay sai trong [DURATION]
++[VALUE]% pet and minion Damage,+[VALUE]% sát thương thú cưng và tay sai
++[VALUE]% pet and minion Damage for [DURATION],+[VALUE]% sát thương thú cưng và tay sai trong [DURATION]
++[VALUE]% pet and minion Health,+[VALUE]% Máu thú cưng và tay sai
++[VALUE]% pet and minion Health for [DURATION],+[VALUE]% Máu thú cưng và tay sai trong [DURATION]
++[VALUE]% pet and minion Speed,+[VALUE]% Tốc độ thú cưng và tay sai
++[VALUE]% pet and minion Speed for [DURATION],+[VALUE]% Tốc độ thú cưng và tay sai trong [DURATION]
++[VALUE]% to [DMGTYPE] Armor,+[VALUE]% Giáp [DMGTYPE]
++[VALUE]% to [DMGTYPE] Armor for [DURATION],+[VALUE]% Giáp [DMGTYPE] trong [DURATION]
++[VALUE]% to [DMGTYPE] Damage,+[VALUE]% sát thương [DMGTYPE]
++[VALUE]% to [DMGTYPE] Damage for [DURATION],+[VALUE]% sát thương [DMGTYPE] trong [DURATION]
++[VALUE]% to skill mana cost,+[VALUE]% mana tiêu hao của kỹ năng
++[VALUE]% to skill mana cost for [DURATION],+[VALUE]% mana tiêu hao của kỹ năng trong [DURATION]
++[VALUE]% |c00ff9933Charge|u lost per second due to decay,+[VALUE]% |c00ff9933Tích lũy|u mất mỗi giây do suy giảm
++[VALUE]% |c00ff9933Charge|u lost per second due to decay during the next [DURATION],+[VALUE]% |c00ff9933Tích lũy|u mất mỗi giây do suy giảm trong [DURATION] tới
+"+[VALUE]m to Bow, Crossbow, Pistol and Wand range","+[VALUE]m tầm bắn Cung, Nỏ, Súng lục và Đũa phép"
+"+[VALUE]m to Bow, Crossbow, Pistol and Wand range for [DURATION]","+[VALUE]m tầm bắn Cung, Nỏ, Súng lục và Đũa phép trong [DURATION]"
+-[VALUE1ASDURATION] decreased summon duration,-[VALUE1ASDURATION] thời gian triệu hồi
+-[VALUE] Armor,-[VALUE] Giáp
+-[VALUE] Armor for [DURATION],-[VALUE] Giáp trong [DURATION]
+-[VALUE] Bonus Magic Defense,-[VALUE] Phòng thủ phép cộng thêm
+-[VALUE] Bonus Magic Defense for [DURATION],-[VALUE] Phòng thủ phép cộng thêm trong [DURATION]
+-[VALUE] Damage to secondary targets for [DURATION],-[VALUE] sát thương lên mục tiêu phụ trong [DURATION]
+-[VALUE] Dexterity Attribute penalty,-[VALUE] Khéo léo
+-[VALUE] Dexterity Attribute penalty for [DURATION],-[VALUE] Khéo léo trong [DURATION]
+-[VALUE] Electric Armor,-[VALUE] Giáp điện
+-[VALUE] Electric Armor for [DURATION],-[VALUE] Giáp điện trong [DURATION]
+-[VALUE] Fire Armor,-[VALUE] Giáp lửa
+-[VALUE] Fire Armor for [DURATION],-[VALUE] Giáp lửa trong [DURATION]
+-[VALUE] Focus Attribute bonus,-[VALUE] Tập trung
+-[VALUE] Focus Attribute bonus for [DURATION],-[VALUE] Tập trung trong [DURATION]
+-[VALUE] Health,-[VALUE] Máu
+-[VALUE] Health Steal,-[VALUE] Hút máu
+-[VALUE] Health Steal for [DURATION],-[VALUE] Hút máu trong [DURATION]
+-[VALUE] Health for [DURATION],-[VALUE] Máu trong [DURATION]
+-[VALUE] Health recovery over [DURATION],-[VALUE] hồi máu trong [DURATION]
+-[VALUE] Health recovery per second,-[VALUE] hồi máu mỗi giây
+-[VALUE] Health steal to master,-[VALUE] hút máu cho chủ
+-[VALUE] Health steal to master for [DURATION],-[VALUE] hút máu cho chủ trong [DURATION]
+-[VALUE] Health/sec for every monster within [VALUE4] meters,-[VALUE] Máu/giây cho mỗi quái vật trong phạm vi [VALUE4] mét
+-[VALUE] Ice Armor,-[VALUE] Giáp băng
+-[VALUE] Ice Armor for [DURATION],-[VALUE] Giáp băng trong [DURATION]
+-[VALUE] Jauntiness,-[VALUE] Độ hoạt bát
+-[VALUE] Mana,-[VALUE] Mana
+-[VALUE] Mana for [DURATION],-[VALUE] Mana trong [DURATION]
+-[VALUE] Mana recovery,-[VALUE] hồi mana
+-[VALUE] Mana recovery over [DURATION],-[VALUE] hồi mana trong [DURATION]
+-[VALUE] Mana steal,-[VALUE] hút mana
+-[VALUE] Mana steal for [DURATION],-[VALUE] hút mana trong [DURATION]
+-[VALUE] Mana/sec for every monster within [VALUE4] meters,-[VALUE] Mana/giây cho mỗi quái vật trong phạm vi [VALUE4] mét
+-[VALUE] Melee weapon damage penalty,-[VALUE] sát thương vũ khí cận chiến
+-[VALUE] Melee weapon damage penalty for [DURATION],-[VALUE] sát thương vũ khí cận chiến trong [DURATION]
+-[VALUE] Poison Armor,-[VALUE] Giáp độc
+-[VALUE] Poison Armor for [DURATION],-[VALUE] Giáp độc trong [DURATION]
+-[VALUE] Resistance to Logic,-[VALUE] Kháng logic
+-[VALUE] Sight Bonus,-[VALUE] Tầm nhìn
+-[VALUE] Socks,-[VALUE] Tất
+-[VALUE] Strength Attribute penalty,-[VALUE] Sức mạnh
+-[VALUE] Strength Attribute penalty for [DURATION],-[VALUE] Sức mạnh trong [DURATION]
+-[VALUE] View Angle Bonus,-[VALUE] Góc nhìn
+-[VALUE] Vitality Attribute penalty,-[VALUE] Thể lực
+-[VALUE] Vitality Attribute penalty for [DURATION],-[VALUE] Thể lực trong [DURATION]
+-[VALUE] [DMGTYPE] Damage,-[VALUE] sát thương [DMGTYPE]
+-[VALUE] [DMGTYPE] Damage Reflected,-[VALUE] sát thương [DMGTYPE] phản lại
+-[VALUE] [DMGTYPE] Damage Reflected for [DURATION],-[VALUE] sát thương [DMGTYPE] phản lại trong [DURATION]
+-[VALUE] ranged weapon damage penalty,-[VALUE] sát thương vũ khí tầm xa
+-[VALUE] ranged weapon damage penalty for [DURATION],-[VALUE] sát thương vũ khí tầm xa trong [DURATION]
+-[VALUE] rank to [NAME] skill,-[VALUE] bậc kỹ năng [NAME]
+-[VALUE] seconds of Burn/Shock/Freeze/Poison,-[VALUE] giây Bỏng/Sốc/Đóng băng/Độc
+-[VALUE] seconds of Burn/Shock/Freeze/Poison for [DURATION],-[VALUE] giây Bỏng/Sốc/Đóng băng/Độc trong [DURATION]
+-[VALUE] seconds to Burn Duration,-[VALUE] giây thời gian Bỏng
+-[VALUE] seconds to Burn Duration for [DURATION],-[VALUE] giây thời gian Bỏng trong [DURATION]
+-[VALUE] seconds to Freeze duration,-[VALUE] giây thời gian Đóng băng
+-[VALUE] seconds to Freeze duration for [DURATION],-[VALUE] giây thời gian Đóng băng trong [DURATION]
+-[VALUE] seconds to Poison duration,-[VALUE] giây thời gian Độc
+-[VALUE] seconds to Poison duration for [DURATION],-[VALUE] giây thời gian Độc trong [DURATION]
+-[VALUE] seconds to Shock duration,-[VALUE] giây thời gian Sốc
+-[VALUE] seconds to Shock duration for [DURATION],-[VALUE] giây thời gian Sốc trong [DURATION]
+-[VALUE] to All Armor per hit,-[VALUE] mọi loại Giáp mỗi đòn
+-[VALUE] to All Armor per hit for [DURATION],-[VALUE] mọi loại Giáp mỗi đòn trong [DURATION]
+-[VALUE] to Armor equipment requirements,-[VALUE] yêu cầu trang bị Giáp
+-[VALUE] to Armor equipment requirements for [DURATION],-[VALUE] yêu cầu trang bị Giáp trong [DURATION]
+-[VALUE] to Attack Spell levels,-[VALUE] cấp phép Tấn công
+-[VALUE] to Attack Spell levels for [DURATION],-[VALUE] cấp phép Tấn công trong [DURATION]
+-[VALUE] to Charm Spell levels for [DURATION],-[VALUE] cấp phép Mê hoặc trong [DURATION]
+-[VALUE] to Defense Spell levels,-[VALUE] cấp phép Phòng thủ
+-[VALUE] to Defense Spell levels for [DURATION],-[VALUE] cấp phép Phòng thủ trong [DURATION]
+-[VALUE] to Spell learning requirements,-[VALUE] yêu cầu học phép
+-[VALUE] to Spell learning requirements for [DURATION],-[VALUE] yêu cầu học phép trong [DURATION]
+-[VALUE] to all item character stat requirements,-[VALUE] mọi yêu cầu chỉ số nhân vật của vật phẩm
+-[VALUE] to all item character stat requirements for [DURATION],-[VALUE] mọi yêu cầu chỉ số nhân vật của vật phẩm trong [DURATION]
+-[VALUE] to mage equipment requirements,-[VALUE] yêu cầu trang bị pháp sư
+-[VALUE] to mage equipment requirements for [DURATION],-[VALUE] yêu cầu trang bị pháp sư trong [DURATION]
+-[VALUE] to martial equipment requirements,-[VALUE] yêu cầu trang bị võ thuật
+-[VALUE] to martial equipment requirements for [DURATION],-[VALUE] yêu cầu trang bị võ thuật trong [DURATION]
+-[VALUE] to ranged equipment requirements,-[VALUE] yêu cầu trang bị tầm xa
+-[VALUE] to ranged equipment requirements for [DURATION],-[VALUE] yêu cầu trang bị tầm xa trong [DURATION]
+-[VALUE]% Damage Reflection,-[VALUE]% Phản sát thương
+-[VALUE]% Damage Reflection for [DURATION],-[VALUE]% Phản sát thương trong [DURATION]
+-[VALUE]% Damage to secondary targets,-[VALUE]% sát thương lên mục tiêu phụ
+-[VALUE]% Dexterity penalty,-[VALUE]% Khéo léo
+-[VALUE]% Dexterity penalty for [DURATION],-[VALUE]% Khéo léo trong [DURATION]
+-[VALUE]% Dodge chance,-[VALUE]% Tỉ lệ né tránh
+-[VALUE]% Dodge chance for [DURATION],-[VALUE]% Tỉ lệ né tránh trong [DURATION]
+-[VALUE]% Focus bonus,-[VALUE]% Tập trung
+-[VALUE]% Focus bonus for [DURATION],-[VALUE]% Tập trung trong [DURATION]
+-[VALUE]% Health,-[VALUE]% Máu
+-[VALUE]% Health for [DURATION],-[VALUE]% Máu trong [DURATION]
+-[VALUE]% Health recovery,-[VALUE]% hồi máu
+-[VALUE]% Health recovery over [DURATION],-[VALUE]% hồi máu trong [DURATION]
+-[VALUE]% Health stolen,-[VALUE]% Máu bị hút
+-[VALUE]% Health stolen for [DURATION],-[VALUE]% Máu bị hút trong [DURATION]
+-[VALUE]% Health stolen to master,-[VALUE]% Máu hút cho chủ
+-[VALUE]% Health stolen to master for [DURATION],-[VALUE]% Máu hút cho chủ trong [DURATION]
+-[VALUE]% Interrupt Resistance,-[VALUE]% Kháng ngắt đòn
+-[VALUE]% Interrupt chance,-[VALUE]% Tỉ lệ ngắt đòn
+-[VALUE]% Interrupt chance for [DURATION],-[VALUE]% Tỉ lệ ngắt đòn trong [DURATION]
+-[VALUE]% Knock Back Resistance,-[VALUE]% Kháng đẩy lùi
+-[VALUE]% Knock Back Resistance for [DURATION],-[VALUE]% Kháng đẩy lùi trong [DURATION]
+-[VALUE]% Mana,-[VALUE]% Mana
+-[VALUE]% Mana for [DURATION],-[VALUE]% Mana trong [DURATION]
+-[VALUE]% Mana stolen,-[VALUE]% Mana bị hút
+-[VALUE]% Mana stolen for [DURATION],-[VALUE]% Mana bị hút trong [DURATION]
+-[VALUE]% Melee Weapon Damage,-[VALUE]% sát thương vũ khí cận chiến
+-[VALUE]% Melee Weapon Damage for [DURATION],-[VALUE]% sát thương vũ khí cận chiến trong [DURATION]
+-[VALUE]% Melee Weapon Damage penalty,-[VALUE]% sát thương vũ khí cận chiến
+-[VALUE]% Melee Weapon Damage penalty for [DURATION],-[VALUE]% sát thương vũ khí cận chiến trong [DURATION]
+-[VALUE]% Potion effectiveness,-[VALUE]% Hiệu quả bình thuốc
+-[VALUE]% Potion effectiveness for [DURATION],-[VALUE]% Hiệu quả bình thuốc trong [DURATION]
+-[VALUE]% Ranged Weapon Damage,-[VALUE]% sát thương vũ khí tầm xa
+-[VALUE]% Ranged Weapon Damage for [DURATION],-[VALUE]% sát thương vũ khí tầm xa trong [DURATION]
+-[VALUE]% Ranged Weapon Damage penalty,-[VALUE]% sát thương vũ khí tầm xa
+-[VALUE]% Ranged Weapon Damage penalty for [DURATION],-[VALUE]% sát thương vũ khí tầm xa trong [DURATION]
+-[VALUE]% Strength penalty,-[VALUE]% Sức mạnh
+-[VALUE]% Strength penalty for [DURATION],-[VALUE]% Sức mạnh trong [DURATION]
+-[VALUE]% Vitality penalty,-[VALUE]% Thể lực
+-[VALUE]% Vitality penalty for [DURATION],-[VALUE]% Thể lực trong [DURATION]
+-[VALUE]% Wand and Staff Damage for [DURATION],-[VALUE]% sát thương Đũa phép và Trượng trong [DURATION]
+-[VALUE]% [DMGTYPE] Damage Taken for each monster within [VALUE3]m,-[VALUE]% sát thương [DMGTYPE] nhận vào cho mỗi quái vật trong phạm vi [VALUE3]m
+-[VALUE]% [DMGTYPE] Damage for each monster within [VALUE3]m,-[VALUE]% sát thương [DMGTYPE] cho mỗi quái vật trong phạm vi [VALUE3]m
+-[VALUE]% chance to Burn,-[VALUE]% tỉ lệ gây Bỏng
+-[VALUE]% chance to Burn for [DURATION],-[VALUE]% tỉ lệ gây Bỏng trong [DURATION]
+-[VALUE]% chance to Execute,-[VALUE]% tỉ lệ kết liễu
+-[VALUE]% chance to Freeze,-[VALUE]% tỉ lệ gây Đóng băng
+-[VALUE]% chance to Freeze for [DURATION],-[VALUE]% tỉ lệ gây Đóng băng trong [DURATION]
+-[VALUE]% chance to Poison,-[VALUE]% tỉ lệ gây Độc
+-[VALUE]% chance to Poison for [DURATION],-[VALUE]% tỉ lệ gây Độc trong [DURATION]
+-[VALUE]% chance to Shock,-[VALUE]% tỉ lệ gây Sốc
+-[VALUE]% chance to Shock for [DURATION],-[VALUE]% tỉ lệ gây Sốc trong [DURATION]
+-[VALUE]% chance to Stun target,-[VALUE]% tỉ lệ làm choáng mục tiêu
+-[VALUE]% chance to Stun target for [DURATION],-[VALUE]% tỉ lệ làm choáng mục tiêu trong [DURATION]
+-[VALUE]% chance to charm target for [DURATION],-[VALUE]% tỉ lệ mê hoặc mục tiêu trong [DURATION]
+-[VALUE]% chance to reflect [VALUE3AND4]% of Missile Damage,-[VALUE]% tỉ lệ phản [VALUE3AND4]% sát thương đạn
+-[VALUE]% chance to reflect [VALUE3AND4]% of Missile Damage\n     for [DURATION],-[VALUE]% tỉ lệ phản [VALUE3AND4]% sát thương đạn\n     trong [DURATION]
+-[VALUE]% pet and minion Armor,-[VALUE]% Giáp thú cưng và tay sai
+-[VALUE]% pet and minion Armor for [DURATION],-[VALUE]% Giáp thú cưng và tay sai trong [DURATION]
+-[VALUE]% pet and minion Damage,-[VALUE]% sát thương thú cưng và tay sai
+-[VALUE]% pet and minion Damage for [DURATION],-[VALUE]% sát thương thú cưng và tay sai trong [DURATION]
+-[VALUE]% pet and minion Health,-[VALUE]% Máu thú cưng và tay sai
+-[VALUE]% pet and minion Health for [DURATION],-[VALUE]% Máu thú cưng và tay sai trong [DURATION]
+-[VALUE]% pet and minion Speed,-[VALUE]% Tốc độ thú cưng và tay sai
+-[VALUE]% pet and minion Speed for [DURATION],-[VALUE]% Tốc độ thú cưng và tay sai trong [DURATION]
+-[VALUE]% to [DMGTYPE] Armor,-[VALUE]% Giáp [DMGTYPE]
+-[VALUE]% to [DMGTYPE] Armor for [DURATION],-[VALUE]% Giáp [DMGTYPE] trong [DURATION]
+-[VALUE]% to skill mana cost,-[VALUE]% mana tiêu hao của kỹ năng
+-[VALUE]% to skill mana cost for [DURATION],-[VALUE]% mana tiêu hao của kỹ năng trong [DURATION]
+-[VALUE]% |c00ff9933Charge|u lost per second due to decay,-[VALUE]% |c00ff9933Tích lũy|u mất mỗi giây do suy giảm
+-[VALUE]% |c00ff9933Charge|u lost per second due to decay during the next [DURATION],-[VALUE]% |c00ff9933Tích lũy|u mất mỗi giây do suy giảm trong [DURATION] tới
+"-[VALUE]m to Bow, Crossbow, Pistol and Wand range","-[VALUE]m tầm bắn Cung, Nỏ, Súng lục và Đũa phép"
+"-[VALUE]m to Bow, Crossbow, Pistol and Wand range for [DURATION]","-[VALUE]m tầm bắn Cung, Nỏ, Súng lục và Đũa phép trong [DURATION]"
+-[VALUE_OT] [DMGTYPE] Damage,-[VALUE_OT] sát thương [DMGTYPE]
+-[VALUE_OT] [DMGTYPE] Damage over [DURATION],-[VALUE_OT] sát thương [DMGTYPE] trong [DURATION]
+All Armor reduced by [VALUE],Mọi loại Giáp giảm [VALUE]
+All Armor reduced by [VALUE] for [DURATION],Mọi loại Giáp giảm [VALUE] trong [DURATION]
+All Armor reduced by [VALUE] per hit,Mọi loại Giáp giảm [VALUE] mỗi đòn
+All Armor reduced by [VALUE] per hit for [DURATION],Mọi loại Giáp giảm [VALUE] mỗi đòn trong [DURATION]
+Arbiter Hit Counter,Bộ đếm đòn Arbiter
+Attack Speed reduced by [VALUE]%,Tốc độ đánh giảm [VALUE]%
+Attack Speed reduced by [VALUE]% for [DURATION],Tốc độ đánh giảm [VALUE]% trong [DURATION]
+Avatar State,Trạng thái hóa thân
+Awards [VALUE] Stat Point(s),Thưởng [VALUE] điểm chỉ số
+Berserker Rage State,Trạng thái Cuồng nộ Berserker
+Berserker retaliate,Berserker phản đòn
+Blood Combo Stat,
+Burning,Đang cháy
+Cast Speed reduced by [VALUE]%,Tốc độ thi triển giảm [VALUE]%
+Cast Speed reduced by [VALUE]% for [DURATION],Tốc độ thi triển giảm [VALUE]% trong [DURATION]
+Champ Shield,Khiên tinh anh
+Champions Slain,Tinh anh đã hạ
+Character Damage Max,Sát thương tối đa nhân vật
+Character Level,Cấp nhân vật
+Charge Percent,Phần trăm tích lũy
+Consume Dead,Hấp thụ xác chết
+Consumes [VALUE]% |c00ff9933Charge|u,Tiêu [VALUE]% |c00ff9933Tích lũy|u
+Consumes [VALUE]% |c00ff9933Charge|u per second over [DURATION],Tiêu [VALUE]% |c00ff9933Tích lũy|u mỗi giây trong [DURATION]
+Create Waypoint Portal,Tạo cổng dịch chuyển
+Critical Hit Chance reduced by [VALUE]%,Tỉ lệ chí mạng giảm [VALUE]%
+Critical Hit Chance reduced by [VALUE]% for [DURATION],Tỉ lệ chí mạng giảm [VALUE]% trong [DURATION]
+Current Player Skill Pts,Điểm kỹ năng hiện có
+Current Player Stat Pts,Điểm chỉ số hiện có
+Current [NAME] cooldown incerased by [VALUE] seconds,Hồi chiêu hiện tại của [NAME] tăng [VALUE] giây
+Current [NAME] cooldown reduced by [VALUE] seconds,Hồi chiêu hiện tại của [NAME] giảm [VALUE] giây
+Decreases charges in meter by [VALUE],Giảm [VALUE] điện tích trong thanh
+Decreases charges in meter by [VALUE] for [DURATION],Giảm [VALUE] điện tích trong thanh trong [DURATION]
+Default: Converts all Charge Percent to stat,Mặc định: Chuyển toàn bộ phần trăm tích lũy thành chỉ số
+Default: Converts all charge to stat.,Mặc định: Chuyển toàn bộ tích lũy thành chỉ số.
+Desummon a [NAME],Hủy triệu hồi [NAME]
+Disenchant items into gold or a chance for a rare gem,Gỡ phù phép vật phẩm để lấy vàng hoặc cơ hội nhận ngọc hiếm
+Effect Level,Cấp hiệu ứng
+Electric Combo Stat,
+Electrified,Nhiễm điện
+Explosion On Death,Nổ khi chết
+Ezrohir Slain,Ezrohir đã hạ
+Fades Unit Out,Làm mờ dần
+Fire Combo Stat,
+Frozen,Đóng băng
+GUTPUNCHED,BỊ ĐẤM BỤNG
+Generates [VALUE]% |c00ff9933Charge|u,Tạo [VALUE]% |c00ff9933Tích lũy|u
+Generates [VALUE]% |c00ff9933Charge|u per second over [DURATION],Tạo [VALUE]% |c00ff9933Tích lũy|u mỗi giây trong [DURATION]
+GoalFlag1,
+Goblins Slain,Goblin đã hạ
+Gold found is decreased by [VALUE]%,Vàng tìm được giảm [VALUE]%
+Gold found is decreased by [VALUE]% for [DURATION],Vàng tìm được giảm [VALUE]% trong [DURATION]
+Hit Counter Sequential,
+Hit Counter Simultaneous,
+Ice Combo Stat,
+Identify Item,Giám định vật phẩm
+Immobilized,Bất động
+Increases charges in meter by [VALUE],Tăng [VALUE] điện tích trong thanh
+Increases charges in meter by [VALUE] for [DURATION],Tăng [VALUE] điện tích trong thanh trong [DURATION]
+Kills unit immediately,Giết mục tiêu ngay lập tức
+Learn [NAME],Học [NAME]
+Leyline Buff,
+Leyline Creation Counter,
+Max Mana,Mana tối đa
+Mechanical Enemies Slain,Kẻ địch máy móc đã hạ
+Minions Deal -[VALUE_OT] [DMGTYPE] Damage,Tay sai gây -[VALUE_OT] sát thương [DMGTYPE]
+Minions Deal -[VALUE_OT] [DMGTYPE] Damage over [DURATION],Tay sai gây -[VALUE_OT] sát thương [DMGTYPE] trong [DURATION]
+Minions Deal [VALUE] [DMGTYPE] Damage,Tay sai gây [VALUE] sát thương [DMGTYPE]
+Minions Deal [VALUE_OT] [DMGTYPE] Damage over [DURATION],Tay sai gây [VALUE_OT] sát thương [DMGTYPE] trong [DURATION]
+Monsters Slain,Quái vật đã hạ
+Movement Speed reduced by [VALUE]%,Tốc độ di chuyển giảm [VALUE]%
+Movement Speed reduced by [VALUE]% for [DURATION],Tốc độ di chuyển giảm [VALUE]% trong [DURATION]
+Mycons Slain,Mycon đã hạ
+Netherim Slain,Netherim đã hạ
+Number of Attacks,Số đòn tấn công
+"Only 1 of these can be active, highest priority on unit, then on shield, then default affix",
+Permanently decreases Dexterity by [VALUE],Giảm vĩnh viễn [VALUE] Khéo léo
+Permanently decreases Focus by [VALUE],Giảm vĩnh viễn [VALUE] Tập trung
+Permanently decreases Health by [VALUE],Giảm vĩnh viễn [VALUE] Máu
+Permanently decreases Mana by [VALUE],Giảm vĩnh viễn [VALUE] Mana
+Permanently decreases Strength by [VALUE],Giảm vĩnh viễn [VALUE] Sức mạnh
+Permanently decreases Vitality by [VALUE],Giảm vĩnh viễn [VALUE] Thể lực
+Permanently increases Dexterity by [VALUE],Tăng vĩnh viễn [VALUE] Khéo léo
+Permanently increases Focus by [VALUE],Tăng vĩnh viễn [VALUE] Tập trung
+Permanently increases Health by [VALUE],Tăng vĩnh viễn [VALUE] Máu
+Permanently increases Mana by [VALUE],Tăng vĩnh viễn [VALUE] Mana
+Permanently increases Strength by [VALUE],Tăng vĩnh viễn [VALUE] Sức mạnh
+Permanently increases Vitality by [VALUE],Tăng vĩnh viễn [VALUE] Thể lực
+Player Maxed Charge,Người chơi đầy tích lũy
+Poison Combo Stat,
+Poisoned,Trúng độc
+Pulls target closer,Kéo mục tiêu lại gần
+Rage,Cuồng nộ
+Railman Charge,
+Refund all Skill Points,Hoàn lại toàn bộ điểm kỹ năng
+Removes [VALUE] Stat Point(s),Trừ [VALUE] điểm chỉ số
+Removes current cooldown on [NAME],Xóa hồi chiêu hiện tại của [NAME]
+Set current [NAME] cooldown to [VALUE] seconds,Đặt hồi chiêu hiện tại của [NAME] thành [VALUE] giây
+Sets unit visible,Làm mục tiêu hiện hình
+Shadow Bind Stat,
+Shield Armor,Giáp khiên
+Silence,Câm lặng
+Silence for [DURATION],Câm lặng trong [DURATION]
+Spiders Slain,Nhện đã hạ
+Sturmbeorn Slain,Sturmbeorn đã hạ
+Swaps pos with pet,Đổi chỗ với thú cưng
+Swaps pos with pet in [VALUE] seconds,Đổi chỗ với thú cưng sau [VALUE] giây
+Target Locked,Đã khóa mục tiêu
+Target Locked for [DURATION] seconds,Khóa mục tiêu trong [DURATION] giây
+Time until |c00ff9933Charge|u decay increased by [VALUE] seconds,Thời gian trước khi |c00ff9933Tích lũy|u suy giảm tăng [VALUE] giây
+Time until |c00ff9933Charge|u decay increased by [VALUE] seconds for [DURATION],Thời gian trước khi |c00ff9933Tích lũy|u suy giảm tăng [VALUE] giây trong [DURATION]
+Time until |c00ff9933Charge|u decay reduced by [VALUE] seconds,Thời gian trước khi |c00ff9933Tích lũy|u suy giảm giảm [VALUE] giây
+Time until |c00ff9933Charge|u decay reduced by [VALUE] seconds for [DURATION],Thời gian trước khi |c00ff9933Tích lũy|u suy giảm giảm [VALUE] giây trong [DURATION]
+Transform into a [NAME] for [VALUE1ASDURATION],Biến thành [NAME] trong [VALUE1ASDURATION]
+Transform into a [NAME] permanently,Biến thành [NAME] vĩnh viễn
+Transformation time is decreased by [VALUE]%,Thời gian biến hình giảm [VALUE]%
+Transformation time is decreased by [VALUE]% for [DURATION].,Thời gian biến hình giảm [VALUE]% trong [DURATION].
+Transformation time is increased by [VALUE]%,Thời gian biến hình tăng [VALUE]%
+Transformation time is incresed by [VALUE]% for [DURATION].,Thời gian biến hình tăng [VALUE]% trong [DURATION].
+Trogs Slain,Trog đã hạ
+Tu'tarans Slain,Tu'taran đã hạ
+Undead Dwarves Slain,Người lùn bất tử đã hạ
+Undead Slain,Xác sống đã hạ
+Varkolyn Slain,Varkolyn đã hạ
+Warps to a specific dungeon,Dịch chuyển tới một hầm ngục nhất định
+[DMGTYPE] Armor reduced by [VALUE],Giáp [DMGTYPE] giảm [VALUE]
+[DMGTYPE] Armor reduced by [VALUE] for [DURATION],Giáp [DMGTYPE] giảm [VALUE] trong [DURATION]
+[DMGTYPE] Damage Taken increased by [VALUE],Sát thương [DMGTYPE] nhận vào tăng [VALUE]
+[DMGTYPE] Damage Taken increased by [VALUE] for [DURATION],Sát thương [DMGTYPE] nhận vào tăng [VALUE] trong [DURATION]
+[DMGTYPE] Damage Taken is increased by [VALUE]% for [DURATION],Sát thương [DMGTYPE] nhận vào tăng [VALUE]% trong [DURATION]
+[DMGTYPE] Damage Taken is reduced by [VALUE]% ,Sát thương [DMGTYPE] nhận vào giảm [VALUE]% 
+[DMGTYPE] Damage Taken is reduced by [VALUE]% for [DURATION],Sát thương [DMGTYPE] nhận vào giảm [VALUE]% trong [DURATION]
+[DMGTYPE] Damage Taken reduced by [VALUE],Sát thương [DMGTYPE] nhận vào giảm [VALUE]
+[DMGTYPE] Damage Taken reduced by [VALUE] for [DURATION],Sát thương [DMGTYPE] nhận vào giảm [VALUE] trong [DURATION]
+[DMGTYPE] Damage reduced by [VALUE]%,Sát thương [DMGTYPE] giảm [VALUE]%
+[DMGTYPE] Damage reduced by [VALUE]% for [DURATION],Sát thương [DMGTYPE] giảm [VALUE]% trong [DURATION]
+[VALUE1ASDURATION] summon duration,[VALUE1ASDURATION] thời gian triệu hồi
+[VALUE1]% chance to teleport target [VALUE3]-[VALUE4] yards away,[VALUE1]% tỉ lệ dịch chuyển mục tiêu ra xa [VALUE3]-[VALUE4] thước
+[VALUE3]% chance of [VALUE]% Blindness,[VALUE3]% tỉ lệ gây [VALUE]% Mù
+[VALUE3]% chance of [VALUE]% Blindness for [DURATION],[VALUE3]% tỉ lệ gây [VALUE]% Mù trong [DURATION]
+[VALUE3]% chance to spawn [VALUE1] units,[VALUE3]% tỉ lệ sinh ra [VALUE1] đơn vị
+[VALUE3]% chance to spawn [VALUE1] units on death,[VALUE3]% tỉ lệ sinh ra [VALUE1] đơn vị khi chết
+[VALUE3]% chance to spawn [VALUE1] units on death over [DURATION],[VALUE3]% tỉ lệ sinh ra [VALUE1] đơn vị khi chết trong [DURATION]
+[VALUE3]% chance to spawn [VALUE1] units over [DURATION],[VALUE3]% tỉ lệ sinh ra [VALUE1] đơn vị trong [DURATION]
+[VALUE5]% chance to inflict +[VALUE] [DMGTYPE] Damage,[VALUE5]% tỉ lệ gây +[VALUE] sát thương [DMGTYPE]
+[VALUE5]% chance to inflict -[VALUE] [DMGTYPE] Damage,[VALUE5]% tỉ lệ gây -[VALUE] sát thương [DMGTYPE]
+[VALUE5]% chance to inflict -[VALUE_OT] [DMGTYPE] Damage over [DURATION],[VALUE5]% tỉ lệ gây -[VALUE_OT] sát thương [DMGTYPE] trong [DURATION]
+[VALUE5]% chance to inflict [VALUE_OT] [DMGTYPE] Damage over [DURATION],[VALUE5]% tỉ lệ gây [VALUE_OT] sát thương [DMGTYPE] trong [DURATION]
+[VALUE] Emotional Damage,[VALUE] Sát thương tinh thần
+[VALUE] Futuristicness,[VALUE] Độ tương lai
+[VALUE] Health recovery over [DURATION],Hồi [VALUE] máu trong [DURATION]
+[VALUE] Health recovery per second,Hồi [VALUE] máu mỗi giây
+[VALUE] Health steal to master on Hit,[VALUE] máu hút cho chủ mỗi đòn trúng
+[VALUE] Health steal to master on Hit for [DURATION],[VALUE] máu hút cho chủ mỗi đòn trúng trong [DURATION]
+[VALUE] Health stolen on hit,Hút [VALUE] máu mỗi đòn trúng
+[VALUE] Health stolen on hit for [DURATION],Hút [VALUE] máu mỗi đòn trúng trong [DURATION]
+[VALUE] Mana recovery,Hồi [VALUE] mana
+[VALUE] Mana recovery over [DURATION],Hồi [VALUE] mana trong [DURATION]
+[VALUE] Mana recovery per second,Hồi [VALUE] mana mỗi giây
+[VALUE] Mana stolen on hit,Hút [VALUE] mana mỗi đòn trúng
+[VALUE] Mana stolen on hit for [DURATION],Hút [VALUE] mana mỗi đòn trúng trong [DURATION]
+[VALUE] Noodle Arms,[VALUE] Tay mì sợi
+[VALUE] Socks,[VALUE] Tất
+[VALUE] [DMGTYPE] Damage Reflected,[VALUE] sát thương [DMGTYPE] phản lại
+[VALUE] [DMGTYPE] Damage Reflected for [DURATION],[VALUE] sát thương [DMGTYPE] phản lại trong [DURATION]
+[VALUE] decreased Gold Drop,[VALUE] vàng rơi giảm
+[VALUE] decreased Gold Drop for [DURATION],[VALUE] vàng rơi giảm trong [DURATION]
+[VALUE] points of [DMGTYPE] Damage Absorption,Hấp thụ [VALUE] điểm sát thương [DMGTYPE]
+[VALUE] points of [DMGTYPE] Damage Absorption for [DURATION],Hấp thụ [VALUE] điểm sát thương [DMGTYPE] trong [DURATION]
+[VALUE]% Chance to Stop [NAME],[VALUE]% tỉ lệ chặn [NAME]
+[VALUE]% Damage bonus when dual-wielding,[VALUE]% sát thương cộng thêm khi song thủ
+[VALUE]% Damage penalty when dual-wielding,[VALUE]% sát thương bị giảm khi song thủ
+[VALUE]% Damage penalty when dual-wielding for [DURATION],[VALUE]% sát thương bị giảm khi song thủ trong [DURATION]
+[VALUE]% Damage reflected back on attacker,[VALUE]% sát thương phản lại kẻ tấn công
+[VALUE]% Damage reflected back on attacker for [DURATION],[VALUE]% sát thương phản lại kẻ tấn công trong [DURATION]
+[VALUE]% Health recovery,Hồi [VALUE]% máu
+[VALUE]% Health recovery over [DURATION],Hồi [VALUE]% máu trong [DURATION]
+[VALUE]% Health stolen,Hút [VALUE]% máu
+[VALUE]% Health stolen for [DURATION],Hút [VALUE]% máu trong [DURATION]
+[VALUE]% Health stolen to master,[VALUE]% máu hút cho chủ
+[VALUE]% Health stolen to master for [DURATION],[VALUE]% máu hút cho chủ trong [DURATION]
+[VALUE]% Immobilization Resistance,[VALUE]% Kháng bất động
+[VALUE]% Immobilization Resistance for [DURATION],[VALUE]% Kháng bất động trong [DURATION]
+[VALUE]% Increased Chance to Miss,Tăng [VALUE]% tỉ lệ đánh trượt
+[VALUE]% Increased Chance to Miss for [DURATION],Tăng [VALUE]% tỉ lệ đánh trượt trong [DURATION]
+[VALUE]% Interrupt chance,[VALUE]% Tỉ lệ ngắt đòn
+[VALUE]% Knock Back Resistance,[VALUE]% Kháng đẩy lùi
+[VALUE]% Knock Back Resistance for [DURATION],[VALUE]% Kháng đẩy lùi trong [DURATION]
+[VALUE]% Mana stolen,Hút [VALUE]% mana
+[VALUE]% Mana stolen for [DURATION],Hút [VALUE]% mana trong [DURATION]
+[VALUE]% Resistance to Charm,[VALUE]% Kháng mê hoặc
+[VALUE]% Resistance to Flee,[VALUE]% Kháng hoảng sợ
+[VALUE]% Resistance to Silence,[VALUE]% Kháng câm lặng
+[VALUE]% Sight Bonus,[VALUE]% Tầm nhìn
+[VALUE]% Sight Bonus for [DURATION],[VALUE]% Tầm nhìn trong [DURATION]
+[VALUE]% Sight Reduction for [DURATION],Giảm [VALUE]% tầm nhìn trong [DURATION]
+[VALUE]% Slow Resistance,[VALUE]% Kháng làm chậm
+[VALUE]% Slow Resistance for [DURATION],[VALUE]% Kháng làm chậm trong [DURATION]
+[VALUE]% Stun Resistance,[VALUE]% Kháng choáng
+[VALUE]% Stun Resistance for [DURATION],[VALUE]% Kháng choáng trong [DURATION]
+[VALUE]% View Angle Bonus,[VALUE]% Góc nhìn
+[VALUE]% View Angle Bonus for [DURATION],[VALUE]% Góc nhìn trong [DURATION]
+[VALUE]% View Angle Reduction,Giảm [VALUE]% góc nhìn
+[VALUE]% View Angle Reduction for [DURATION],Giảm [VALUE]% góc nhìn trong [DURATION]
+[VALUE]% bonus to Critical Damage,[VALUE]% sát thương chí mạng cộng thêm
+[VALUE]% bonus to Critical Damage for [DURATION],[VALUE]% sát thương chí mạng cộng thêm trong [DURATION]
+[VALUE]% chance for owner to retarget unit in [VALUE2] meters,[VALUE]% tỉ lệ chủ nhân đổi mục tiêu trong phạm vi [VALUE2] mét
+[VALUE]% chance for owner to retarget unit in [VALUE2] meters for [DURATION] seconds,[VALUE]% tỉ lệ chủ nhân đổi mục tiêu trong phạm vi [VALUE2] mét trong [DURATION] giây
+[VALUE]% chance of Blindness,[VALUE]% tỉ lệ gây Mù
+[VALUE]% chance of Blindness for [DURATION],[VALUE]% tỉ lệ gây Mù trong [DURATION]
+[VALUE]% chance on kill to [NAME],[VALUE]% tỉ lệ khi hạ gục sẽ [NAME]
+[VALUE]% chance that target Flees for [DURATION],[VALUE]% tỉ lệ khiến mục tiêu bỏ chạy trong [DURATION]
+[VALUE]% chance to Block,[VALUE]% tỉ lệ đỡ đòn
+[VALUE]% chance to Block for [DURATION],[VALUE]% tỉ lệ đỡ đòn trong [DURATION]
+[VALUE]% chance to Burn,[VALUE]% tỉ lệ gây Bỏng
+[VALUE]% chance to Burn for [DURATION],[VALUE]% tỉ lệ gây Bỏng trong [DURATION]
+[VALUE]% chance to Freeze,[VALUE]% tỉ lệ gây Đóng băng
+[VALUE]% chance to Freeze for [DURATION],[VALUE]% tỉ lệ gây Đóng băng trong [DURATION]
+[VALUE]% chance to Poison,[VALUE]% tỉ lệ gây Độc
+[VALUE]% chance to Poison for [DURATION],[VALUE]% tỉ lệ gây Độc trong [DURATION]
+[VALUE]% chance to Shock,[VALUE]% tỉ lệ gây Sốc
+[VALUE]% chance to Shock for [DURATION],[VALUE]% tỉ lệ gây Sốc trong [DURATION]
+[VALUE]% chance to Stun target,[VALUE]% tỉ lệ làm choáng mục tiêu
+[VALUE]% chance to Stun target for [DURATION],[VALUE]% tỉ lệ làm choáng mục tiêu trong [DURATION]
+[VALUE]% chance to agro monsters [VALUE2] meters away,[VALUE]% tỉ lệ thu hút quái vật trong phạm vi [VALUE2] mét
+[VALUE]% chance to agro monsters [VALUE2] meters away for [DURATION],[VALUE]% tỉ lệ thu hút quái vật trong phạm vi [VALUE2] mét trong [DURATION]
+[VALUE]% chance to break enemy shields,[VALUE]% tỉ lệ phá khiên kẻ địch
+[VALUE]% chance to cast [NAME],[VALUE]% tỉ lệ thi triển [NAME]
+[VALUE]% chance to cast [NAME] at target,[VALUE]% tỉ lệ thi triển [NAME] vào mục tiêu
+[VALUE]% chance to cast [NAME] at target for [DURATION],[VALUE]% tỉ lệ thi triển [NAME] vào mục tiêu trong [DURATION]
+[VALUE]% chance to cast [NAME] for [DURATION],[VALUE]% tỉ lệ thi triển [NAME] trong [DURATION]
+[VALUE]% chance to cast [NAME] from target,[VALUE]% tỉ lệ thi triển [NAME] từ mục tiêu
+[VALUE]% chance to cast [NAME] from target for [DURATION],[VALUE]% tỉ lệ thi triển [NAME] từ mục tiêu trong [DURATION]
+[VALUE]% chance to cast [NAME] on death,[VALUE]% tỉ lệ thi triển [NAME] khi chết
+[VALUE]% chance to cast [NAME] on death for [DURATION],[VALUE]% tỉ lệ thi triển [NAME] khi chết trong [DURATION]
+[VALUE]% chance to cast [NAME] on kill,[VALUE]% tỉ lệ thi triển [NAME] khi hạ gục
+[VALUE]% chance to cast [NAME] on kill for [DURATION],[VALUE]% tỉ lệ thi triển [NAME] khi hạ gục trong [DURATION]
+[VALUE]% chance to cast [NAME] on strike,[VALUE]% tỉ lệ thi triển [NAME] khi ra đòn
+[VALUE]% chance to cast [NAME] on strike for [DURATION],[VALUE]% tỉ lệ thi triển [NAME] khi ra đòn trong [DURATION]
+[VALUE]% chance to cast [NAME] on target,[VALUE]% tỉ lệ thi triển [NAME] lên mục tiêu
+[VALUE]% chance to cast [NAME] on target for [DURATION],[VALUE]% tỉ lệ thi triển [NAME] lên mục tiêu trong [DURATION]
+[VALUE]% chance to cast [NAME] when you get hit,[VALUE]% tỉ lệ thi triển [NAME] khi bị đánh trúng
+[VALUE]% chance to cast [NAME] when you get hit for [DURATION],[VALUE]% tỉ lệ thi triển [NAME] khi bị đánh trúng trong [DURATION]
+[VALUE]% chance to charm target for [DURATION],[VALUE]% tỉ lệ mê hoặc mục tiêu trong [DURATION]
+[VALUE]% chance to disarm traps,[VALUE]% tỉ lệ vô hiệu bẫy
+[VALUE]% chance to disarm traps for [DURATION],[VALUE]% tỉ lệ vô hiệu bẫy trong [DURATION]
+[VALUE]% chance to disarm traps for [DURATION].,[VALUE]% tỉ lệ vô hiệu bẫy trong [DURATION].
+[VALUE]% chance to immobilize Target,[VALUE]% tỉ lệ làm bất động mục tiêu
+[VALUE]% chance to immobilize Target for [DURATION],[VALUE]% tỉ lệ làm bất động mục tiêu trong [DURATION]
+[VALUE]% chance to reflect missiles at [VALUE3AND4]% weapon DPS,[VALUE]% tỉ lệ phản đạn với [VALUE3AND4]% DPS vũ khí
+[VALUE]% chance to reflect missiles at [VALUE3AND4]% weapon DPS\n     for [DURATION],[VALUE]% tỉ lệ phản đạn với [VALUE3AND4]% DPS vũ khí\n     trong [DURATION]
+[VALUE]% decrease in magic-finding Luck,Giảm [VALUE]% may mắn tìm đồ ma thuật
+[VALUE]% decrease in magic-finding Luck for [DURATION],Giảm [VALUE]% may mắn tìm đồ ma thuật trong [DURATION]
+[VALUE]% decrease in the amount of experience gained,Giảm [VALUE]% kinh nghiệm nhận được
+[VALUE]% decrease in the amount of experience gained [DURATION],Giảm [VALUE]% kinh nghiệm nhận được [DURATION]
+[VALUE]% decrease in the amount of fame gained,Giảm [VALUE]% danh vọng nhận được
+[VALUE]% decrease in the amount of fame gained for [DURATION],Giảm [VALUE]% danh vọng nhận được trong [DURATION]
+[VALUE]% decreased Fishing Luck,Giảm [VALUE]% may mắn câu cá
+[VALUE]% decreased Fishing Luck for [DURATION],Giảm [VALUE]% may mắn câu cá trong [DURATION]
+[VALUE]% decreased pet town travel time,Giảm [VALUE]% thời gian thú cưng đi thị trấn
+[VALUE]% decreased pet town travel time for [DURATION],Giảm [VALUE]% thời gian thú cưng đi thị trấn trong [DURATION]
+[VALUE]% faster movement speed,Tăng [VALUE]% tốc độ di chuyển
+[VALUE]% faster movement speed for [DURATION],Tăng [VALUE]% tốc độ di chuyển trong [DURATION]
+[VALUE]% improvement in vendor prices,Giá thương nhân tốt hơn [VALUE]%
+[VALUE]% improvement in vendor prices for [DURATION],Giá thương nhân tốt hơn [VALUE]% trong [DURATION]
+[VALUE]% increase in Fumble Chance,Tăng [VALUE]% tỉ lệ hụt tay
+[VALUE]% increase in Fumble Chance for [DURATION],Tăng [VALUE]% tỉ lệ hụt tay trong [DURATION]
+[VALUE]% increase in Fumble Damage Penalty,Tăng [VALUE]% mức giảm sát thương khi hụt tay
+[VALUE]% increase in Fumble Damage Penalty for [DURATION],Tăng [VALUE]% mức giảm sát thương khi hụt tay trong [DURATION]
+[VALUE]% increase in magic-finding Luck,Tăng [VALUE]% may mắn tìm đồ ma thuật
+[VALUE]% increase in magic-finding Luck for [DURATION],Tăng [VALUE]% may mắn tìm đồ ma thuật trong [DURATION]
+[VALUE]% increase in the amount of experience gained,Tăng [VALUE]% kinh nghiệm nhận được
+[VALUE]% increase in the amount of experience gained for [DURATION],Tăng [VALUE]% kinh nghiệm nhận được trong [DURATION]
+[VALUE]% increase in the amount of fame gained,Tăng [VALUE]% danh vọng nhận được
+[VALUE]% increase in the amount of fame gained for [DURATION],Tăng [VALUE]% danh vọng nhận được trong [DURATION]
+[VALUE]% increase in the amount of gold found,Tăng [VALUE]% lượng vàng tìm được
+[VALUE]% increase in the amount of gold found for [DURATION],Tăng [VALUE]% lượng vàng tìm được trong [DURATION]
+[VALUE]% increased Fishing Luck,Tăng [VALUE]% may mắn câu cá
+[VALUE]% increased Fishing Luck for [DURATION],Tăng [VALUE]% may mắn câu cá trong [DURATION]
+[VALUE]% increased level requirements,Tăng [VALUE]% yêu cầu cấp
+[VALUE]% increased level requirements for [DURATION],Tăng [VALUE]% yêu cầu cấp trong [DURATION]
+[VALUE]% increased pet town travel time,Tăng [VALUE]% thời gian thú cưng đi thị trấn
+[VALUE]% increased pet town travel time for [DURATION],Tăng [VALUE]% thời gian thú cưng đi thị trấn trong [DURATION]
+[VALUE]% penalty to Critical Damage,Giảm [VALUE]% sát thương chí mạng
+[VALUE]% penalty to Critical Damage for [DURATION],Giảm [VALUE]% sát thương chí mạng trong [DURATION]
+[VALUE]% reduced item level requirements,Giảm [VALUE]% yêu cầu cấp vật phẩm
+[VALUE]% reduced item level requirements for [DURATION],Giảm [VALUE]% yêu cầu cấp vật phẩm trong [DURATION]
+[VALUE]% reduction in Fumble Chance,Giảm [VALUE]% tỉ lệ hụt tay
+[VALUE]% reduction in Fumble Chance for [DURATION],Giảm [VALUE]% tỉ lệ hụt tay trong [DURATION]
+[VALUE]% reduction in Fumble Damage Penalty,Giảm [VALUE]% mức giảm sát thương khi hụt tay
+[VALUE]% reduction in Fumble Damage Penalty for [DURATION],Giảm [VALUE]% mức giảm sát thương khi hụt tay trong [DURATION]
+[VALUE]% resistance to Blindness,[VALUE]% kháng Mù
+[VALUE]% resistance to Blindness for [DURATION],[VALUE]% kháng Mù trong [DURATION]
+[VALUE]% resistance to Teleportation,[VALUE]% kháng dịch chuyển
+[VALUE]% resistance to Teleportation for [DURATION],[VALUE]% kháng dịch chuyển trong [DURATION]
+[VALUE]% sight range reduction,Giảm [VALUE]% tầm nhìn
+[VALUE]% |c00ff9933Charge|u rate penalty,Giảm [VALUE]% tốc độ |c00ff9933Tích lũy|u
+[VALUE]% |c00ff9933Charge|u rate penalty for [DURATION],Giảm [VALUE]% tốc độ |c00ff9933Tích lũy|u trong [DURATION]
+[VALUE_OT] [DMGTYPE] Damage over [DURATION],[VALUE_OT] sát thương [DMGTYPE] trong [DURATION]
+chance to Block reduced by [VALUE]%,Tỉ lệ đỡ đòn giảm [VALUE]%
+chance to Block reduced by [VALUE]% for [DURATION],Tỉ lệ đỡ đòn giảm [VALUE]% trong [DURATION]
+character dps best,
+character max damage righthand,
+mana,mana
+railman bonus,
+zombieslayer,
+|c00ff9933Charge|u decay rate decreased by [VALUE]%,Tốc độ suy giảm |c00ff9933Tích lũy|u giảm [VALUE]%
+|c00ff9933Charge|u decay rate decreased by [VALUE]% for [DURATION],Tốc độ suy giảm |c00ff9933Tích lũy|u giảm [VALUE]% trong [DURATION]
+|c00ff9933Charge|u rate increased by [VALUE]%,Tốc độ |c00ff9933Tích lũy|u tăng [VALUE]%
+|c00ff9933Charge|u rate increased by [VALUE]% for [DURATION],Tốc độ |c00ff9933Tích lũy|u tăng [VALUE]% trong [DURATION]
+|cFFFF0000CHEATED ITEM|u,|cFFFF0000VẬT PHẨM GIAN LẬN|u
+|cffff0000[VALUE] Health loss over [DURATION]|u,|cffff0000Mất [VALUE] máu trong [DURATION]|u
+|cffff0000[VALUE] Health loss per second!|u,|cffff0000Mất [VALUE] máu mỗi giây!|u
+|cffff0000[VALUE] Mana loss over [DURATION]|u,|cffff0000Mất [VALUE] mana trong [DURATION]|u
+|cffff0000[VALUE] Mana loss per second!|u,|cffff0000Mất [VALUE] mana mỗi giây!|u

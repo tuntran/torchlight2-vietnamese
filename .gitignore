@@ -2,3 +2,5 @@ extracted/
 backup/
 *.PAK
 *.pak
+.venv/
+build/
