@@ -22,18 +22,18 @@ english,vietnamese
 - Complete,- Hoàn thành
 -Firewall Errors Detected-\nPlease Check Your Firewall Settings,-Phát hiện lỗi tường lửa-\nVui lòng kiểm tra cài đặt tường lửa
 -Strict NAT Detected-\nSome games may not be reachable.,-Phát hiện NAT nghiêm ngặt-\nCó thể không vào được một số game.
-/EMOTE,
-0,
-0GP,
+/EMOTE,/EMOTE
+0,0
+0GP,0GP
 1 or More Mods Missing,Thiếu 1 hoặc nhiều mod
-11,
+11,11
 120 FPS (High Refresh Rate),120 FPS (Tần số quét cao)
-200/200,
+200/200,200/200
 3D Render Scale,Tỉ lệ dựng hình 3D
 3D Render Scale draws the game world at a lower resolution.\nThe interface stays sharp. Lowering it improves frame rate.,Tỉ lệ dựng hình 3D vẽ thế giới game ở độ phân giải thấp hơn.\nGiao diện vẫn sắc nét. Giảm xuống giúp tăng FPS.
-3x,
+3x,3x
 4-device limit reached,Đã đạt giới hạn 4 thiết bị
-9999,
+9999,9999
 <STAT1> degrees,<STAT1> độ
 <STAT1> meters,<STAT1> mét
 <STAT1> seconds,<STAT1> giây
@@ -76,7 +76,7 @@ Additonal damage applied to target \nwhen hit with a Critical attack,Sát thươ
 "Additonal range on missile weapons. \nThis applies to bows, crossbows, pistols, rifles and wands.","Tầm bắn cộng thêm cho vũ khí tầm xa. \nÁp dụng cho cung, nỏ, súng lục, súng trường và đũa phép."
 Adjust,Điều chỉnh
 Adjusted range of this weapon,Tầm đánh đã điều chỉnh của vũ khí này
-Aegis,
+Aegis,Aegis
 Aegis Skills,Kỹ năng Aegis
 After the Alchemist,Sau Alchemist
 Aggressive,Hung hăng
@@ -112,7 +112,7 @@ Armor for sale,Giáp đang bán
 "Armor is the amount of physical damage subtracted from incoming attacks. \nIf an attack is partially physical and partially elemental, the armor's effective \nreduction is proportionally scaled to the percentage of physical damage.","Giáp là lượng sát thương vật lý bị trừ khỏi đòn đánh nhận vào. \nNếu đòn đánh vừa vật lý vừa nguyên tố, mức giảm của giáp \nđược tính theo tỉ lệ phần sát thương vật lý."
 Armor/Trinkets,Giáp/Trang sức
 Armor\n(directly reduces incoming attack damage),Giáp\n(trực tiếp giảm sát thương nhận vào)
-ArtCoding\n\n|cFFF5DB94Armor Contest Winners|u\nHenrik Langergaard Jepsen\nIan Mayhew,
+ArtCoding\n\n|cFFF5DB94Armor Contest Winners|u\nHenrik Langergaard Jepsen\nIan Mayhew,ArtCoding\n\n|cFFF5DB94Thắng giải thi thiết kế giáp|u\nHenrik Langergaard Jepsen\nIan Mayhew
 Assign,Gán
 Assign slot,Gán ô
 Assign |cFFA1D0FCskills and consumables |uto the quick bar by drag and dropping them onto a slot or simply click on the slot to show a list of assignable options.,"Gán |cFFA1D0FCkỹ năng và vật phẩm tiêu hao |uvào thanh nhanh bằng cách kéo thả vào ô, hoặc bấm vào ô để xem danh sách có thể gán."
@@ -145,7 +145,7 @@ Axe,Rìu
 BATCH COUNT: <STAT1>\nBATCH UI COUNT: <STAT2>,SỐ BATCH: <STAT1>\nSỐ BATCH UI: <STAT2>
 BERSERKER CHARGE BAR,THANH TÍCH NỘ BERSERKER
 BIG TEXT,CHỮ LỚN
-BOSSNAME,
+BOSSNAME,BOSSNAME
 Back,Quay lại
 Bad Map: Dungeon not found,Bản đồ lỗi: Không tìm thấy hầm ngục
 Bag,Túi
@@ -162,7 +162,7 @@ Basic Attack,Đánh thường
 Befriend Player,Kết bạn với người chơi
 Belt,Thắt lưng
 Belt Slot (Empty),Ô thắt lưng (Trống)
-Berserker,
+Berserker,Berserker
 Best HP,HP tốt nhất
 Best HP/MP,HP/MP tốt nhất
 Best Health Potion,Bình máu tốt nhất
@@ -200,7 +200,7 @@ Bow,Cung
 Breakables,Vật phá được
 Breakables Broken,Vật đã phá
 Browse to Website,Mở trang web
-Bruce Miles\nLev Liberman\nLani Minella\nAnna Vocino\nRowell Gormon\nSusanna Burney\nMike Vaughn\nSam Brando\nKate Yeager\nBobby Baldwin\nEric Newsome\nPeta Johnson\nChris Ackerman\n\n|cFFF5DB94Recorded at|u\nPure Audio,
+Bruce Miles\nLev Liberman\nLani Minella\nAnna Vocino\nRowell Gormon\nSusanna Burney\nMike Vaughn\nSam Brando\nKate Yeager\nBobby Baldwin\nEric Newsome\nPeta Johnson\nChris Ackerman\n\n|cFFF5DB94Recorded at|u\nPure Audio,Bruce Miles\nLev Liberman\nLani Minella\nAnna Vocino\nRowell Gormon\nSusanna Burney\nMike Vaughn\nSam Brando\nKate Yeager\nBobby Baldwin\nEric Newsome\nPeta Johnson\nChris Ackerman\n\n|cFFF5DB94Thu âm tại|u\nPure Audio
 "Brutal and swift, Berserkers call upon powerful beast magic to augment their deadly combat skills.","Tàn bạo và nhanh nhẹn, Berserker dùng ma thuật thú dữ để tăng sức mạnh cho các kỹ năng cận chiến chết người."
 Bulk sell,Bán hàng loạt
 Busy,Bận
@@ -290,7 +290,7 @@ Collar Slot\n\n |c00ff9933The best way to find\nCollars is to fish in\ndangerous
 Combat Log,Nhật ký chiến đấu
 CombatLog,Nhật ký chiến đấu
 Combine ingredients\nto learn,Kết hợp nguyên liệu\nđể học
-ComboText,
+ComboText,ComboText
 Compatibility options,Tùy chọn tương thích
 Compatible rooms only,Chỉ phòng tương thích
 Complete,Hoàn thành
@@ -350,8 +350,8 @@ Critical Chance,Tỉ lệ chí mạng
 Critical Damage,Sát thương chí mạng
 Critical Damage Bonus,Sát thương chí mạng cộng thêm
 Crossbow,Nỏ
-Ctr,
-Ctrl,
+Ctr,Ctr
+Ctrl,Ctrl
 Ctrl-click to Split Stack,Ctrl-click để tách chồng
 Current Level: ,Cấp hiện tại: 
 Current Location,Vị trí hiện tại
@@ -360,7 +360,7 @@ Current Rank,Bậc hiện tại
 "Customize keys for skills, items and menus.","Tùy chỉnh phím cho kỹ năng, vật phẩm và menu."
 Cycle Skills Down,Đổi kỹ năng xuống
 Cycle Skills Up,Đổi kỹ năng lên
-DEMO,
+DEMO,DEMO
 Damage,Sát thương
 Damage Arc,Vòng sát thương
 Damage Dealt,Sát thương gây ra
@@ -368,7 +368,7 @@ Damage Per Second,Sát thương mỗi giây
 Damage Taken,Sát thương nhận vào
 Damage penalty applied to a Fumbled attack,Mức giảm sát thương của đòn Hụt tay
 Damage per Second,Sát thương mỗi giây
-Daphne Cabral\nEmily and Bunny\nGabbers\nKatie Garner\nZoey Baldree\nEmma June Baldree\nGearbox\nWade Callender\nDavid Eddings\nBen Donges\nFalcor \n,
+Daphne Cabral\nEmily and Bunny\nGabbers\nKatie Garner\nZoey Baldree\nEmma June Baldree\nGearbox\nWade Callender\nDavid Eddings\nBen Donges\nFalcor \n,Daphne Cabral\nEmily and Bunny\nGabbers\nKatie Garner\nZoey Baldree\nEmma June Baldree\nGearbox\nWade Callender\nDavid Eddings\nBen Donges\nFalcor \n
 Dead,Đã chết
 Deaths,Số lần chết
 Decline,Từ chối
@@ -424,7 +424,7 @@ EMBERMAGE CHARGE BAR,THANH TÍCH LŨY EMBERMAGE
 ENGINEER CHARGE BAR,THANH TÍCH LŨY ENGINEER
 ERROR,LỖI
 Easy,Dễ
-Echo Pass,
+Echo Pass,Echo Pass
 Electric,Điện
 Electric Armor,Giáp điện
 Electric Resist,Kháng điện
@@ -435,7 +435,7 @@ Elemental Damage Reductions,Giảm sát thương nguyên tố
 Elemental Damages,Sát thương nguyên tố
 Elite,Tinh nhuệ
 Ember Hammer,Búa Ember
-Embermage,
+Embermage,Embermage
 Emberquake,Địa chấn Ember
 Empty,Trống
 Empty Socket,Lỗ khảm trống
@@ -448,7 +448,7 @@ Enchanted,Đã phù phép
 Enchanter,Thợ phù phép
 "Enchanters can bestow new properties on your equipment.\n\nNot all Enchanters are the same - some can enchant an item only once, while others may do so 2 or more times.\n\nNot all Enchanters provide the same enchantments - some may even add sockets to your equipment.","Thợ phù phép có thể ban thuộc tính mới cho trang bị.\n\nMỗi thợ phù phép một khác - có người chỉ phù phép một lần, có người làm được 2 lần trở lên.\n\nHiệu ứng phù phép cũng khác nhau - có người còn thêm lỗ khảm cho trang bị."
 Enchantments,Phù phép
-Engineer,
+Engineer,Engineer
 Enter,Vào
 Entrance,Lối vào
 Equip,Trang bị
@@ -470,7 +470,7 @@ Experience,Kinh nghiệm
 Experience Reward,Thưởng kinh nghiệm
 Experience progress to next level,Tiến độ kinh nghiệm lên cấp
 FPS Details,Chi tiết FPS
-FPS: <STAT1>,
+FPS: <STAT1>,FPS: <STAT1>
 FXAA smooths jagged edges in the 3D scene.\nDisabling FXAA can improve frame rate.,FXAA làm mượt cạnh răng cưa trong cảnh 3D.\nTắt FXAA có thể tăng FPS.
 Failed to add as friend - invalid name!,Kết bạn thất bại - tên không hợp lệ!
 Failed to block - invalid name!,Chặn thất bại - tên không hợp lệ!
@@ -590,10 +590,10 @@ Holding |cFFFFBA00[SHIFT]|u while clicking on an item in a Merchant screen will 
 Holding |cFFFFBA00[SHIFT]|u while clicking on an item will cause your pet to run and pick it up.,Giữ |cFFFFBA00[SHIFT]|u khi bấm vào vật phẩm sẽ cho thú cưng chạy tới nhặt.
 Howl,Hú
 Hunter Skills,Kỹ năng Hunter
-I,
+I,I
 IDENTIFY?,GIÁM ĐỊNH?
-II,
-III,
+II,II
+III,III
 "IME is not available in Fullscreen mode.\nTo use IME, enable\n|cFFEAAA15Windowed Fullscreen Mode|u\nfrom the Settings menu.","IME không dùng được ở chế độ Toàn màn hình.\nĐể dùng IME, hãy bật\n|cFFEAAA15Toàn màn hình dạng cửa sổ|u\ntrong menu Cài đặt."
 INVALID LEVEL DELTA,CHÊNH LỆCH CẤP KHÔNG HỢP LỆ
 INVALID SERVER NAME,TÊN MÁY CHỦ KHÔNG HỢP LỆ
@@ -649,7 +649,7 @@ Join,Vào
 Join Game,Vào game
 Join the Selected Game,Vào game đã chọn
 Journal,Nhật ký
-Justin Miller\nLeo Miller\nMatt Munroe\nAdam Perin\nWonder Russell\nErich Schaefer\nMax Schaefer\nTim Swope\nJamus Thayn\nMatt Tinari\nMatt Tanwanteng\nJesse Tucker\nColin Turner\nMatt Uelmen\nBrian Ward\nAaron Wardell\nJD Wiker\nMatt Wyatt\nJolene Ziegler\n,
+Justin Miller\nLeo Miller\nMatt Munroe\nAdam Perin\nWonder Russell\nErich Schaefer\nMax Schaefer\nTim Swope\nJamus Thayn\nMatt Tinari\nMatt Tanwanteng\nJesse Tucker\nColin Turner\nMatt Uelmen\nBrian Ward\nAaron Wardell\nJD Wiker\nMatt Wyatt\nJolene Ziegler\n,Justin Miller\nLeo Miller\nMatt Munroe\nAdam Perin\nWonder Russell\nErich Schaefer\nMax Schaefer\nTim Swope\nJamus Thayn\nMatt Tinari\nMatt Tanwanteng\nJesse Tucker\nColin Turner\nMatt Uelmen\nBrian Ward\nAaron Wardell\nJD Wiker\nMatt Wyatt\nJolene Ziegler\n
 Keep the defaults unless you encounter compatibility issues.,Giữ mặc định trừ khi gặp lỗi tương thích.
 Key,Phím
 Keyboard,Bàn phím
@@ -728,13 +728,13 @@ Mana Regeneration,Hồi mana
 Manage,Quản lý
 Manage Account,Quản lý tài khoản
 Manage hotbar,Quản lý thanh nhanh
-Manticore,
+Manticore,Manticore
 Map,Bản đồ
 Map Control,Điều khiển bản đồ
 Map Overlay Opacity,Độ mờ bản đồ phủ
 Map Overlay Opacity controls the opacity of the \nmap when displayed over the playing area.,Độ mờ bản đồ phủ điều chỉnh độ trong suốt của \nbản đồ khi hiển thị đè lên màn chơi.
 Map Visibility,Hiển thị bản đồ
-Mapworks,
+Mapworks,Mapworks
 Mapworks Initiating,Mapworks đang khởi động
 Mapworks Safety,An toàn Mapworks
 Master Key,Chìa khóa chủ
@@ -799,21 +799,21 @@ Music Volume,Âm lượng nhạc
 "Music, effects and spoken alerts.","Nhạc, hiệu ứng và cảnh báo bằng giọng."
 Mute Music,Tắt nhạc
 Mute Sound,Tắt âm thanh
-NA,
-NG,
+NA,NA
+NG,NG
 NOTE: You may only reclaim Skill Points while your character is of level 10 or below.,LƯU Ý: Bạn chỉ có thể lấy lại điểm kỹ năng khi nhân vật ở cấp 10 trở xuống.
 NOTE: You may only reclaim the last 3 Skill Points you have invested.,LƯU Ý: Bạn chỉ có thể lấy lại 3 điểm kỹ năng đã đầu tư gần nhất.
-NUM 0,
-NUM 1,
-NUM 2,
-NUM 3,
-NUM 4,
-NUM 5,
-NUM 6,
-NUM 7,
-NUM 8,
-NUM 9,
-NVIDIA DLSS,
+NUM 0,NUM 0
+NUM 1,NUM 1
+NUM 2,NUM 2
+NUM 3,NUM 3
+NUM 4,NUM 4
+NUM 5,NUM 5
+NUM 6,NUM 6
+NUM 7,NUM 7
+NUM 8,NUM 8
+NUM 9,NUM 9
+NVIDIA DLSS,NVIDIA DLSS
 NVIDIA DLSS uses AI to boost frame rates while maintaining great image quality and responsiveness. This feature requires a GeForce RTX graphics card.\nPress Ctrl+D in game to switch it off and on again for a quick comparison.,NVIDIA DLSS dùng AI để tăng FPS mà vẫn giữ chất lượng hình ảnh và độ phản hồi tốt. Cần card đồ họa GeForce RTX.\nNhấn Ctrl+D trong game để bật/tắt nhanh và so sánh.
 Name of the game,Tên game
 Navigate,Điều hướng
@@ -821,7 +821,7 @@ Near My Level,Gần cấp của tôi
 Necklace,Dây chuyền
 Network bytes/sec out: <STAT1> in: <STAT2>,Mạng byte/giây gửi: <STAT1> nhận: <STAT2>
 New Game,Trò chơi mới
-New Game Plus,
+New Game Plus,New Game Plus (Chơi lại nâng cao)
 New Game Plus Rank,Bậc New Game Plus
 New Quest,Nhiệm vụ mới
 New skill learned. Put it in an empty combat slot?,Đã học kỹ năng mới. Đặt vào ô chiến đấu trống?
@@ -869,7 +869,7 @@ OUTLANDER CHARGE BAR,THANH TÍCH LŨY OUTLANDER
 Off,Tắt
 Offensive Spell,Phép tấn công
 Offline,Ngoại tuyến
-Ogre3d\nCEGUI\nParticle Universe\nFMOD\nBink\n,
+Ogre3d\nCEGUI\nParticle Universe\nFMOD\nBink\n,Ogre3d\nCEGUI\nParticle Universe\nFMOD\nBink\n
 One,Một
 One of these accounts is restricted and cannot be linked.,Một trong các tài khoản này bị hạn chế và không thể liên kết.
 One or more mods have been disabled since this character was last played. Continuing may result in loss of data. Check the Mod Details for more information.,Một hoặc nhiều mod đã bị tắt kể từ lần chơi trước của nhân vật này. Tiếp tục có thể mất dữ liệu. Xem Chi tiết mod để biết thêm.
@@ -879,7 +879,7 @@ Online services unavailable,Dịch vụ trực tuyến không khả dụng
 Only people in your friends list can join your game,Chỉ người trong danh sách bạn bè mới vào được game của bạn
 Onslaught,Tấn công dồn dập
 Open,Mở
-Option3,
+Option3,Option3
 Options,Tùy chọn
 Options Menu,Menu tùy chọn
 Or,Hoặc
@@ -887,7 +887,7 @@ Orders ,Lệnh
 Orders cleared; prepaid gold refunded.,Đã xóa lệnh; vàng trả trước đã được hoàn.
 Organize Inventory,Sắp xếp túi đồ
 Other,Khác
-Outlander,
+Outlander,Outlander
 Overload,Quá tải
 Panel Tabs,Tab bảng
 Parried,Đã gạt
@@ -950,7 +950,7 @@ Pet shopping,Thú cưng đi mua sắm
 Pet will return from town in,Thú cưng sẽ về từ thị trấn sau
 Phase Beast,Phase Beast
 Phase Beast Challenge,Thử thách Phase Beast
-Phase Room Intro Text,
+Phase Room Intro Text,Phase Room Intro Text
 Phone Vibration,Rung điện thoại
 Physical,Vật lý
 Physical Armor,Giáp vật lý
@@ -959,7 +959,7 @@ Physical Damage Bonus,Sát thương vật lý cộng thêm
 Physical Damage Reduction,Giảm sát thương vật lý
 Pick up / Place,Nhặt / Đặt
 Pin Open,Ghim mở
-Ping,
+Ping,Ping
 Pistol,Súng lục
 "Place an item here to destroy it, and recover any socketed Gems",Đặt vật phẩm vào đây để phá hủy nó và lấy lại ngọc đã khảm
 Place an item here to destroy socketed Gems,Đặt vật phẩm vào đây để phá hủy ngọc đã khảm
@@ -995,7 +995,7 @@ Potions Used,Số bình đã dùng
 Prefix of the server name,Tiền tố tên máy chủ
 Press a key or button,Nhấn một phím hoặc nút
 Press button to exit to the main menu.,Nhấn nút để thoát ra menu chính.
-"Press the |cFFFFBA00[Space Bar]|u to quickly close any currently open interface panels. If no panels are open, instead it will access your Inventory and Character panels.","Nhấn |cFFFFBA00[Phím cách]|u để nhanh chóng đóng các bảng giao diện đang mở. Nếu không có bảng nào mở, phím này sẽ mở Túi đồ và Bảng nhân vật."
+"Press the |cFFFFBA00[Space Bar]|u to quickly close any currently open interface panels. If no panels are open, instead it will access your Inventory and Character panels.","Nhấn |cFFFFBA00[Space Bar]|u để nhanh chóng đóng các bảng giao diện đang mở. Nếu không có bảng nào mở, phím này sẽ mở Túi đồ và Bảng nhân vật."
 "Press |cFFFFBA00M|u to toggle the |cFFFFBA00minimap|u, and use the |cFFFFBA00[|u and |cFFFFBA00]|u keys to zoom in and out.","Nhấn |cFFFFBA00M|u để bật/tắt |cFFFFBA00bản đồ nhỏ|u, và dùng phím |cFFFFBA00[|u và |cFFFFBA00]|u để phóng to, thu nhỏ."
 Previous,Trước
 Previous Appearance,Ngoại hình trước
@@ -1039,7 +1039,7 @@ READ SCROLL,ĐỌC CUỘN GIẤY
 REMOVE,GỠ BỎ
 RMB,Chuột phải
 ROOM: <STAT1>,PHÒNG: <STAT1>
-Raleigh Briggs\nJuniper Brown\nRichard and Sandra Schaefer\nBud and Lulu\nTricia Lapp\nKirk and Maria Trevor\nNathan Rightnour\nLienn Lefler\nKelton Lefler\nMarshall and Barbara Chew\nMichael and Rita Lefler\n,
+Raleigh Briggs\nJuniper Brown\nRichard and Sandra Schaefer\nBud and Lulu\nTricia Lapp\nKirk and Maria Trevor\nNathan Rightnour\nLienn Lefler\nKelton Lefler\nMarshall and Barbara Chew\nMichael and Rita Lefler\n,Raleigh Briggs\nJuniper Brown\nRichard and Sandra Schaefer\nBud and Lulu\nTricia Lapp\nKirk and Maria Trevor\nNathan Rightnour\nLienn Lefler\nKelton Lefler\nMarshall and Barbara Chew\nMichael and Rita Lefler\n
 Randomize Features,Ngẫu nhiên ngoại hình
 Randomize Pet Name,Ngẫu nhiên tên thú cưng
 Range,Tầm đánh
@@ -1276,7 +1276,7 @@ Steam sign-in failed. Please try again or cancel.,Đăng nhập Steam thất b�
 Steam unavailable,Steam không khả dụng
 Steps Taken,Số bước đã đi
 Storm Skills,Kỹ năng Storm
-Stormclaw,
+Stormclaw,Stormclaw
 Strength,Sức mạnh
 Strength Bonus,Sức mạnh cộng thêm
 Strict NAT Detected,Phát hiện NAT nghiêm ngặt
@@ -1297,7 +1297,7 @@ Switch pet to be aggressive,Cho thú cưng hung hăng
 Switch pet to be defensive,Cho thú cưng phòng thủ
 Switch pet to be passive,Cho thú cưng bị động
 Sword,Kiếm
-TEST,
+TEST,TEST
 Tabs,Tab
 Tag,Thẻ
 Take,Lấy
@@ -1334,9 +1334,9 @@ That game name already exists. Please choose another name for this game.,Tên ga
 "The Engineer gains charges by damaging enemies, up to a maximum of five charges. If charges are available, certain skills, like Flame Hammer, will consume a charge to significantly increase power. Some skills consume all available charges, while others help to gain charges more rapidly. Charge will decay after a period of inactivity.","Engineer tích lũy điện tích khi gây sát thương, tối đa năm điện tích. Khi có điện tích, một số kỹ năng như Búa lửa sẽ tiêu một điện tích để tăng mạnh uy lực. Có kỹ năng tiêu hết điện tích, có kỹ năng giúp tích nhanh hơn. Điện tích giảm dần nếu không chiến đấu một lúc."
 The Eve of War,Đêm trước chiến tranh
 The Fate of the World,Số phận thế giới
-The Mapworks,
+The Mapworks,The Mapworks
 "The Outlander gains charge by damaging enemies. Charge will decay after a period of inactivity. Combat bonuses are received based on the current amount of charge accrued.  Additionally, Outlanders with no charge get a ""first shot"" bonus, stunning the next enemy they hit.","Outlander tích lũy khi gây sát thương lên kẻ địch. Tích lũy giảm dần nếu không chiến đấu một lúc. Thưởng chiến đấu nhận được tùy theo mức tích lũy hiện tại. Ngoài ra, Outlander khi chưa tích lũy được thưởng ""phát bắn đầu"", làm choáng kẻ địch trúng đòn tiếp theo."
-The Slovak National Symphony Orchestra\n|cFFF5DB94Conducted By|u\nKirk Trevor,
+The Slovak National Symphony Orchestra\n|cFFF5DB94Conducted By|u\nKirk Trevor,The Slovak National Symphony Orchestra\n|cFFF5DB94Chỉ huy|u\nKirk Trevor
 "The amount of electrical damage subtracted from incoming attacks. \nIf an attack is partially electrical and partially other elements, the armor's \neffective reduction is proportionally scaled to the percentage of electrical damage.","Lượng sát thương điện bị trừ khỏi đòn đánh nhận vào. \nNếu đòn đánh vừa điện vừa nguyên tố khác, mức giảm của giáp \nđược tính theo tỉ lệ phần sát thương điện."
 "The amount of fire damage subtracted from incoming attacks. \nIf an attack is partially fire and partially other elements, the armor's \neffective reduction is proportionally scaled to the percentage of fire damage.","Lượng sát thương lửa bị trừ khỏi đòn đánh nhận vào. \nNếu đòn đánh vừa lửa vừa nguyên tố khác, mức giảm của giáp \nđược tính theo tỉ lệ phần sát thương lửa."
 "The amount of ice damage subtracted from incoming attacks. \nIf an attack is partially ice and partially other elements, the armor's \neffective reduction is proportionally scaled to the percentage of ice damage.","Lượng sát thương băng bị trừ khỏi đòn đánh nhận vào. \nNếu đòn đánh vừa băng vừa nguyên tố khác, mức giảm của giáp \nđược tính theo tỉ lệ phần sát thương băng."
@@ -1435,7 +1435,7 @@ Transmuter,Thợ biến đổi
 "Transmuters can combine items to create new items.\n\nTo perform a transmutation place the ingredients into the slots below.  If the ingredients are appropriate for a recipe, the transmutation button will become active and allow you to perform the transmutation! This will remove the necessary items and place the new item into your bag.\n\nThe recipe list will show the results from transmutations you've performed.  Not all of the transmutation recipes are listed so experimenters may find new recipes!\n","Thợ biến đổi có thể kết hợp vật phẩm để tạo vật phẩm mới.\n\nĐể biến đổi, hãy đặt nguyên liệu vào các ô bên dưới. Nếu nguyên liệu khớp một công thức, nút biến đổi sẽ sáng lên để bạn thực hiện! Các vật phẩm cần thiết sẽ bị lấy đi và vật phẩm mới được đặt vào túi.\n\nDanh sách công thức hiện kết quả các lần biến đổi bạn đã làm. Không phải công thức nào cũng được liệt kê nên người hay thử nghiệm có thể tìm ra công thức mới!\n"
 Traps Sprung,Bẫy đã kích hoạt
 Travel,Di chuyển
-Travis Baldree\nBrian Barhorst\nJason Beck\nPatrick Blank\nGreg Brown\nSirio Brozzi\nKyle Cornelius\nJohn Dunbar\nBen Evans\nMike Fisher\nMike Franchina\nAllen Fong\nPeter Hu\nJeremy Huxley\nBrock Jones\nJason Lamb\nMatt Lefferts\nMarsh Lefler\nJeff Mianowski\n,
+Travis Baldree\nBrian Barhorst\nJason Beck\nPatrick Blank\nGreg Brown\nSirio Brozzi\nKyle Cornelius\nJohn Dunbar\nBen Evans\nMike Fisher\nMike Franchina\nAllen Fong\nPeter Hu\nJeremy Huxley\nBrock Jones\nJason Lamb\nMatt Lefferts\nMarsh Lefler\nJeff Mianowski\n,Travis Baldree\nBrian Barhorst\nJason Beck\nPatrick Blank\nGreg Brown\nSirio Brozzi\nKyle Cornelius\nJohn Dunbar\nBen Evans\nMike Fisher\nMike Franchina\nAllen Fong\nPeter Hu\nJeremy Huxley\nBrock Jones\nJason Lamb\nMatt Lefferts\nMarsh Lefler\nJeff Mianowski\n
 Tremor,Rung chấn
 Trinket,Trang sức
 Trinkets,Trang sức
@@ -1542,7 +1542,7 @@ Wolfpack,Bầy sói
 Wolfstrike,Đòn sói
 XP,XP
 Yes,Có
-Yoon Im\nAlly Gu\nAllen Fong\nJason Lee\nDavis Li\nLukasz Pason\nBill Wang\nMatt Wyatt\nChuck Yang\n\n,
+Yoon Im\nAlly Gu\nAllen Fong\nJason Lee\nDavis Li\nLukasz Pason\nBill Wang\nMatt Wyatt\nChuck Yang\n\n,Yoon Im\nAlly Gu\nAllen Fong\nJason Lee\nDavis Li\nLukasz Pason\nBill Wang\nMatt Wyatt\nChuck Yang\n\n
 You Will Receive,Bạn sẽ nhận
 You are no longer flagged for PvP.,Bạn không còn bật PvP.
 You are now flagged for PvP.,Bạn đã bật PvP.
@@ -1595,39 +1595,39 @@ Your pet has no carried items to sell.,Thú cưng không mang vật phẩm nào 
 "Your |cFFFFBA00pet is fleeing|u: It will no longer attack and cannot pick up items for you. Pet health will slowly recover automatically, but you may heal your pet: tap the |cFFFFBA00pet button with the red dot|u at the top right of the screen and use the potion buttons on its page.","|cFFFFBA00Thú cưng đang bỏ chạy|u: Nó sẽ không tấn công và không nhặt đồ cho bạn. Máu thú cưng sẽ tự hồi chậm, nhưng bạn có thể hồi máu cho nó: chạm |cFFFFBA00nút thú cưng có chấm đỏ|u ở góc trên bên phải màn hình rồi dùng các nút bình thuốc trên trang của nó."
 Your |cFFFFBA00pet's inventory is full|u. You can |cFFFFBA00send your pet back to town|u by clicking on the |cFFFFBA00green arrow button|u in the pet interface. Your pet will depart for a short time to go sell the contents of its inventory and then bring the profits back to you!,|cFFFFBA00Túi đồ thú cưng đã đầy|u. Bạn có thể |cFFFFBA00gửi thú cưng về thị trấn|u bằng cách bấm |cFFFFBA00nút mũi tên xanh lá|u trong giao diện thú cưng. Thú cưng sẽ đi một lúc để bán đồ trong túi rồi mang tiền về cho bạn!
 Your |cFFFFBA00pet's inventory is full|u. You can |cFFFFBA00send your pet back to town|u from your pet's page. Your pet will depart for a short time to go sell the contents of its inventory and then bring the profits back to you!,|cFFFFBA00Túi đồ thú cưng đã đầy|u. Bạn có thể |cFFFFBA00gửi thú cưng về thị trấn|u từ trang thú cưng. Thú cưng sẽ đi một lúc để bán đồ trong túi rồi mang tiền về cho bạn!
-Zeryphesh,
+Zeryphesh,Zeryphesh
 Zoom In,Phóng to
 Zoom Out,Thu nhỏ
 [CHARACTERNAME1] voted to kick [CHARACTERNAME2] from the game.,[CHARACTERNAME1] đã bỏ phiếu đuổi [CHARACTERNAME2] khỏi game.
 [CHARACTERNAME] is not suspicious.,[CHARACTERNAME] không đáng ngờ.
 [CHARACTERNAME] is suspicious,[CHARACTERNAME] đáng ngờ
 [CHARACTERNAME] was kicked from the game.,[CHARACTERNAME] đã bị đuổi khỏi game.
-[KB:Automap],
-[KB:BESTMANA],
-[KB:BESTPOTION],
-[KB:CastSkill],
-[KB:F1],
-[KB:InventoryMenu],
-[KB:Journal],
-[KB:Move/Attack],
-[KB:OptionsMenu],
-[KB:PetMenu],
-[KB:QK0],
-[KB:QK1],
-[KB:QK2],
-[KB:QK3],
-[KB:QK4],
-[KB:QK5],
-[KB:QK6],
-[KB:QK7],
-[KB:QK8],
-[KB:QK9],
-[KB:QuestMenu],
-[KB:ShowItems],
-[KB:SkillMenu],
-[KB:StatMenu],
-[KB:WeaponSwap],
-\n,
+[KB:Automap],[KB:Automap]
+[KB:BESTMANA],[KB:BESTMANA]
+[KB:BESTPOTION],[KB:BESTPOTION]
+[KB:CastSkill],[KB:CastSkill]
+[KB:F1],[KB:F1]
+[KB:InventoryMenu],[KB:InventoryMenu]
+[KB:Journal],[KB:Journal]
+[KB:Move/Attack],[KB:Move/Attack]
+[KB:OptionsMenu],[KB:OptionsMenu]
+[KB:PetMenu],[KB:PetMenu]
+[KB:QK0],[KB:QK0]
+[KB:QK1],[KB:QK1]
+[KB:QK2],[KB:QK2]
+[KB:QK3],[KB:QK3]
+[KB:QK4],[KB:QK4]
+[KB:QK5],[KB:QK5]
+[KB:QK6],[KB:QK6]
+[KB:QK7],[KB:QK7]
+[KB:QK8],[KB:QK8]
+[KB:QK9],[KB:QK9]
+[KB:QuestMenu],[KB:QuestMenu]
+[KB:ShowItems],[KB:ShowItems]
+[KB:SkillMenu],[KB:SkillMenu]
+[KB:StatMenu],[KB:StatMenu]
+[KB:WeaponSwap],[KB:WeaponSwap]
+\n,\n
 and accidentally removes all enchantments,và vô tình xóa mọi phù phép
 and adds new enchantments,và thêm phù phép mới
 and creates new sockets,và tạo lỗ khảm mới
@@ -1641,12 +1641,12 @@ as Ice Damage,dưới dạng sát thương băng
 as Magical Damage,dưới dạng sát thương phép
 as Physical Damage,dưới dạng sát thương vật lý
 as Poison Damage,dưới dạng sát thương độc
-bootsImageState,
+bootsImageState,bootsImageState
 but nothing happens,nhưng không có gì xảy ra
 cancel,hủy
-del,
+del,del
 down arrow,mũi tên xuống
-end,
+end,end
 equipped,đang trang bị
 h,g
 h (hours),g (giờ)
@@ -1655,39 +1655,39 @@ has disconnected.,đã ngắt kết nối.
 has entered the area,đã vào khu vực
 has removed you as a friend.,đã xóa bạn khỏi danh sách bạn bè.
 has unblocked you.,đã bỏ chặn bạn.
-home,
+home,home
 hour,giờ
 hours,giờ
-ins,
+ins,ins
 into the light,vào ánh sáng
 left arrow,mũi tên trái
 left hand,tay trái
 m,p
 m (minutes),p (phút)
-media/ui/pieces/arbiter_charge_bar_tooltip.layout,
-media/ui/pieces/berserker_charge_bar_tooltip.layout,
-media/ui/pieces/dexterity_rollover.layout,
-media/ui/pieces/effect_tooltip.layout,
-media/ui/pieces/engineer_charge_bar_tooltip.layout,
-media/ui/pieces/equipment_rollover.layout,
-media/ui/pieces/mp_tooltip.layout,
-media/ui/pieces/outlander_charge_bar_tooltip.layout,
-media/ui/pieces/perk_rollover.layout,
-media/ui/pieces/recipe_rollover.layout,
-media/ui/pieces/skill_rollover.layout,
-media/ui/pieces/skilltier_rollover.layout,
-media/ui/pieces/unit_data.layout,
-media/ui/pieces/xpbar_tooltip.layout,
+media/ui/pieces/arbiter_charge_bar_tooltip.layout,media/ui/pieces/arbiter_charge_bar_tooltip.layout
+media/ui/pieces/berserker_charge_bar_tooltip.layout,media/ui/pieces/berserker_charge_bar_tooltip.layout
+media/ui/pieces/dexterity_rollover.layout,media/ui/pieces/dexterity_rollover.layout
+media/ui/pieces/effect_tooltip.layout,media/ui/pieces/effect_tooltip.layout
+media/ui/pieces/engineer_charge_bar_tooltip.layout,media/ui/pieces/engineer_charge_bar_tooltip.layout
+media/ui/pieces/equipment_rollover.layout,media/ui/pieces/equipment_rollover.layout
+media/ui/pieces/mp_tooltip.layout,media/ui/pieces/mp_tooltip.layout
+media/ui/pieces/outlander_charge_bar_tooltip.layout,media/ui/pieces/outlander_charge_bar_tooltip.layout
+media/ui/pieces/perk_rollover.layout,media/ui/pieces/perk_rollover.layout
+media/ui/pieces/recipe_rollover.layout,media/ui/pieces/recipe_rollover.layout
+media/ui/pieces/skill_rollover.layout,media/ui/pieces/skill_rollover.layout
+media/ui/pieces/skilltier_rollover.layout,media/ui/pieces/skilltier_rollover.layout
+media/ui/pieces/unit_data.layout,media/ui/pieces/unit_data.layout
+media/ui/pieces/xpbar_tooltip.layout,media/ui/pieces/xpbar_tooltip.layout
 melee,cận chiến
 minute,phút
 minutes,phút
-mon,
+mon,mon
 of Weapon DPS,DPS vũ khí
 of Weapon Damage,sát thương vũ khí
 one handed,một tay
 per second,mỗi giây
-pgdn,
-pgup,
+pgdn,pgdn
+pgup,pgup
 pieces,mảnh
 ranged,tầm xa
 reached,đạt
@@ -1709,9 +1709,9 @@ was killed.,đã bị giết.
 whispers,nhắn riêng
 |c0097ffa1Left Hand Weapon|u,|c0097ffa1Vũ khí tay trái|u
 |c0097ffa1Right Hand Weapon|u,|c0097ffa1Vũ khí tay phải|u
-|cB4FFFFFF<STAT1>|u,
-|cFF1596EF<STAT1>|u,
-|cFF4B4B4B<STAT1>|u,
+|cB4FFFFFF<STAT1>|u,|cB4FFFFFF<STAT1>|u
+|cFF1596EF<STAT1>|u,|cFF1596EF<STAT1>|u
+|cFF4B4B4B<STAT1>|u,|cFF4B4B4B<STAT1>|u
 |cFF4B4B4BSkill Points: <STAT1>|u,|cFF4B4B4BĐiểm kỹ năng: <STAT1>|u
 |cFF4B4B4BStat Points|u,|cFF4B4B4BĐiểm chỉ số|u
 |cFF917D56Password|u,|cFF917D56Mật khẩu|u
@@ -1719,7 +1719,7 @@ whispers,nhắn riêng
 |cFFA1D0FCCasual Mode|u is great for players of all ages who favor fun action without deeper challenge.,|cFFA1D0FCChế độ Thong thả|u hợp với người chơi mọi lứa tuổi thích hành động vui vẻ mà không cần thử thách sâu.
 |cFFA1D0FCCurrent Room|u: <STAT1>,|cFFA1D0FCPhòng hiện tại|u: <STAT1>
 |cFFA1D0FCElite Mode|u is for advanced or brave players. The monsters are significantly tougher and you may die often. Your adventure will likely take more time than in other game modes.,|cFFA1D0FCChế độ Tinh nhuệ|u dành cho người chơi giỏi hoặc dũng cảm. Quái vật mạnh hơn hẳn và bạn có thể chết thường xuyên. Cuộc phiêu lưu có lẽ sẽ lâu hơn các chế độ khác.
-|cFFA1D0FCLevelSeed|u: <STAT1>,
+|cFFA1D0FCLevelSeed|u: <STAT1>,|cFFA1D0FCHạt giống màn|u: <STAT1>
 |cFFA1D0FCPeer Data|u:\n<STAT1>,|cFFA1D0FCDữ liệu người chơi|u:\n<STAT1>
 |cFFA1D0FCPlayer Pos|u: <STAT1>,|cFFA1D0FCVị trí người chơi|u: <STAT1>
 |cFFA1D0FCRegion|u: <STAT1>,|cFFA1D0FCVùng|u: <STAT1>
@@ -1732,7 +1732,7 @@ whispers,nhắn riêng
 |cFFD1FF7ARight-Hand|u,|cFFD1FF7ATay phải|u
 |cFFE0E0E0Damage: <STAT1>-<STAT2>|u,|cFFE0E0E0Sát thương: <STAT1>-<STAT2>|u
 |cFFEAAA15( * Restart Required )|u,|cFFEAAA15( * Cần khởi động lại )|u
-|cFFEAAA15<STAT1>|u,
+|cFFEAAA15<STAT1>|u,|cFFEAAA15<STAT1>|u
 |cFFEAAA15Additional Artwork|u,|cFFEAAA15Minh họa bổ sung|u
 |cFFEAAA15Appearance|u,|cFFEAAA15Ngoại hình|u
 |cFFEAAA15Built Using|u,|cFFEAAA15Xây dựng bằng|u
@@ -1744,14 +1744,14 @@ whispers,nhắn riêng
 |cFFEAAA15Hair Color|u,|cFFEAAA15Màu tóc|u
 |cFFEAAA15Hair|u,|cFFEAAA15Tóc|u
 |cFFEAAA15Hardcore Mode|u,|cFFEAAA15Chế độ Hardcore|u
-|cFFEAAA15Klei Entertainment|u,
+|cFFEAAA15Klei Entertainment|u,|cFFEAAA15Klei Entertainment|u
 |cFFEAAA15Level <STAT1>|u,|cFFEAAA15Cấp <STAT1>|u
 |cFFEAAA15Level <STAT1>|u  <STAT2>,|cFFEAAA15Cấp <STAT1>|u  <STAT2>
 |cFFEAAA15Orchestral Recording|u,|cFFEAAA15Thu âm dàn nhạc|u
-|cFFEAAA15Perfect World|u,
+|cFFEAAA15Perfect World|u,|cFFEAAA15Perfect World|u
 |cFFEAAA15Pet Name|u,|cFFEAAA15Tên thú cưng|u
 |cFFEAAA15Requires restart for mods to be installed.|u,|cFFEAAA15Cần khởi động lại để cài mod.|u
-|cFFEAAA15Runic Games|u,
+|cFFEAAA15Runic Games|u,|cFFEAAA15Runic Games|u
 |cFFEAAA15Select Class|u,|cFFEAAA15Chọn lớp nhân vật|u
 |cFFEAAA15Select Pet|u,|cFFEAAA15Chọn thú cưng|u
 |cFFEAAA15Skill Points: <STAT1>|u,|cFFEAAA15Điểm kỹ năng: <STAT1>|u
@@ -1761,23 +1761,23 @@ whispers,nhắn riêng
 |cFFEAAA15Thank you for playing!|u,|cFFEAAA15Cảm ơn bạn đã chơi!|u
 "|cFFEAAA15Vitality|u increases |cFFA1D0FChealth|u (HP), total |cFFA1D0FCarmor|u and the chance to |cFFA1D0FCblock|u with shields.","|cFFEAAA15Thể lực|u tăng |cFFA1D0FCmáu|u (HP), tổng |cFFA1D0FCgiáp|u và tỉ lệ |cFFA1D0FCđỡ đòn|u bằng khiên."
 |cFFEAAA15Voice Talent|u,|cFFEAAA15Lồng tiếng|u
-|cFFF2BF4D<STAT1>|u,
+|cFFF2BF4D<STAT1>|u,|cFFF2BF4D<STAT1>|u
 |cFFF2BF4DAvg. Item Level:|u\n <STAT1>,|cFFF2BF4DCấp vật phẩm TB:|u\n <STAT1>
 |cFFF2BF4DTime Played:|u\n <STAT1>,|cFFF2BF4DThời gian chơi:|u\n <STAT1>
 |cFFF5DB94-You Found-|u ,|cFFF5DB94-Bạn tìm thấy-|u 
-|cFFF5DB94<STAT1>|u,
+|cFFF5DB94<STAT1>|u,|cFFF5DB94<STAT1>|u
 |cFFF5DB94<STAT1>|u demands you fight on!,|cFFF5DB94<STAT1>|u muốn bạn tiếp tục chiến đấu!
 |cFFF5DB94<STAT1>|u loves you.,|cFFF5DB94<STAT1>|u yêu bạn.
-|cFFF5DB94Animation|u\nJeff Agala\nAaron Bouthillier\nAllan Cortez\nJordan Krahn\nEugene Trakhtenberg\n\n|cFFF5DB94Backgrounds|u\nMeghan Shaw\nVangelis Christou,
+|cFFF5DB94Animation|u\nJeff Agala\nAaron Bouthillier\nAllan Cortez\nJordan Krahn\nEugene Trakhtenberg\n\n|cFFF5DB94Backgrounds|u\nMeghan Shaw\nVangelis Christou,|cFFF5DB94Hoạt hình|u\nJeff Agala\nAaron Bouthillier\nAllan Cortez\nJordan Krahn\nEugene Trakhtenberg\n\n|cFFF5DB94Hậu cảnh|u\nMeghan Shaw\nVangelis Christou
 |cFFF5DB94At Current Level|u,|cFFF5DB94Ở cấp hiện tại|u
 |cFFF5DB94Attack Statistics|u,|cFFF5DB94Chỉ số tấn công|u
 |cFFF5DB94Defense Statistics|u,|cFFF5DB94Chỉ số phòng thủ|u
-|cFFF5DB94Director|u \nJeff Agala\n\n|cFFF5DB94Production Coordinator |u\nSharon Roberts\n\n\n|cFFF5DB94Sound |u\nAlan Wong-Moon\nMatthew Marteinsson,
-|cFFF5DB94Engineer|u\nHubert Geschwandtner\n\n|cFFF5DB94Producer|u\nEmil Niznansky\n\n|cFFF5DB94Orchestra Management|u\nMarian Turner\n\n|cFFF5DB94Score Preparation|u\nJason Poss and Danita Ng-Poss,
+|cFFF5DB94Director|u \nJeff Agala\n\n|cFFF5DB94Production Coordinator |u\nSharon Roberts\n\n\n|cFFF5DB94Sound |u\nAlan Wong-Moon\nMatthew Marteinsson,|cFFF5DB94Đạo diễn|u \nJeff Agala\n\n|cFFF5DB94Điều phối sản xuất |u\nSharon Roberts\n\n\n|cFFF5DB94Âm thanh |u\nAlan Wong-Moon\nMatthew Marteinsson
+|cFFF5DB94Engineer|u\nHubert Geschwandtner\n\n|cFFF5DB94Producer|u\nEmil Niznansky\n\n|cFFF5DB94Orchestra Management|u\nMarian Turner\n\n|cFFF5DB94Score Preparation|u\nJason Poss and Danita Ng-Poss,|cFFF5DB94Kỹ sư âm thanh|u\nHubert Geschwandtner\n\n|cFFF5DB94Nhà sản xuất|u\nEmil Niznansky\n\n|cFFF5DB94Quản lý dàn nhạc|u\nMarian Turner\n\n|cFFF5DB94Chuẩn bị tổng phổ|u\nJason Poss and Danita Ng-Poss
 |cFFF5DB94Game Data|u,|cFFF5DB94Dữ liệu game|u
 |cFFF5DB94General Statistics|u,|cFFF5DB94Thống kê chung|u
 |cFFF5DB94Miscellaneous Statistics|u,|cFFF5DB94Thống kê khác|u
-|cFFFF0000-<STAT1>%|u,
+|cFFFF0000-<STAT1>%|u,|cFFFF0000-<STAT1>%|u
 |cFFFF0000Hardcore|u,|cFFFF0000Hardcore|u
 |cFFFF0000Unable to load because specific mods are missing( see mod details ).|u,|cFFFF0000Không thể tải vì thiếu một số mod ( xem chi tiết mod ).|u
 |cFFFF0000You Have Perished!|u,|cFFFF0000Bạn đã tử trận!|u

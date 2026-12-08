@@ -299,7 +299,7 @@ Avatar State,Trạng thái hóa thân
 Awards [VALUE] Stat Point(s),Thưởng [VALUE] điểm chỉ số
 Berserker Rage State,Trạng thái Cuồng nộ Berserker
 Berserker retaliate,Berserker phản đòn
-Blood Combo Stat,
+Blood Combo Stat,Blood Combo Stat
 Burning,Đang cháy
 Cast Speed reduced by [VALUE]%,Tốc độ thi triển giảm [VALUE]%
 Cast Speed reduced by [VALUE]% for [DURATION],Tốc độ thi triển giảm [VALUE]% trong [DURATION]
@@ -325,31 +325,31 @@ Default: Converts all charge to stat.,Mặc định: Chuyển toàn bộ tích l
 Desummon a [NAME],Hủy triệu hồi [NAME]
 Disenchant items into gold or a chance for a rare gem,Gỡ phù phép vật phẩm để lấy vàng hoặc cơ hội nhận ngọc hiếm
 Effect Level,Cấp hiệu ứng
-Electric Combo Stat,
+Electric Combo Stat,Electric Combo Stat
 Electrified,Nhiễm điện
 Explosion On Death,Nổ khi chết
 Ezrohir Slain,Ezrohir đã hạ
 Fades Unit Out,Làm mờ dần
-Fire Combo Stat,
+Fire Combo Stat,Fire Combo Stat
 Frozen,Đóng băng
 GUTPUNCHED,BỊ ĐẤM BỤNG
 Generates [VALUE]% |c00ff9933Charge|u,Tạo [VALUE]% |c00ff9933Tích lũy|u
 Generates [VALUE]% |c00ff9933Charge|u per second over [DURATION],Tạo [VALUE]% |c00ff9933Tích lũy|u mỗi giây trong [DURATION]
-GoalFlag1,
+GoalFlag1,GoalFlag1
 Goblins Slain,Goblin đã hạ
 Gold found is decreased by [VALUE]%,Vàng tìm được giảm [VALUE]%
 Gold found is decreased by [VALUE]% for [DURATION],Vàng tìm được giảm [VALUE]% trong [DURATION]
-Hit Counter Sequential,
-Hit Counter Simultaneous,
-Ice Combo Stat,
+Hit Counter Sequential,Hit Counter Sequential
+Hit Counter Simultaneous,Hit Counter Simultaneous
+Ice Combo Stat,Ice Combo Stat
 Identify Item,Giám định vật phẩm
 Immobilized,Bất động
 Increases charges in meter by [VALUE],Tăng [VALUE] điện tích trong thanh
 Increases charges in meter by [VALUE] for [DURATION],Tăng [VALUE] điện tích trong thanh trong [DURATION]
 Kills unit immediately,Giết mục tiêu ngay lập tức
 Learn [NAME],Học [NAME]
-Leyline Buff,
-Leyline Creation Counter,
+Leyline Buff,Leyline Buff
+Leyline Creation Counter,Leyline Creation Counter
 Max Mana,Mana tối đa
 Mechanical Enemies Slain,Kẻ địch máy móc đã hạ
 Minions Deal -[VALUE_OT] [DMGTYPE] Damage,Tay sai gây -[VALUE_OT] sát thương [DMGTYPE]
@@ -362,7 +362,7 @@ Movement Speed reduced by [VALUE]% for [DURATION],Tốc độ di chuyển giảm
 Mycons Slain,Mycon đã hạ
 Netherim Slain,Netherim đã hạ
 Number of Attacks,Số đòn tấn công
-"Only 1 of these can be active, highest priority on unit, then on shield, then default affix",
+"Only 1 of these can be active, highest priority on unit, then on shield, then default affix","Only 1 of these can be active, highest priority on unit, then on shield, then default affix"
 Permanently decreases Dexterity by [VALUE],Giảm vĩnh viễn [VALUE] Khéo léo
 Permanently decreases Focus by [VALUE],Giảm vĩnh viễn [VALUE] Tập trung
 Permanently decreases Health by [VALUE],Giảm vĩnh viễn [VALUE] Máu
@@ -376,17 +376,17 @@ Permanently increases Mana by [VALUE],Tăng vĩnh viễn [VALUE] Mana
 Permanently increases Strength by [VALUE],Tăng vĩnh viễn [VALUE] Sức mạnh
 Permanently increases Vitality by [VALUE],Tăng vĩnh viễn [VALUE] Thể lực
 Player Maxed Charge,Người chơi đầy tích lũy
-Poison Combo Stat,
+Poison Combo Stat,Poison Combo Stat
 Poisoned,Trúng độc
 Pulls target closer,Kéo mục tiêu lại gần
 Rage,Cuồng nộ
-Railman Charge,
+Railman Charge,Railman Charge
 Refund all Skill Points,Hoàn lại toàn bộ điểm kỹ năng
 Removes [VALUE] Stat Point(s),Trừ [VALUE] điểm chỉ số
 Removes current cooldown on [NAME],Xóa hồi chiêu hiện tại của [NAME]
 Set current [NAME] cooldown to [VALUE] seconds,Đặt hồi chiêu hiện tại của [NAME] thành [VALUE] giây
 Sets unit visible,Làm mục tiêu hiện hình
-Shadow Bind Stat,
+Shadow Bind Stat,Shadow Bind Stat
 Shield Armor,Giáp khiên
 Silence,Câm lặng
 Silence for [DURATION],Câm lặng trong [DURATION]
@@ -588,11 +588,11 @@ Warps to a specific dungeon,Dịch chuyển tới một hầm ngục nhất đ�
 [VALUE_OT] [DMGTYPE] Damage over [DURATION],[VALUE_OT] sát thương [DMGTYPE] trong [DURATION]
 chance to Block reduced by [VALUE]%,Tỉ lệ đỡ đòn giảm [VALUE]%
 chance to Block reduced by [VALUE]% for [DURATION],Tỉ lệ đỡ đòn giảm [VALUE]% trong [DURATION]
-character dps best,
-character max damage righthand,
+character dps best,character dps best
+character max damage righthand,character max damage righthand
 mana,mana
-railman bonus,
-zombieslayer,
+railman bonus,railman bonus
+zombieslayer,zombieslayer
 |c00ff9933Charge|u decay rate decreased by [VALUE]%,Tốc độ suy giảm |c00ff9933Tích lũy|u giảm [VALUE]%
 |c00ff9933Charge|u decay rate decreased by [VALUE]% for [DURATION],Tốc độ suy giảm |c00ff9933Tích lũy|u giảm [VALUE]% trong [DURATION]
 |c00ff9933Charge|u rate increased by [VALUE]%,Tốc độ |c00ff9933Tích lũy|u tăng [VALUE]%

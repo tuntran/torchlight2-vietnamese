@@ -1,11 +1,10 @@
-"""Extract English source strings in phase-1 scope into translations/vi/*.csv.
+"""Extract every translatable English string into translations/vi/*.csv.
 
-Reads files previously unpacked by tl2pak.py into extracted/. A string is in
-scope when it is an ORIGINAL of the Polish TRANSLATION.DAT (the slot we reuse)
-and it is used as: UI text (UI layouts or the executable), a stat/effect line,
-a skill name or skill description, an item/set name, an affix or a recipe name.
-Quest text, dialogue, lore descriptions, monster/place names are left out.
-Existing Vietnamese translations in the CSVs are preserved.
+Reads files previously unpacked by tl2pak.py into extracted/. The source list is
+the ORIGINAL side of the Polish TRANSLATION.DAT (the slot we reuse). Each string
+lands in the first category that uses it, in CATEGORIES order; whatever no data
+file claims goes to misc.csv. Existing Vietnamese translations are preserved.
+A Vietnamese value equal to the English one marks a name kept on purpose.
 """
 import csv, os, re, struct, sys
 
@@ -17,7 +16,8 @@ MEDIA = os.path.join(ROOT, "extracted", "MEDIA")
 OUT = os.path.join(ROOT, "translations", "vi")
 H_NAME, H_DESC, H_UNID_NAME, H_DEV_NOTE = 0x832F7C76, 0x13B3DCA2, 0xB9F80B70, 0x69A1DC40
 TYPE_TRANSLATE = 8
-CATEGORIES = ["ui", "stats", "skill_names", "skill_desc", "item_names", "affixes", "recipes"]
+CATEGORIES = ["ui", "stats", "skill_names", "skill_desc", "item_names", "affixes", "recipes",
+              "quests", "item_desc", "monsters", "world", "misc"]
 
 
 def dat_strings(folder, pick):
@@ -97,6 +97,13 @@ def main():
     add(sorted(dat_strings("SETS", lambda k: "x" if k == H_NAME else None)), "item_names")
     add(sorted(dat_strings("AFFIXES", lambda k: "x")), "affixes")
     add(sorted(dat_strings("RECIPES", lambda k: "x")), "recipes")
+    add(sorted(dat_strings("SKILLS", lambda k: None if k == H_DEV_NOTE else "x")), "skill_desc")
+    add(sorted(dat_strings("QUESTS", lambda k: "x")), "quests")
+    add(sorted(dat_strings("UNITS/ITEMS", lambda k: "x")), "item_desc")
+    add(sorted(dat_strings("UNITS", lambda k: "x")), "monsters")
+    for folder in ("DUNGEONS", "WAYPOINTS", "TRIGGERABLES", "LAYOUTS", "LEVELSETS", "MOVIES"):
+        add(sorted(dat_strings(folder, lambda k: "x")), "world")
+    add(sorted(wanted), "misc")
 
     os.makedirs(OUT, exist_ok=True)
     for c in CATEGORIES:
