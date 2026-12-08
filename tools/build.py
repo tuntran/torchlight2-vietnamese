@@ -9,7 +9,9 @@ languages untouched:
 The UI folder mirrors the Polish one (its own Arial/HUD scheme), with paths pointing at
 VIETNAMESE and the title/heading fonts replaced. The controller UI tables
 (MEDIA/UICONSOLE/LOCALIZATION/*.LANGUAGE) are chosen by a fixed name table in the
-executable, so a new language cannot get one; that UI stays English.
+executable, so a new language cannot get one; that UI stays English. Story-movie subtitles
+are picked through the same table (an unknown language falls back to EN_US), so the
+Vietnamese subtitles replace MEDIA/UICONSOLE/STORYSUBTITLES/EN_US/*.SRT.
 Source data is read from DATA.PAK through the original (backed-up) MAN.
 """
 import csv, glob, os, re, shutil, sys
@@ -33,6 +35,7 @@ H_ID = 356
 H_FILE = 3968304087
 H_FROM = 374716928
 H_TO = 583207167
+SUBTITLES = "MEDIA/UICONSOLE/STORYSUBTITLES/EN_US"
 TEXT_EXT = (".FONT", ".SCHEME", ".LOOKNFEEL", ".IMAGESET")
 
 # English .FONT definition -> replacement font file inside the Vietnamese UI folder.
@@ -127,6 +130,12 @@ def main():
                 if slot:
                     put(f"{TR}/UI/{slot}", open(os.path.join(ROOT, repl), "rb").read())
         put(f"{TR}/UI/{name}", xml.encode("utf-8"))
+
+    for path in sorted(glob.glob(os.path.join(ROOT, "translations", "vi", "subtitles", "*.SRT"))):
+        name = os.path.basename(path).upper()
+        if f"{SUBTITLES}/{name}" not in src.idx:
+            sys.exit(f"no story subtitle {SUBTITLES}/{name} in DATA.PAK")
+        put(f"{SUBTITLES}/{name}", open(path, "rb").read())
 
     print(f"translations loaded: {len(vi)}; used in TRANSLATION.DAT: {used}/{len(pairs)}")
     print(f"payload: {OUT}")
