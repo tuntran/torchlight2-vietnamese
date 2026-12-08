@@ -24,6 +24,10 @@ scripts/uninstall-mod
 
 Mỗi lần phát hành bản mới: tăng `version` trong `mod/mod.json`, **không đổi `guid`** (nhân vật nhớ GUID của mod đã dùng).
 
+## Đưa nhân vật sẵn có sang chế độ mod
+
+Thoát game, sao lưu cả `save/` và `modsave/`, rồi chép mọi file (trừ `steam_autocloud.vdf`) từ `save/<steamid>/` sang `modsave/<steamid>/`. Không cần sửa file: nhân vật chơi thường không ghi mod nào, và game tự gắn cờ "đã dùng mod" ở lần lưu đầu tiên trong chế độ mod. Từ lúc đó hai bản nhân vật tách riêng. Bản trong `modsave/` không dùng được khi chơi không mod, còn bản gốc trong `save/` vẫn chơi thường được. Đã làm việc này ngày 2026-12-08; bản sao lưu nằm trong `backup/20261208-201544-before-copy-to-modsave/`, kèm `SHA256SUMS`.
+
 ## Game nạp mod thế nào (bằng chứng từ binary 1.27.0.1 beta)
 
 - `Info.plist` có `CFBundleExecutable = ModLauncher`: Steam mở ModLauncher trước, có nút "Play Torchlight II" và "Mods".
