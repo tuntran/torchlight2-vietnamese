@@ -1,29 +1,41 @@
 """Build the Vietnamese payload (files keyed by their DATA.PAK path) into build/payload.
 
-The pack reuses the game's "Polski" language slot:
-  MEDIA/TRANSLATIONS/POLISH.DAT                  display name -> "Tiếng Việt"
-  MEDIA/TRANSLATIONS/POLISH/TRANSLATION.DAT      ORIGINAL -> Vietnamese, or English when untranslated
-  MEDIA/TRANSLATIONS/POLISH/UI/*.FONT, *.TTF     fonts with Vietnamese glyphs
-  MEDIA/UICONSOLE/LOCALIZATION/PL_PL.LANGUAGE    controller UI table, same rule
+"Tiếng Việt" is a language of its own: the game lists every MEDIA/TRANSLATIONS/*.DAT
+descriptor (CLanguages::reload), so the pack adds new files and leaves all shipped
+languages untouched:
+  MEDIA/TRANSLATIONS/VIETNAMESE.DAT                 descriptor: name, id, TRANSLATION path, MEDIA/UI/ remap
+  MEDIA/TRANSLATIONS/VIETNAMESE/TRANSLATION.DAT     ORIGINAL -> Vietnamese, or English when untranslated
+  MEDIA/TRANSLATIONS/VIETNAMESE/UI/...              fonts with Vietnamese glyphs and the CEGUI scheme
+The UI folder mirrors the Polish one (its own Arial/HUD scheme), with paths pointing at
+VIETNAMESE and the title/heading fonts replaced. The controller UI tables
+(MEDIA/UICONSOLE/LOCALIZATION/*.LANGUAGE) are chosen by a fixed name table in the
+executable, so a new language cannot get one; that UI stays English.
 Source data is read from DATA.PAK through the original (backed-up) MAN.
 """
-import csv, glob, os, shutil, struct, sys
+import csv, glob, os, re, shutil, sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 import tl2pak  # noqa: E402
-from tl2dat import Block, build_translation, read_dat, translation_pairs, write_dat  # noqa: E402
+from tl2dat import build_translation, read_dat, translation_pairs, write_dat  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GAME = os.path.expanduser("~/Library/Application Support/Steam/steamapps/common/Torchlight II/"
                           "Torchlight2.app/Contents/Resources/PAKS/DATA.PAK")
 OUT = os.path.join(ROOT, "build", "payload")
-TR = "MEDIA/TRANSLATIONS/POLISH"
+LANG = "VIETNAMESE"
+TR = "MEDIA/TRANSLATIONS/" + LANG
+TEMPLATE = "MEDIA/TRANSLATIONS/POLISH"      # language whose descriptor and UI folder are copied
 DISPLAY_NAME = "Tiếng Việt"
+LANG_ID = 11                                # shipped languages use 1..10
 H_DISPLAY = 2200927350
-H_PATHMAP = 0x8F298003
+H_NAME = 6688229
+H_ID = 356
+H_FILE = 3968304087
 H_FROM = 374716928
+H_TO = 583207167
+TEXT_EXT = (".FONT", ".SCHEME", ".LOOKNFEEL", ".IMAGESET")
 
-# English .FONT definition -> replacement font file inside the Polish UI folder.
+# English .FONT definition -> replacement font file inside the Vietnamese UI folder.
 FONT_FILES = {
     "media/ui/slingbold.ttf": ("SLINGBOLD.TTF", "fonts/Bitter-Bold.ttf"),
     "media/ui/andrewbecker-heavy.ttf": ("HUGE.TTF", "fonts/AlegreyaSC-ExtraBold.ttf"),
@@ -60,31 +72,8 @@ def put(path, data):
     open(dst, "wb").write(data)
 
 
-def language_table(raw, vi, name, code):
-    p = 0
-
-    def u():
-        nonlocal p
-        p += 4
-        return struct.unpack_from("<I", raw, p - 4)[0]
-
-    def s():
-        n = u()
-        nonlocal p
-        p += 2 * n
-        return raw[p - 2 * n:p].decode("utf-16-le")
-
-    version, _, _, n = u(), s(), s(), u()
-    pairs = [(s(), s()) for _ in range(n)]
-
-    def ws(x):
-        e = x.encode("utf-16-le")
-        return struct.pack("<I", len(e) // 2) + e
-
-    out = bytearray(struct.pack("<I", version) + ws(name) + ws(code) + struct.pack("<I", n))
-    for o, _ in pairs:
-        out += ws(o) + ws(vi.get(o, o))
-    return bytes(out), sum(1 for o, _ in pairs if o in vi)
+def retarget(text):
+    return re.sub(re.escape(TEMPLATE), TR, text, flags=re.I)
 
 
 def main():
@@ -95,42 +84,51 @@ def main():
     tmp = os.path.join(ROOT, "build", "tmp.dat")
     os.makedirs(os.path.dirname(tmp), exist_ok=True)
 
-    open(tmp, "wb").write(src.read(TR + "/TRANSLATION.DAT"))
+    open(tmp, "wb").write(src.read(TEMPLATE + "/TRANSLATION.DAT"))
     pairs = translation_pairs(read_dat(tmp))
     write_dat(tmp, build_translation([(o, vi.get(o, o)) for o, _ in pairs]))
     put(TR + "/TRANSLATION.DAT", open(tmp, "rb").read())
     used = sum(1 for o, _ in pairs if o in vi)
 
-    open(tmp, "wb").write(src.read("MEDIA/TRANSLATIONS/POLISH.DAT"))
+    open(tmp, "wb").write(src.read(TEMPLATE + ".DAT"))
     lang = read_dat(tmp)
-    lang.props = [(k, t, DISPLAY_NAME if k == H_DISPLAY else v) for k, t, v in lang.props]
+    values = {H_DISPLAY: DISPLAY_NAME, H_NAME: LANG, H_ID: LANG_ID, H_FILE: TR + "/TRANSLATION.dat"}
+    lang.props = [(k, t, values.get(k, v)) for k, t, v in lang.props]
     # keep only the UI folder remap (fonts); random names stay English
     lang.children = [c for c in lang.children if c.get(H_FROM) == "MEDIA/UI/"]
+    for c in lang.children:
+        c.props = [(k, t, TR + "/UI/" if k == H_TO else v) for k, t, v in c.props]
     write_dat(tmp, lang)
-    put("MEDIA/TRANSLATIONS/POLISH.DAT", open(tmp, "rb").read())
+    put(TR + ".DAT", open(tmp, "rb").read())
     os.remove(tmp)
 
+    # mirror the template UI folder (fonts, HUD scheme), pointing its paths at our folder
+    for key in sorted(src.idx):
+        if key.startswith(TEMPLATE + "/UI/") and not key.endswith("/"):
+            data = src.read(key)
+            if key.endswith(TEXT_EXT):
+                data = retarget(data.decode("utf-8")).encode("utf-8")
+            put(TR + key[len(TEMPLATE):], data)
+
+    # English font definitions, with the title/heading fonts swapped for Vietnamese-capable ones
     for key in sorted(src.idx):
         if not (key.startswith("MEDIA/UI/") and key.endswith(".FONT") and key.count("/") == 2):
             continue
         name = key.split("/")[-1]
-        if TR.upper() + "/UI/" + name not in src.idx:
+        if TEMPLATE + "/UI/" + name not in src.idx:
             continue
         xml = src.read(key).decode("utf-8")
         low = xml.lower()
         for eng, (slot, repl) in FONT_FILES.items():
             if f'filename="{eng}"' in low:
-                target = f"media/translations/polish/ui/{slot.lower()}" if slot else repl
+                target = f"{TR.lower()}/ui/{slot.lower()}" if slot else repl
                 i = low.index(f'filename="{eng}"') + len('filename="')
                 xml = xml[:i] + target + xml[i + len(eng):]
                 if slot:
                     put(f"{TR}/UI/{slot}", open(os.path.join(ROOT, repl), "rb").read())
         put(f"{TR}/UI/{name}", xml.encode("utf-8"))
 
-    data, n = language_table(src.read("MEDIA/UICONSOLE/LOCALIZATION/PL_PL.LANGUAGE"), vi, "POLISH", "PL_PL")
-    put("MEDIA/UICONSOLE/LOCALIZATION/PL_PL.LANGUAGE", data)
-    print(f"translations loaded: {len(vi)}; used in TRANSLATION.DAT: {used}/{len(pairs)}; "
-          f"controller UI table: {n}")
+    print(f"translations loaded: {len(vi)}; used in TRANSLATION.DAT: {used}/{len(pairs)}")
     print(f"payload: {OUT}")
 
 
