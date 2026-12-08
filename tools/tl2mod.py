@@ -25,11 +25,12 @@ import argparse, json, os, struct, sys, time, zlib
 FORMAT = 4
 MAN_VERSION = 2
 FOLDER = 7
-# Type codes by extension (GUTS table, plus .LANGUAGE = 25 as in the 1.27 DATA.PAK.MAN).
+# Type codes by extension (GUTS table, plus .LANGUAGE and .SRT = 25 as in the 1.27 DATA.PAK.MAN).
 TYPES = {".DAT": 0, ".TEMPLATE": 0, ".LAYOUT": 1, ".MESH": 2, ".SKELETON": 3, ".DDS": 4,
          ".PNG": 5, ".WAV": 6, ".OGG": 6, ".MATERIAL": 8, ".RAW": 9, ".UILAYOUT": 10,
          ".IMAGESET": 11, ".TTF": 12, ".TTC": 12, ".FONT": 13, ".ANIMATION": 16, ".HIE": 17,
-         ".SCHEME": 19, ".LOOKNFEEL": 20, ".MPP": 21, ".BIK": 23, ".JPG": 24, ".LANGUAGE": 25}
+         ".SCHEME": 19, ".LOOKNFEEL": 20, ".MPP": 21, ".BIK": 23, ".JPG": 24, ".LANGUAGE": 25,
+         ".SRT": 25}
 UNKNOWN_TYPE = 18
 STORED_TYPES = {24}  # GUTS stores .JPG uncompressed
 MAX_COMPRESS = 0x1900000
