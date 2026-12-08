@@ -1,28 +1,50 @@
 # Bản Việt hoá dạng MOD (macOS, Steam)
 
-Gói các file tiếng Việt đã build (ô ngôn ngữ Polski) thành `dist/TIENG_VIET.MOD`, không sửa `DATA.PAK`.
+`dist/TIENG_VIET.MOD` thêm một ngôn ngữ riêng "Tiếng Việt" (31 file trong `MEDIA/TRANSLATIONS/VIETNAMESE*`, kèm font có dấu). Mod không sửa `DATA.PAK` và không ghi đè file nào của game. Đã thử trong game ngày 2026-12-08 trên bản 1.27.0.1 beta; ảnh chụp ở `docs/screenshots/mod/`.
 
-## Dùng
+## Hướng dẫn nhanh cho chủ
+
+**Chơi tiếng Việt (bật mod).** Mở Torchlight II từ Steam. Trong cửa sổ ModLauncher, bấm nút thứ hai (▶ + bánh răng), kiểm tra "Tieng Viet (Vietnamese)" đã được tích và đã nằm trong cột "Selected Mod Order", rồi bấm nút đỏ ở góc phải dưới. Dòng chữ dưới cùng menu chính sẽ ghi "Đang bật chế độ mod".
+
+**Chơi bản gốc (tắt mod).** Trong ModLauncher, bấm nút thứ nhất (▶). Game chạy tiếng Anh với nhân vật trong `save/`. Không cần gỡ gì cả.
+
+**Ngôn ngữ.** Ngôn ngữ chọn trong Settings > Trò chơi & Giao diện > Ngôn ngữ được lưu chung cho cả hai chế độ. Khi đã chọn "Tiếng Việt", bật mod sẽ ra tiếng Việt, còn tắt mod thì game tự hiện tiếng Anh vì không tìm thấy ngôn ngữ đó.
+
+**Quay về tiếng Anh hẳn.** Có hai cách:
+- Vẫn bật mod nhưng chọn "English" trong Ngôn ngữ, rồi khởi động lại game.
+- Gỡ mod bằng `scripts/uninstall-mod` rồi chơi bằng nút thứ nhất.
+
+**Nhân vật.** Chơi có mod dùng thư mục `modsave/`, chơi bản gốc dùng `save/`. Hai bản nhân vật chạy độc lập với nhau. Nhân vật đã chơi có mod sẽ cần mod này mới vào được, vì vậy đừng xoá mod nếu còn chơi nhân vật đó.
+
+**Sau khi Steam cập nhật game.** Mod nằm ngoài thư mục Steam nên không bị xoá. Nếu bản cập nhật thêm câu chữ mới, các câu đó sẽ hiện tiếng Anh cho đến khi đóng gói lại:
 
 ```sh
-# 1. Lấy file đã build từ workspace dịch (MEDIA/TRANSLATIONS/POLISH*, PL_PL.LANGUAGE, font)
-rsync -a --delete <workspace-dịch>/build/payload/ build/payload/
-# 2. Đóng gói và tự kiểm
-scripts/build-mod
-# 3. Cài (thoát game trước). Sao lưu save vào backup/<thời điểm>/
+# 1. Ở workspace dịch: dịch thêm nếu cần, rồi build bộ file ngôn ngữ từ DATA.PAK mới
+cd ../toadfish && python3 -I tools/build.py
+# 2. Ở repo này: tăng "version" trong mod/mod.json (không đổi "guid"), rồi đóng gói và tự kiểm
+cd ../zoanthid && scripts/build-mod
+# 3. Thoát game rồi cài (script tự sao lưu save vào backup/<thời điểm>/)
 scripts/install-mod
-# Gỡ
-scripts/uninstall-mod
 ```
+
+Nếu ModLauncher ghi "Compiled for outdated Game version" cho mod, hãy sửa `game_version` trong `mod/mod.json` thành phiên bản hiện trong launcher rồi đóng gói lại.
+
+## Lệnh
+
+| Lệnh | Việc |
+|---|---|
+| `scripts/build-mod [thư mục payload]` | Đóng gói payload (mặc định `../toadfish/build/payload`, hoặc lấy từ `$TL2_VI_PAYLOAD`) thành `dist/TIENG_VIET.MOD`, rồi tự kiểm |
+| `scripts/install-mod` | Sao lưu `save/`, `modsave/`, `modlauncher.sch` và `local_settings.txt`, chép mod vào `mods/` và tích sẵn mod trong ModLauncher |
+| `scripts/uninstall-mod` | Xoá mod khỏi `mods/` và bỏ tích; không đụng vào save |
 
 Đường dẫn mặc định (đổi bằng biến môi trường):
 
 | Biến | Mặc định | Nội dung |
 |---|---|---|
-| `TL2_APPDATA` | `~/Library/Application Support/Runic Games/Torchlight 2` | `mods/`, `modlauncher.sch`, `local_settings.txt` |
-| `TL2_SAVES` | `<Steam>/steamapps/common/Torchlight II/my games/runic games/torchlight 2` | `save/` (chơi thường), `modsave/` (chơi có mod) |
+| `TL2_APPDATA` | `~/Library/Application Support/Runic Games/Torchlight 2` | `mods/`, `modlauncher.sch`, `local_settings.txt`, `logs/`, `ogre.log` |
+| `TL2_SAVES` | `<Steam>/steamapps/common/Torchlight II/my games/runic games/torchlight 2` | `save/` (chơi thường, kèm `settings_sdl2.txt` dùng chung), `modsave/` (chơi có mod) |
 
-Mỗi lần phát hành bản mới: tăng `version` trong `mod/mod.json`, **không đổi `guid`** (nhân vật nhớ GUID của mod đã dùng).
+Không đổi `guid` trong `mod/mod.json`, vì nhân vật nhớ GUID của mod đã dùng. Giữ `title` và `description` không dấu: ModLauncher (FLTK) để trống chuỗi có dấu.
 
 ## Đưa nhân vật sẵn có sang chế độ mod
 
@@ -46,6 +68,6 @@ Unit test: `TL2_SAMPLE_MODS=<thư mục .MOD thật> python3 -m unittest discove
 
 ## Giới hạn đã biết
 
-- Mod chỉ ghi đè file theo đường dẫn. Khi bản cập nhật game đổi `TRANSLATION.DAT`, `POLISH.DAT`, các `.FONT` hay định dạng `.LANGUAGE`, mod vẫn dùng bản cũ: chuỗi mới sẽ hiện tiếng Anh, còn nếu định dạng đổi thì có thể lỗi. Khi đó cần build lại payload từ `DATA.PAK` mới và tăng `version`.
-- Chơi có mod và chơi không mod là hai bộ save riêng; nhân vật trong `save/` không hiện khi chơi có mod.
-- Ngôn ngữ được lưu trong `save/<steamid>/settings_sdl2.txt` (`LANGUAGE :POLISH`). Nhiều khả năng chế độ mod có file settings riêng trong `modsave/` (chưa kiểm chứng), nên lần đầu chơi có mod có thể phải chọn lại "Tiếng Việt".
+- Bảng dịch được dựng từ câu gốc của một phiên bản game. Câu mới trong bản cập nhật sẽ hiện tiếng Anh cho đến khi build lại; nếu định dạng file `.FONT` hoặc `.DAT` đổi thì mod có thể lỗi.
+- Chơi có mod và chơi không mod là hai bộ nhân vật riêng.
+- Cài đặt (kể cả ngôn ngữ) luôn nằm ở `save/<steamid>/settings_sdl2.txt`, cả khi chạy chế độ mod. Bản `settings_sdl2.txt` đã chép sang `modsave/` không được dùng.

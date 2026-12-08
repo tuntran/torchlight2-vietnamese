@@ -1,6 +1,6 @@
 """Pack the built Vietnamese payload (files keyed by their DATA.PAK path) into a .MOD.
 
-Usage: python3 tools/build_mod.py [--payload build/payload] [--out dist]
+Usage: python3 tools/build_mod.py --payload <dir> [--out dist]
 Metadata (title, stable GUID, version) comes from mod/mod.json. Keep the GUID
 fixed: characters remember the GUID of every mod they were played with. Raise
 "version" for each release; never lower it.
@@ -16,7 +16,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--payload", default=os.path.join(ROOT, "build", "payload"))
+    ap.add_argument("--payload", required=True)
     ap.add_argument("--meta", default=os.path.join(ROOT, "mod", "mod.json"))
     ap.add_argument("--out", default=os.path.join(ROOT, "dist"))
     a = ap.parse_args()

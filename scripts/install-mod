@@ -4,7 +4,7 @@
 #     into backup/<timestamp>/ and checks the copy;
 #  2. copies dist/<mod file> into the game's mods folder;
 #  3. ticks the mod in ModLauncher (modlauncher.sch), keeping other selected mods.
-# Then: start the game from Steam, press "Mods" in ModLauncher, check that "Tiếng Việt"
+# Then: start the game from Steam, press "Mods" in ModLauncher, check that "Tieng Viet (Vietnamese)"
 # is ticked, launch the game from that window, and pick
 # "Tiếng Việt" in Settings > Game & Interface > Language (mod mode keeps its own settings).
 set -eu
@@ -31,5 +31,5 @@ mkdir -p "$MODS_DIR"
 cp "dist/$MOD_FILE" "$MODS_DIR/$MOD_FILE"
 python3 -I tools/mod_scheme.py add "$SCHEME" "$MOD_GUID"
 echo "Đã cài $MODS_DIR/$MOD_FILE"
-echo "Mở game từ Steam > ModLauncher: bấm \"Mods\", kiểm tra đã tích \"Tiếng Việt\", bấm nút chạy game trong cửa sổ đó."
-echo "Trong game: Settings > Game & Interface > Language > Tiếng Việt (chế độ mod có cài đặt riêng)."
+echo "Mở game từ Steam > ModLauncher: bấm \"Mods\", kiểm tra đã tích \"Tieng Viet (Vietnamese)\", bấm nút đỏ góc phải dưới."
+echo "Trong game: Settings > Game & Interface > Language > Tiếng Việt (chỉ cần chọn một lần, cài đặt dùng chung)."

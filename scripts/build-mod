@@ -1,6 +1,9 @@
 #!/bin/sh
-# Pack build/payload (the built Vietnamese files) into dist/<mod file> and verify it.
-# Usage: scripts/build-mod [payload_dir]
+# Pack the built Vietnamese language files into dist/<mod file> and verify the result.
+# Payload = files keyed by their in-game path (MEDIA/TRANSLATIONS/VIETNAMESE*), built by
+# `python3 -I tools/build.py` in the translation workspace.
+# Usage: scripts/build-mod [payload_dir]   (default: $TL2_VI_PAYLOAD or ../toadfish/build/payload)
 set -eu
 cd "$(dirname "$0")/.."
-python3 -I tools/build_mod.py --payload "${1:-build/payload}"
+payload="${1:-${TL2_VI_PAYLOAD:-../toadfish/build/payload}}"
+python3 -I tools/build_mod.py --payload "$payload"

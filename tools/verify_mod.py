@@ -2,7 +2,7 @@
 manifest layout, compare file types with the game's DATA.PAK.MAN, and compare
 the container structure with real GUTS-built .MOD files given with --sample.
 
-Usage: python3 tools/verify_mod.py dist/TIENG_VIET.MOD [--payload build/payload]
+Usage: python3 tools/verify_mod.py dist/TIENG_VIET.MOD [--payload <dir>]
                                    [--sample OTHER.MOD ...]
 Exits non-zero on the first failed check. Opens game files read-only.
 """
@@ -76,10 +76,11 @@ def verify(path, payload, meta_path, samples=()):
     errs = layout_problems(man, data)
     check(not errs, "manifest layout matches GUTS rules" + ("" if not errs else ": " + "; ".join(errs[:5])))
 
-    src = {k.upper(): v for k, v in tl2mod.read_tree(payload).items()}
-    check(sorted(files) == sorted(src), "same %d paths as the payload" % len(src))
-    diff = [k for k in src if files[k] != src[k]]
-    check(not diff, "unpacked bytes identical to the payload" + ("" if not diff else ": " + diff[0]))
+    if payload:
+        src = {k.upper(): v for k, v in tl2mod.read_tree(payload).items()}
+        check(sorted(files) == sorted(src), "same %d paths as the payload" % len(src))
+        diff = [k for k in src if files[k] != src[k]]
+        check(not diff, "unpacked bytes identical to the payload" + ("" if not diff else ": " + diff[0]))
 
     man_path, types = game_types()
     if types:
@@ -112,7 +113,7 @@ def verify(path, payload, meta_path, samples=()):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("mod")
-    ap.add_argument("--payload", default=os.path.join(ROOT, "build", "payload"))
+    ap.add_argument("--payload", help="folder the mod was built from; compared byte for byte")
     ap.add_argument("--meta", default=os.path.join(ROOT, "mod", "mod.json"))
     ap.add_argument("--sample", nargs="*", default=[])
     a = ap.parse_args()
