@@ -1,6 +1,6 @@
 # Bản Việt hoá dạng MOD (macOS, Steam)
 
-`dist/TIENG_VIET.MOD` thêm một ngôn ngữ riêng "Tiếng Việt" (31 file trong `MEDIA/TRANSLATIONS/VIETNAMESE*`, kèm font có dấu). Mod không sửa `DATA.PAK` và không ghi đè file nào của game. Đã thử trong game ngày 2026-12-08 trên bản 1.27.0.1 beta; ảnh chụp ở `docs/screenshots/mod/`.
+`dist/TIENG_VIET.MOD` thêm một ngôn ngữ riêng "Tiếng Việt" (31 file trong `MEDIA/TRANSLATIONS/VIETNAMESE*`, kèm font có dấu, đều dùng SIL Open Font License: Arimo, JetBrains Mono, Bitter, Alegreya SC; Bangers lấy từ game). Mod không sửa `DATA.PAK` và không ghi đè file nào của game. Đã thử trong game ngày 2026-12-08 trên bản 1.27.0.1 beta; ảnh chụp ở `docs/screenshots/mod/`.
 
 ## Hướng dẫn nhanh cho chủ
 
@@ -37,6 +37,7 @@ Nếu ModLauncher ghi "Compiled for outdated Game version" cho mod, hãy sửa `
 | `scripts/install-mod` | Sao lưu `save/`, `modsave/`, `modlauncher.sch` và `local_settings.txt`, chép mod vào `mods/` và tích sẵn mod trong ModLauncher |
 | `scripts/uninstall-mod` | Xoá mod khỏi `mods/` và bỏ tích; không đụng vào save |
 | `scripts/publish-workshop check\|publish [--note …]` | Kiểm tra, đăng hoặc cập nhật mod trên Steam Workshop (xem mục bên dưới) |
+| `scripts/publish-workshop visibility public\|friends\|private` | Đổi chế độ hiển thị của mục Workshop và ghi lại vào `workshop/item.json` |
 
 Đường dẫn mặc định (đổi bằng biến môi trường):
 
@@ -67,7 +68,9 @@ Người đăng ký mod sẽ được ModLauncher tải file về `~/Library/App
 4. Đăng: `scripts/publish-workshop publish`. Script in ra link trang mục và ghi id vào `workshop/item.json`. Hãy commit file đó để các lần sau là cập nhật, không phải tạo mục mới.
 5. Mở link. Nếu Steam yêu cầu, đồng ý Workshop Legal Agreement. Mục vẫn đang ẩn.
 6. Thử như người chơi: chạy `scripts/uninstall-mod` (để không có hai bản cùng GUID), bấm Subscribe trên trang mục, mở game từ Steam. ModLauncher phải báo tải mod về. Bấm "Mods", tích "Tieng Viet (Vietnamese)", vào game, kiểm tra tiếng Việt.
-7. Khi đã ổn, đổi Visibility sang Public ngay trên trang mục. Script không đổi visibility khi cập nhật.
+7. Khi đã ổn, đổi sang Public bằng `scripts/publish-workshop visibility public` (hoặc ngay trên trang mục). Lệnh `publish` không đổi visibility khi cập nhật. Kiểm tra ẩn danh: `GetPublishedFileDetails` của Steam Web API trả `result` 1 và `visibility` 0.
+
+Mục hiện tại: https://steamcommunity.com/sharedfiles/filedetails/?id=3853214580 (Public từ 2026-12-09).
 
 **Cập nhật bản mới:** build lại như mục "Sau khi Steam cập nhật game", rồi chạy `scripts/publish-workshop publish --note "Mô tả thay đổi"`.
 

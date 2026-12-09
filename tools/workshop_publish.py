@@ -2,6 +2,7 @@
 
 Usage: python3 tools/workshop_publish.py check
        python3 tools/workshop_publish.py publish [--note "change note"]
+       python3 tools/workshop_publish.py visibility public|friends|private
 
 Why not `steamcmd +workshop_build_item`: that creates an ISteamUGC item (a folder,
 no file name, no file URL). The Torchlight II ModLauncher only reads legacy
@@ -15,7 +16,9 @@ time) or CreatePublishedFileUpdateRequest + CommitPublishedFileUpdate (later).
 It uses the Steam client that is already running and logged in; it never asks for
 a password. Settings live in workshop/item.json; the description in
 workshop/description.txt. New items are created with the visibility from item.json
-(2 = private). Updates do not change visibility, so a choice made on the web stays.
+(2 = private). Updates do not change visibility, so a choice made on the web stays;
+the `visibility` command changes it (UpdatePublishedFileVisibility + commit) and records
+the new value in item.json.
 """
 import argparse, ctypes, json, os, subprocess, sys, tempfile, time
 
@@ -29,6 +32,7 @@ K_RemoteStoragePublishFileResult = 1309
 K_RemoteStorageUpdatePublishedFileResult = 1316
 UPDATE_HANDLE_INVALID = 0xFFFFFFFFFFFFFFFF
 MAX_PREVIEW = 1024 * 1024
+VISIBILITY = {"public": 0, "friends": 1, "private": 2}  # ERemoteStoragePublishedFileVisibility
 RESULT_NAMES = {1: "OK", 2: "Fail", 3: "NoConnection", 5: "InvalidPassword", 6: "LoggedInElsewhere",
                 8: "InvalidParam", 9: "FileNotFound", 15: "AccessDenied", 16: "Timeout",
                 21: "NotLoggedOn", 25: "LimitExceeded", 26: "Revoked", 41: "ServiceUnavailable"}
@@ -112,6 +116,7 @@ class Steam:
         for name in ("UpdatePublishedFileFile", "UpdatePublishedFilePreviewFile", "UpdatePublishedFileTitle",
                      "UpdatePublishedFileDescription", "UpdatePublishedFileSetChangeDescription"):
             self._sig(name, b, [u64, s])
+        self._sig("UpdatePublishedFileVisibility", b, [u64, i32])
         self._sig("CommitPublishedFileUpdate", u64, [u64])
         L.SteamAPI_ManualDispatch_RunFrame.argtypes = [i32]
         L.SteamAPI_ManualDispatch_GetNextCallback.restype = b
@@ -214,16 +219,42 @@ def cmd_publish(cfg, steam, note):
     print("Item page: https://steamcommunity.com/sharedfiles/filedetails/?id=%d" % file_id)
 
 
+def cmd_visibility(cfg, steam, name):
+    file_id = int(cfg["publishedfileid"] or 0)
+    if not file_id:
+        sys.exit("no Workshop item yet; run publish first")
+    h = steam.CreatePublishedFileUpdateRequest(file_id)
+    if h == UPDATE_HANDLE_INVALID or not steam.UpdatePublishedFileVisibility(h, VISIBILITY[name]):
+        sys.exit("could not prepare the visibility change")
+    res = steam.wait(steam.CommitPublishedFileUpdate(h), K_RemoteStorageUpdatePublishedFileResult)
+    if res.result != 1:
+        sys.exit("CommitPublishedFileUpdate failed: %s" % describe(res))
+    raw = json.load(open(cfg["_path"], encoding="utf-8"))
+    raw["visibility"] = VISIBILITY[name]
+    with open(cfg["_path"], "w", encoding="utf-8") as f:
+        json.dump(raw, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    print("Workshop item %d is now %s (saved to workshop/item.json)" % (file_id, name))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("command", choices=["check", "publish"])
+    ap.add_argument("command", choices=["check", "publish", "visibility"])
+    ap.add_argument("value", nargs="?", choices=sorted(VISIBILITY), help="for visibility: the new value")
     ap.add_argument("--note", default="", help="change note for an update")
     a = ap.parse_args()
+    if (a.command == "visibility") != bool(a.value):
+        ap.error("visibility needs public, friends or private (and only visibility takes one)")
     cfg = load_config()
     check_files(cfg)
     steam = Steam(os.environ.get("TL2_STEAM_API", DEFAULT_LIB))
     try:
-        cmd_check(cfg, steam) if a.command == "check" else cmd_publish(cfg, steam, a.note)
+        if a.command == "check":
+            cmd_check(cfg, steam)
+        elif a.command == "publish":
+            cmd_publish(cfg, steam, a.note)
+        else:
+            cmd_visibility(cfg, steam, a.value)
     finally:
         steam.shutdown()
 

@@ -13,6 +13,9 @@ Bản Việt hoá Torchlight II dưới dạng mod. Mod thêm một ngôn ngữ 
 [*]Chơi có mod dùng thư mục lưu riêng (modsave), nên nhân vật chơi không mod sẽ không hiện ở đây.
 [*]Nhân vật đã chơi với mod này sẽ cần mod này mới vào được.
 [*]Các câu mới trong bản cập nhật game có thể còn hiện tiếng Anh cho đến khi mod được cập nhật.
+[*]Không bật chung với mod Việt hoá khác (ví dụ VietHoaTL2). Các mod đó cũng khai báo mã ngôn ngữ VIETNAMESE, nên game chỉ giữ một mục "Tiếng Việt" và có thể lấy chữ của mod này với font của mod kia.
+[*]Tên vùng và tên boss hiện kiểu "Tên Việt (English)" để dễ tra cứu. Số liệu kỹ năng viết tắt đơn vị: s (giây), m (mét).
+[*]Font: Arimo, Bitter, Alegreya SC, JetBrains Mono (SIL Open Font License 1.1), kèm Bangers có sẵn trong game.
 [/list]
 
 [h1]Vietnamese[/h1]
@@ -30,4 +33,7 @@ A Vietnamese translation of Torchlight II, packaged as a mod. It adds a separate
 [*]Modded play uses its own save folder (modsave), so characters from unmodded play are not listed.
 [*]Characters played with this mod need this mod to load.
 [*]Text added by later game patches may stay in English until the mod is updated.
+[*]Do not enable it together with another Vietnamese translation mod (for example VietHoaTL2). Those mods declare the same language code, VIETNAMESE, so the game keeps a single "Tiếng Việt" entry and may mix this mod's text with the other mod's fonts.
+[*]Zone and boss names read "Vietnamese name (English name)". Skill numbers use short units: s (seconds), m (meters).
+[*]Fonts: Arimo, Bitter, Alegreya SC, JetBrains Mono (SIL Open Font License 1.1), plus Bangers shipped with the game.
 [/list]

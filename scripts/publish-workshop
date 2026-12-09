@@ -4,6 +4,7 @@
 #   scripts/publish-workshop check                 # read-only: Steam API, cloud quota, files
 #   scripts/publish-workshop publish               # first run creates a PRIVATE item
 #   scripts/publish-workshop publish --note "..."  # later runs update that item
+#   scripts/publish-workshop visibility public     # public | friends | private
 # Item id, title and visibility: workshop/item.json. Description: workshop/description.txt.
 set -eu
 cd "$(dirname "$0")/.."
