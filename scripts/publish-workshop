@@ -1,0 +1,13 @@
+#!/bin/sh
+# Publish or update dist/<mod file> on the Torchlight II Steam Workshop from macOS (no GUTS).
+# Uses the Steam client that is already open and logged in; never asks for a password.
+#   scripts/publish-workshop check                 # read-only: Steam API, cloud quota, files
+#   scripts/publish-workshop publish               # first run creates a PRIVATE item
+#   scripts/publish-workshop publish --note "..."  # later runs update that item
+#   scripts/publish-workshop visibility public     # public | friends | private
+# Item id, title and visibility: workshop/item.json. Description: workshop/description.txt.
+set -eu
+cd "$(dirname "$0")/.."
+. scripts/common.sh
+require_game_closed
+exec python3 -I tools/workshop_publish.py "$@"

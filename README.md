@@ -1,21 +1,44 @@
-# Torchlight II Vietnamese
+# Torchlight II Tiếng Việt
 
-Bản dịch tiếng Việt cá nhân cho Torchlight II (Steam, macOS). "Tiếng Việt" là một ngôn ngữ riêng trong game; các ngôn ngữ gốc (kể cả Polski) giữ nguyên.
+Bản dịch tiếng Việt **không chính thức** cho Torchlight II, do người chơi làm. Dự án không liên quan và không được Runic Games hay chủ sở hữu bản quyền Torchlight II xác nhận.
 
-Không commit file gốc của game (DATA.PAK, dữ liệu giải nén).
+"Tiếng Việt" là một ngôn ngữ riêng trong game: menu, túi đồ, kỹ năng, nhiệm vụ, hội thoại và phụ đề phim cốt truyện. Các ngôn ngữ gốc của game giữ nguyên.
 
-## Cài và gỡ
+## Cài đặt
 
-Cần thoát game trước khi chạy.
+### Cách 1: Steam Workshop (khuyên dùng)
+
+1. Mở trang mod: https://steamcommunity.com/sharedfiles/filedetails/?id=3853214580 và bấm **Subscribe**.
+2. Mở Torchlight II từ Steam. ModLauncher sẽ tải mod về.
+3. Trong ModLauncher, bấm nút thứ hai (▶ + bánh răng), tích "Tieng Viet (Vietnamese)", rồi bấm nút đỏ ở góc phải dưới.
+4. Trong game: Settings > Game & Interface > Language, chọn "Tiếng Việt", rồi khởi động lại game khi được hỏi.
+
+Lưu ý:
+- Chơi có mod dùng thư mục lưu riêng (`modsave`), nên nhân vật chơi không mod sẽ không hiện ở đây.
+- Không bật chung với mod Việt hoá khác, vì các mod đó dùng cùng mã ngôn ngữ `VIETNAMESE`.
+
+### Cách 2: Tự build mod từ mã nguồn (macOS)
+
+Cần Python 3 và Torchlight II bản Steam. Thoát game trước khi chạy.
+
+```sh
+python3 -I tools/build.py   # đọc DATA.PAK của game, xuất bộ file ngôn ngữ ra build/payload/
+scripts/build-mod           # đóng gói thành dist/TIENG_VIET.MOD và tự kiểm
+scripts/install-mod         # chép mod vào thư mục mods/ của game và tích sẵn trong ModLauncher
+```
+
+Chi tiết (gỡ mod, cập nhật khi game đổi phiên bản, đăng lên Workshop): [docs/mod.md](docs/mod.md).
+
+### Cách 3: Vá thẳng DATA.PAK (không dùng mod)
 
 ```sh
 ./scripts/install     # build build/payload rồi vá DATA.PAK (lần đầu tự sao lưu MAN vào backup/)
 ./scripts/uninstall   # trả DATA.PAK và DATA.PAK.MAN về bản gốc, kiểm tra bằng SHA-256
 ```
 
-Sau khi cài, vào Settings > Game & Interface > Language, chọn "Tiếng Việt" rồi khởi động lại game khi được hỏi.
-
 Khi Steam cập nhật game hoặc chạy "Verify integrity of game files", bản vá bị gỡ. Lúc đó xoá `backup/pak_state.json` rồi chạy lại `./scripts/install`.
+
+Repo không chứa file gốc của game (DATA.PAK, dữ liệu giải nén) hay file `.MOD` build sẵn; mọi thứ được build từ bản game bạn đã cài.
 
 ## Bộ file ngôn ngữ
 
@@ -46,3 +69,8 @@ Mọi font thay thế đều dùng SIL Open Font License 1.1 (xem `fonts/OFL-*.t
 
 - Tên vùng, địa điểm và boss: "Tên Việt (English)", ví dụ "Xưởng Cưa Bỏ Hoang (Abandoned Sawmill)". Tên riêng thuần (Estherian, Ezrohir, tên người) giữ tiếng Anh.
 - Số liệu kỹ năng và hiệu ứng viết tắt đơn vị: `s` (giây), `m` (mét), `/s` (mỗi giây trong chỉ số dạng "Máu/s"). Câu văn và lời thoại vẫn viết đầy đủ. HP/MP/XP giữ nguyên.
+
+## License
+
+- Mã nguồn và bản dịch tiếng Việt trong repo: MIT, xem [LICENSE](LICENSE). Câu gốc tiếng Anh, hình ảnh và dữ liệu của Torchlight II thuộc về chủ sở hữu bản quyền của game.
+- Font trong `fonts/`: SIL Open Font License 1.1, mỗi font kèm file license riêng (`fonts/OFL-*.txt`): Arimo, JetBrains Mono, Bitter, Alegreya SC, Bangers.

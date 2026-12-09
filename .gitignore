@@ -4,3 +4,5 @@ backup/
 *.pak
 .venv/
 build/
+dist/
+__pycache__/

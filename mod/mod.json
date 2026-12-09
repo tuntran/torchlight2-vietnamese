@@ -1,0 +1,16 @@
+{
+  "file": "TIENG_VIET.MOD",
+  "title": "Tieng Viet (Vietnamese)",
+  "author": "",
+  "description": "Vietnamese translation with Vietnamese-capable fonts. Adds a separate language \"Tieng Viet\"; no existing language is changed. After enabling: Settings > Game & Interface > Language > Tieng Viet.",
+  "website": "",
+  "download": "",
+  "guid": 3063284591369478807,
+  "version": 2,
+  "game_version": [
+    1,
+    27,
+    0,
+    1
+  ]
+}

@@ -1,0 +1,19 @@
+#!/bin/sh
+# Remove the Vietnamese .MOD and untick it in ModLauncher. Saves are not touched;
+# backups made by install-mod stay in backup/. Characters created or played in mod
+# mode (modsave/) remember the mod and may refuse to load until it is reinstalled.
+set -eu
+cd "$(dirname "$0")/.."
+. scripts/common.sh
+require_game_closed
+
+if [ -f "$MODS_DIR/$MOD_FILE" ]; then
+  rm "$MODS_DIR/$MOD_FILE"
+  echo "Đã xoá $MODS_DIR/$MOD_FILE"
+else
+  echo "Không thấy $MODS_DIR/$MOD_FILE (đã gỡ trước đó?)"
+fi
+if [ -f "$SCHEME" ]; then
+  python3 -I tools/mod_scheme.py remove "$SCHEME" "$MOD_GUID"
+fi
+echo "Bản sao lưu save vẫn ở backup/. Chơi không mod: bấm \"Play Torchlight II\" trong ModLauncher."
