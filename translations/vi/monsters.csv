@@ -27,12 +27,12 @@ Ancient Automaton Mk1,Người máy cổ Mk1
 Ancient Beast - Rock Shards - Sandstorm,Quái thú cổ - Mảnh đá - Bão cát
 Ancient Beast - Wing Buffet -  Rock Shards - Sandstorm,Quái thú cổ - Vỗ cánh -  Mảnh đá - Bão cát
 Ancient Beast - Wing Buffet - Ground Slam,Quái thú cổ - Vỗ cánh - Đập đất
-Ancient Bloatwalker,Bloatwalker cổ
-Ancient Guardian,Hộ vệ cổ
+Ancient Bloatwalker,Bloatwalker Cổ Xưa (Ancient Bloatwalker)
+Ancient Guardian,Hộ Vệ Cổ Xưa (Ancient Guardian)
 Ancient Skeletal Archer,Cung thủ xương cổ
 Ancient Skeletal Shield Warrior,Chiến binh khiên xương cổ
 Ancient Skeleton Leader,Thủ lĩnh xương cổ
-Ancient Titan,Titan cổ
+Ancient Titan,Titan Cổ Xưa (Ancient Titan)
 Angry Skull,Đầu lâu giận dữ
 Annoying Automaton,Người máy phiền phức
 Anxiously watches over his cousins,Lo lắng trông chừng anh em họ
@@ -46,7 +46,7 @@ Armored Bloatwalker,Bloatwalker bọc giáp
 Armored Bog Shambler,Bog Shambler bọc giáp
 Armored Warbeast,Warbeast bọc giáp
 ArmoredPunchBag,ArmoredPunchBag
-Artificer,Artificer
+Artificer,Thợ Chế Tác (Artificer)
 Aruk,Aruk
 Aruk's Advisor,Cố vấn của Aruk
 Aruk's Retainer,Tùy tùng của Aruk
@@ -134,7 +134,7 @@ Brave Zeraphi Commando,Biệt kích Zeraphi dũng cảm
 Brazier,Lò lửa
 Breathes Pools of Flame - Fire Resistant,Phun vũng lửa - Kháng lửa
 Brown Recluse,Nhện nâu ẩn sĩ
-Brutus the Crusher,Brutus the Crusher
+Brutus the Crusher,Brutus Kẻ Nghiền Nát (Brutus the Crusher)
 Bulldog,Chó bun
 Burning Undead - Very Fast - Fire Damage,Bất tử bốc cháy - Rất nhanh - Sát thương lửa
 Burrower,Kẻ đào hang
@@ -199,7 +199,7 @@ Clockwork Pedestal,Bệ dây cót
 Clovenhoof Bull,Bò Clovenhoof
 Cocooned Zombie,Thây ma bị kén
 Collector of Fine Things,Nhà sưu tầm đồ tinh xảo
-Collosal Rock Troll,Troll đá khổng lồ
+Collosal Rock Troll,Troll Đá Khổng Lồ (Collosal Rock Troll)
 Combined Mask Abilities - Stasis Beams - Teleportation,Kết hợp năng lực mặt nạ - Tia đình trệ - Dịch chuyển
 Combines treasure to create new items,Kết hợp kho báu để tạo vật phẩm mới
 Commander Vale,Commander Vale
@@ -255,7 +255,7 @@ Decayed Brute,Gã vũ phu mục nát
 Decrepit Chanter,Kẻ tụng niệm già nua
 Dela,Dela
 Desert Blackfang,Blackfang sa mạc
-Desert Burrower,Kẻ đào hang sa mạc
+Desert Burrower,Kẻ Đào Hang Sa Mạc (Desert Burrower)
 DesertBurrowerSpawner,DesertBurrowerSpawner
 DesertSpiderSpawner,DesertSpiderSpawner
 Desiccated Bowman,Cung thủ khô héo
@@ -280,7 +280,7 @@ Door,Cửa
 Double-Attack - Backflip Attack,Đánh hai lần - Lộn ngược tấn công
 Dragon,Rồng
 Dragon Elemental,Rồng nguyên tố
-Dragon Shrine,Điện thờ Rồng
+Dragon Shrine,Miếu Rồng (Dragon Shrine)
 Drains Mana,Hút mana
 Drains Mana - Explodes,Hút mana - Phát nổ
 Drops Golden Key,Rơi Chìa khóa vàng
@@ -345,7 +345,7 @@ Enchants Items With Ice,Phù phép vật phẩm hệ băng
 Enchants Items With Luck,Phù phép vật phẩm tăng may mắn
 Enchants Items With Poison,Phù phép vật phẩm hệ độc
 Enchants with unique abilities,Phù phép năng lực độc nhất
-Encrusted Hulk,Gã khổng lồ đóng vảy
+Encrusted Hulk,Gã Khổng Lồ Vảy Đá (Encrusted Hulk)
 Energy Blade,Lưỡi năng lượng
 Engulfs Foes In Flames,Nhấn chìm kẻ địch trong biển lửa
 Enrages Nearby Goblins,Khiến Goblin gần đó nổi giận
@@ -379,7 +379,7 @@ Extra Tough - Charging Attack Reflects Missiles,Cực lì đòn - Đòn húc ph�
 Eye Socket,Hốc mắt
 Ezrek Khan,Ezrek Khan
 Ezrohir Architect - Claw Grab - Beam Attack - Seeking Bolts - Shock Attacks,Kiến trúc sư Ezrohir - Vuốt tóm - Tia năng lượng - Tia truy đuổi - Đòn sốc
-Ezrohir Ascendant,Ezrohir thăng hoa
+Ezrohir Ascendant,Ezrohir Thăng Hoa (Ezrohir Ascendant)
 Ezrohir Assassin,Sát thủ Ezrohir
 Ezrohir Brute,Ezrohir vũ phu
 Ezrohir Elite,Ezrohir tinh nhuệ
@@ -392,7 +392,7 @@ Ezrohir Shieldbearer,Lính khiên Ezrohir
 Ezrohir Shockwielder,Ezrohir cầm sét
 Ezrohir Snatcher,Kẻ bắt cóc Ezrohir
 Fade,Fade
-Fallen Guardian,Hộ vệ đã ngã xuống
+Fallen Guardian,Hộ Vệ Sa Ngã (Fallen Guardian)
 Fallen Warrior,Chiến binh đã ngã xuống
 Farquez the Assassin,Farquez the Assassin
 Fast - Poison Pool,Nhanh - Vũng độc
@@ -419,7 +419,7 @@ Fire Elemental,Nguyên tố lửa
 Fire Magic,Phép lửa
 Fire Shots - Highly Resistant to Fire,Bắn lửa - Kháng lửa cao
 Firebombs - Cinder Darts - Teleports,Bom lửa - Phi tiêu than hồng - Dịch chuyển
-Firedrake,Rồng lửa
+Firedrake,Hỏa Long (Firedrake)
 Fires Bolts of Electricity,Bắn tia điện
 Fires Bolts of Pure Energy,Bắn tia năng lượng thuần
 Fires Fire Arrow Spread,Bắn tỏa tên lửa
@@ -447,7 +447,7 @@ Flees When Allies Perish - Leaps Back,Bỏ chạy khi đồng minh chết - Nh�
 Flesheater,Kẻ ăn thịt
 Flings Spour Seeds at the Player that Grow and Explode,"Ném hạt bào tử vào người chơi, chúng lớn lên rồi phát nổ"
 Fondo the Master,Fondo the Master
-Foreman Siegfried,Đốc công Siegfried
+Foreman Siegfried,Đốc Công Siegfried (Foreman Siegfried)
 Forest Blackfang,Blackfang rừng
 Forest Gargoyle,Gargoyle rừng
 Forgotten Chest,Rương bị lãng quên
@@ -470,9 +470,9 @@ Gaseous Shambler,Shambler khí độc
 Gate,Cổng
 Gatekeeper of the Wellspring Temple,Người gác cổng Wellspring Temple
 General Bain,General Bain
-General Gnash,General Gnash
+General Gnash,Tướng Gnash (General Gnash)
 General Goods Vendor,Bán hàng tạp hóa
-General Grell,General Grell
+General Grell,Tướng Grell (General Grell)
 Generates Noxious Gels,Tạo ra gel độc
 Generates Shock Copters,Tạo ra trực thăng sốc
 Ghoul,Ma cà rồng ăn xác
@@ -498,27 +498,27 @@ Golden Crab,Cua vàng
 Gorn the Gem Saver,Gorn the Gem Saver
 Gourd,Quả bầu
 Grand Regent,Grand Regent
-Grand Regent Eldrayn,Grand Regent Eldrayn
+Grand Regent Eldrayn,Đại Nhiếp Chính Eldrayn (Grand Regent Eldrayn)
 Grandmaster Enchanter,Đại sư phù phép
 Grave Digger,Kẻ đào mộ
 Grave Robber,Kẻ trộm mộ
 Greezo the Enchanter,Greezo the Enchanter
-Grizzled Alpha,Đầu đàn hoa râm
-Grizzled Were,Người sói hoa râm
+Grizzled Alpha,Đầu Đàn Hoa Râm (Grizzled Alpha)
+Grizzled Were,Người Sói Hoa Râm (Grizzled Were)
 Grom the Murderer,Grom the Murderer
 Ground Rip - Smash Attacks - Stomp Knockback,Xé đất - Đòn đập - Dậm hất văng
 Ground Smash - Hammer Swipe - Cannot Be Interrupted,Đập đất - Quét búa - Không thể ngắt đòn
 Ground Smash - Jet Dash - Rocket Barrage - Cannon Blast,Đập đất - Lao phản lực - Mưa tên lửa - Nã pháo
-Guardian Of Air,Guardian Of Air
-Guardian Of Mana,Guardian Of Mana
-Guardian Of Water,Guardian Of Water
-Guardian Of the Wild,Guardian Of the Wild
+Guardian Of Air,Hộ Thần Gió (Guardian Of Air)
+Guardian Of Mana,Hộ Thần Mana (Guardian Of Mana)
+Guardian Of Water,Hộ Thần Nước (Guardian Of Water)
+Guardian Of the Wild,Hộ Thần Hoang Dã (Guardian Of the Wild)
 Guardian of Kings,Guardian of Kings
-Guardian of Mana,Guardian of Mana
+Guardian of Mana,Hộ Thần Mana (Guardian of Mana)
 Guardian of Queens,Guardian of Queens
 Guardian of Wariz,Guardian of Wariz
 Guardian of the Forsaken Vault,Guardian of the Forsaken Vault
-Guardian of the Wild,Guardian of the Wild
+Guardian of the Wild,Hộ Thần Hoang Dã (Guardian of the Wild)
 Gunnbren,Gunnbren
 Half-Price Mysterious Goods,Hàng bí ẩn giảm nửa giá
 Hard To Kill,Khó giết
@@ -587,9 +587,9 @@ Jessa,Jessa
 Jurick the Socketer,Jurick the Socketer
 Karkozi the All-Powerful,Karkozi Toàn Năng
 Keeps a treasure map under his hat.,Giấu bản đồ kho báu dưới mũ.
-Kidrik the Mauler,Kidrik the Mauler
+Kidrik the Mauler,Kidrik Kẻ Xé Xác (Kidrik the Mauler)
 King Ice Gel,Vua gel băng
-King Pogg,King Pogg
+King Pogg,Vua Pogg (King Pogg)
 King Tar,Vua hắc ín
 King's Mask,Mặt nạ của Vua
 Knockback,Hất văng
@@ -663,7 +663,7 @@ Manatoxin Pump,Máy bơm Manatoxin
 Mannimal,Người thú
 Manom,Manom
 Manos,Manos
-Manticore's Mate,Bạn đời của Manticore
+Manticore's Mate,Bạn Đời Manticore (Manticore's Mate)
 Map Portal,Cổng bản đồ
 Map Selector,Chọn bản đồ
 Maps to exotic dungeons!,Bản đồ đến những hầm ngục kỳ lạ!
@@ -673,7 +673,7 @@ Mashal,Mashal
 Maskbearer - Electrical Magic,Kẻ mang mặt nạ - Phép điện
 Maskbearer - Fire Magic,Kẻ mang mặt nạ - Phép lửa
 Maskbearer - Poison Magic,Kẻ mang mặt nạ - Phép độc
-Masked Jester,Gã hề đeo mặt nạ
+Masked Jester,Gã Hề Mặt Nạ (Masked Jester)
 Master Alric's Journal,Nhật ký của Master Alric
 Master Enchanter,Bậc thầy phù phép
 Meat Sack,Bao thịt
@@ -723,7 +723,7 @@ Nerasis,Nerasis
 Nest Spider,Nhện tổ
 Nestmother,Nhện mẹ
 Nether Plaguebearer,Kẻ mang dịch Nether
-Nether Regent,Nether Regent
+Nether Regent,Nhiếp Chính Nether (Nether Regent)
 Nether-Brute,Nether-Brute
 Nether-Seer,Nether-Seer
 Nether-Shade,Nether-Shade
@@ -743,7 +743,7 @@ Netherim Warrior,Netherim Warrior
 Netherim Widemaw,Netherim Widemaw
 Netherling,Netherling
 Netherling Larva,Netherling Larva
-Netherlord,Netherlord
+Netherlord,Chúa Tể Nether (Netherlord)
 Nethermancer,Nethermancer
 Netherrealm Portal,Netherrealm Portal
 Nous,Nous
@@ -756,7 +756,7 @@ NoxiousGelSpawner,NoxiousGelSpawner
 Nulantep,Nulantep
 Olwin,Olwin
 Olwin the Betrayed,Olwin the Betrayed
-One-Eyed Willy,One-Eyed Willy
+One-Eyed Willy,Willy Chột (One-Eyed Willy)
 Only one Jester is vulnerable at a time,Mỗi lúc chỉ một Jester có thể bị đánh
 Opens Phase Portal When Killed,Mở Cổng Phase khi bị giết
 Opens Phase-Portal On Death,Mở Cổng Phase khi chết
@@ -936,7 +936,7 @@ Shrine of Speed,Điện thờ Tốc độ
 Shrine of Strength,Điện thờ Sức mạnh
 Shrine of Vitality,Điện thờ Thể lực
 Shroudwing,Shroudwing
-Siege Guardian,Siege Guardian
+Siege Guardian,Hộ Vệ Công Thành (Siege Guardian)
 Siege Turret,Tháp pháo công thành
 Sir Chanary McPherson the Third,Sir Chanary McPherson the Third
 Sister of Corruption,Chị em Tha hóa
@@ -984,7 +984,7 @@ Spawns Roachlings,Sinh gián con
 Spawns Sandrats,Sinh Sandrat
 Spawns Squishable Slimes on Death,Sinh slime mềm khi chết
 Spectral Brute,Gã vũ phu linh hồn
-Spectral Dragon,Rồng linh hồn
+Spectral Dragon,Rồng Linh Hồn (Spectral Dragon)
 Spectral Dragonkin,Rồng con linh hồn
 Spectral Ferryman,Người lái đò linh hồn
 Spectral Sword,Kiếm linh hồn
@@ -1037,7 +1037,7 @@ Summons Shadewisps - Teleports,Triệu hồi đốm ma - Dịch chuyển
 Summons Tornados - Resurrects Tutara,Triệu hồi lốc xoáy - Hồi sinh Tutara
 Sunbeam,Sunbeam
 Sundial,Đồng hồ mặt trời
-Swamp Golem,Golem đầm lầy
+Swamp Golem,Golem Đầm Lầy (Swamp Golem)
 Swamp Troll,Troll đầm lầy
 Swampfire Bolts - Burning Barrage,Tia lửa đầm lầy - Mưa lửa
 Swampflyer,Swampflyer
@@ -1072,9 +1072,9 @@ The Embalmer,Kẻ ướp xác
 The Faceless King,The Faceless King
 The Forgotten Hero,The Forgotten Hero
 The Keeper's Journal,Nhật ký của người canh giữ
-The King in Masks,The King in Masks
+The King in Masks,Vua Mặt Nạ (The King in Masks)
 The King of Black Goo,Vua chất nhờn đen
-The Manaforged,The Manaforged
+The Manaforged,Kẻ Rèn Từ Mana (The Manaforged)
 The Plague starts now...,Dịch bệnh bắt đầu từ giờ...
 The Spectre of Jessa's Father,Hồn ma cha của Jessa
 The Unforgiven,Kẻ không được tha thứ
@@ -1121,7 +1121,7 @@ Tutara Hunter,Tutara Hunter
 Tutara Lancer,Tutara Lancer
 Tutara Sandweaver,Tutara Sandweaver
 Tutara Skullcrusher,Tutara Skullcrusher
-Tutara Warlord,Tutara Warlord
+Tutara Warlord,Lãnh Chúa Tutara (Tutara Warlord)
 Tutara Wrecker,Tutara Wrecker
 Tutaran Trap,Bẫy Tutaran
 Twistblade Pixie,Tiên Twistblade
@@ -1181,7 +1181,7 @@ Voltaic Archer,Cung thủ điện
 Voltaic Bat,Dơi điện
 Vomit Attack - Flees When Allies Perish,Nôn mửa - Bỏ chạy khi đồng minh chết
 Vortex Mage,Pháp sư xoáy
-War Titan,Titan chiến
+War Titan,Titan Chiến Tranh (War Titan)
 War Troll,Troll chiến
 Warbeast,Warbeast
 Warbeast Pack Leader,Đầu đàn Warbeast
@@ -1201,7 +1201,7 @@ Werewolf,Người sói
 White Fang Creeper,White Fang Creeper
 WhiteSpiderSpawner,WhiteSpiderSpawner
 Widget,Widget
-Winter Widow,Winter Widow
+Winter Widow,Góa Phụ Mùa Đông (Winter Widow)
 Wisp,Đốm sáng
 "With a Capital ""T""","Viết hoa chữ ""T"""
 Wolf,Sói
@@ -1209,7 +1209,7 @@ Wood Wraith,Wood Wraith
 Wounded Vanquisher,Vanquisher bị thương
 Wounded Zeraphi,Người Zeraphi bị thương
 Wraith,Bóng ma
-Wraith Lord,Wraith Lord
+Wraith Lord,Chúa Tể Bóng Ma (Wraith Lord)
 Yakator Mage,Yakator Mage
 Zeraphi,Zeraphi
 Zeraphi Ambassador,Đại sứ Zeraphi

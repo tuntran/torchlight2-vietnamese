@@ -30,4 +30,19 @@ Giao diện chế độ tay cầm (`MEDIA/UICONSOLE`) vẫn tiếng Anh, vì gam
 
 ## Font
 
-Bitter, Alegreya SC và Bangers dùng giấy phép SIL Open Font License (xem `fonts/OFL-*.txt`).
+Mọi font thay thế đều dùng SIL Open Font License 1.1 (xem `fonts/OFL-*.txt`); bản dịch không chép font nào của game sang thư mục ngôn ngữ:
+
+| Font gốc (thiếu dấu hoặc không được phân phối lại) | Thay bằng |
+|---|---|
+| Arial (`ARIAL*.FONT`) | Arimo Regular (cùng số đo với Arial) |
+| Andale Mono (`SYSTEM.FONT`, console) | JetBrains Mono Regular |
+| SlingBold (`SERIF`, `SERIF14`, `SERIFSMALL`) | Bitter Bold |
+| Andrew Becker Heavy, Huge (`SERIF20`…`SERIFHUGE`) | Alegreya SC ExtraBold |
+| Edo (`TORCHLIGHTFONT`, `COMBATTEXT`) | Bangers (game có sẵn trong `MEDIA/UIConsole/Fonts`) |
+
+`tools/build.py` dừng build nếu còn file `.FONT` trỏ vào font trong `MEDIA/UI/` của game.
+
+## Quy ước dịch
+
+- Tên vùng, địa điểm và boss: "Tên Việt (English)", ví dụ "Xưởng Cưa Bỏ Hoang (Abandoned Sawmill)". Tên riêng thuần (Estherian, Ezrohir, tên người) giữ tiếng Anh.
+- Số liệu kỹ năng và hiệu ứng viết tắt đơn vị: `s` (giây), `m` (mét), `/s` (mỗi giây trong chỉ số dạng "Máu/s"). Câu văn và lời thoại vẫn viết đầy đủ. HP/MP/XP giữ nguyên.

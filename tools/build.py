@@ -38,11 +38,15 @@ H_TO = 583207167
 SUBTITLES = "MEDIA/UICONSOLE/STORYSUBTITLES/EN_US"
 TEXT_EXT = (".FONT", ".SCHEME", ".LOOKNFEEL", ".IMAGESET")
 
-# English .FONT definition -> replacement font file inside the Vietnamese UI folder.
+# English .FONT definition -> replacement font file inside the Vietnamese UI folder, or a
+# Vietnamese-capable font the game already ships (slot None). Every replacement is under the
+# SIL Open Font License; the game's own TTFs (Arial, Andale Mono, ...) are never copied.
 FONT_FILES = {
-    "media/ui/slingbold.ttf": ("SLINGBOLD.TTF", "fonts/Bitter-Bold.ttf"),
-    "media/ui/andrewbecker-heavy.ttf": ("HUGE.TTF", "fonts/AlegreyaSC-ExtraBold.ttf"),
-    "media/ui/huge.ttf": ("HUGE.TTF", "fonts/AlegreyaSC-ExtraBold.ttf"),
+    "media/ui/slingbold.ttf": ("BITTER-BOLD.TTF", "fonts/Bitter-Bold.ttf"),
+    "media/ui/andrewbecker-heavy.ttf": ("ALEGREYASC-EXTRABOLD.TTF", "fonts/AlegreyaSC-ExtraBold.ttf"),
+    "media/ui/huge.ttf": ("ALEGREYASC-EXTRABOLD.TTF", "fonts/AlegreyaSC-ExtraBold.ttf"),
+    "media/ui/arial.ttf": ("ARIMO-REGULAR.TTF", "fonts/Arimo-Regular.ttf"),
+    "media/ui/andale mono.ttf": ("JETBRAINSMONO-REGULAR.TTF", "fonts/JetBrainsMono-Regular.ttf"),
     "media/ui/edo.ttf": (None, "media/UIConsole/Fonts/Bangers-Regular.ttf"),
 }
 
@@ -105,9 +109,10 @@ def main():
     put(TR + ".DAT", open(tmp, "rb").read())
     os.remove(tmp)
 
-    # mirror the template UI folder (fonts, HUD scheme), pointing its paths at our folder
+    # mirror the template UI folder (HUD scheme), pointing its paths at our folder; its TTFs
+    # are the game's own fonts without Vietnamese glyphs and are replaced below
     for key in sorted(src.idx):
-        if key.startswith(TEMPLATE + "/UI/") and not key.endswith("/"):
+        if key.startswith(TEMPLATE + "/UI/") and not key.endswith(("/", ".TTF")):
             data = src.read(key)
             if key.endswith(TEXT_EXT):
                 data = retarget(data.decode("utf-8")).encode("utf-8")
@@ -129,6 +134,8 @@ def main():
                 xml = xml[:i] + target + xml[i + len(eng):]
                 if slot:
                     put(f"{TR}/UI/{slot}", open(os.path.join(ROOT, repl), "rb").read())
+        if re.search(r'filename="media/ui/', xml, re.I):
+            sys.exit(f"{name} still points at a game font in MEDIA/UI/; add it to FONT_FILES")
         put(f"{TR}/UI/{name}", xml.encode("utf-8"))
 
     for path in sorted(glob.glob(os.path.join(ROOT, "translations", "vi", "subtitles", "*.SRT"))):

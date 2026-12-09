@@ -16,14 +16,14 @@ english,vietnamese
 +[VALUE] Focus Attribute bonus for [DURATION],+[VALUE] Tập trung trong [DURATION]
 +[VALUE] Health,+[VALUE] Máu
 +[VALUE] Health for [DURATION],+[VALUE] Máu trong [DURATION]
-+[VALUE] Health/sec for every monster within [VALUE4] meters,+[VALUE] Máu/giây cho mỗi quái vật trong phạm vi [VALUE4] mét
++[VALUE] Health/sec for every monster within [VALUE4] meters,+[VALUE] Máu/s cho mỗi quái vật trong phạm vi [VALUE4] m
 +[VALUE] Ice Armor,+[VALUE] Giáp băng
 +[VALUE] Ice Armor for [DURATION],+[VALUE] Giáp băng trong [DURATION]
 +[VALUE] Jauntiness,+[VALUE] Độ hoạt bát
 +[VALUE] Knockback,+[VALUE] Đẩy lùi
 +[VALUE] Mana,+[VALUE] Mana
 +[VALUE] Mana for [DURATION],+[VALUE] Mana trong [DURATION]
-+[VALUE] Mana/sec for every monster within [VALUE4] meters,+[VALUE] Mana/giây cho mỗi quái vật trong phạm vi [VALUE4] mét
++[VALUE] Mana/sec for every monster within [VALUE4] meters,+[VALUE] Mana/s cho mỗi quái vật trong phạm vi [VALUE4] m
 +[VALUE] Melee weapon damage bonus,+[VALUE] sát thương vũ khí cận chiến
 +[VALUE] Melee weapon damage bonus for [DURATION],+[VALUE] sát thương vũ khí cận chiến trong [DURATION]
 +[VALUE] Poison Armor,+[VALUE] Giáp độc
@@ -42,16 +42,16 @@ english,vietnamese
 +[VALUE] ranged equipment requirements for [DURATION],+[VALUE] yêu cầu trang bị tầm xa trong [DURATION]
 +[VALUE] ranged weapon damage bonus,+[VALUE] sát thương vũ khí tầm xa
 +[VALUE] rank to [NAME] skill,+[VALUE] bậc kỹ năng [NAME]
-+[VALUE] seconds of Burn/Shock/Freeze/Poison,+[VALUE] giây Bỏng/Sốc/Đóng băng/Độc
-+[VALUE] seconds of Burn/Shock/Freeze/Poison for [DURATION],+[VALUE] giây Bỏng/Sốc/Đóng băng/Độc trong [DURATION]
-+[VALUE] seconds to Burn Duration,+[VALUE] giây thời gian Bỏng
-+[VALUE] seconds to Burn Duration for [DURATION],+[VALUE] giây thời gian Bỏng trong [DURATION]
-+[VALUE] seconds to Freeze duration,+[VALUE] giây thời gian Đóng băng
-+[VALUE] seconds to Freeze duration for [DURATION],+[VALUE] giây thời gian Đóng băng trong [DURATION]
-+[VALUE] seconds to Poison duration,+[VALUE] giây thời gian Độc
-+[VALUE] seconds to Poison duration for [DURATION],+[VALUE] giây thời gian Độc trong [DURATION]
-+[VALUE] seconds to Shock duration,+[VALUE] giây thời gian Sốc
-+[VALUE] seconds to Shock duration for [DURATION],+[VALUE] giây thời gian Sốc trong [DURATION]
++[VALUE] seconds of Burn/Shock/Freeze/Poison,+[VALUE] s Bỏng/Sốc/Đóng băng/Độc
++[VALUE] seconds of Burn/Shock/Freeze/Poison for [DURATION],+[VALUE] s Bỏng/Sốc/Đóng băng/Độc trong [DURATION]
++[VALUE] seconds to Burn Duration,+[VALUE] s thời gian Bỏng
++[VALUE] seconds to Burn Duration for [DURATION],+[VALUE] s thời gian Bỏng trong [DURATION]
++[VALUE] seconds to Freeze duration,+[VALUE] s thời gian Đóng băng
++[VALUE] seconds to Freeze duration for [DURATION],+[VALUE] s thời gian Đóng băng trong [DURATION]
++[VALUE] seconds to Poison duration,+[VALUE] s thời gian Độc
++[VALUE] seconds to Poison duration for [DURATION],+[VALUE] s thời gian Độc trong [DURATION]
++[VALUE] seconds to Shock duration,+[VALUE] s thời gian Sốc
++[VALUE] seconds to Shock duration for [DURATION],+[VALUE] s thời gian Sốc trong [DURATION]
 +[VALUE] to All Armor,+[VALUE] mọi loại Giáp
 +[VALUE] to All Armor for [DURATION],+[VALUE] mọi loại Giáp trong [DURATION]
 +[VALUE] to Armor equipment requirements,+[VALUE] yêu cầu trang bị Giáp
@@ -155,7 +155,7 @@ english,vietnamese
 -[VALUE] Health recovery per second,-[VALUE] hồi máu mỗi giây
 -[VALUE] Health steal to master,-[VALUE] hút máu cho chủ
 -[VALUE] Health steal to master for [DURATION],-[VALUE] hút máu cho chủ trong [DURATION]
--[VALUE] Health/sec for every monster within [VALUE4] meters,-[VALUE] Máu/giây cho mỗi quái vật trong phạm vi [VALUE4] mét
+-[VALUE] Health/sec for every monster within [VALUE4] meters,-[VALUE] Máu/s cho mỗi quái vật trong phạm vi [VALUE4] m
 -[VALUE] Ice Armor,-[VALUE] Giáp băng
 -[VALUE] Ice Armor for [DURATION],-[VALUE] Giáp băng trong [DURATION]
 -[VALUE] Jauntiness,-[VALUE] Độ hoạt bát
@@ -165,7 +165,7 @@ english,vietnamese
 -[VALUE] Mana recovery over [DURATION],-[VALUE] hồi mana trong [DURATION]
 -[VALUE] Mana steal,-[VALUE] hút mana
 -[VALUE] Mana steal for [DURATION],-[VALUE] hút mana trong [DURATION]
--[VALUE] Mana/sec for every monster within [VALUE4] meters,-[VALUE] Mana/giây cho mỗi quái vật trong phạm vi [VALUE4] mét
+-[VALUE] Mana/sec for every monster within [VALUE4] meters,-[VALUE] Mana/s cho mỗi quái vật trong phạm vi [VALUE4] m
 -[VALUE] Melee weapon damage penalty,-[VALUE] sát thương vũ khí cận chiến
 -[VALUE] Melee weapon damage penalty for [DURATION],-[VALUE] sát thương vũ khí cận chiến trong [DURATION]
 -[VALUE] Poison Armor,-[VALUE] Giáp độc
@@ -184,16 +184,16 @@ english,vietnamese
 -[VALUE] ranged weapon damage penalty,-[VALUE] sát thương vũ khí tầm xa
 -[VALUE] ranged weapon damage penalty for [DURATION],-[VALUE] sát thương vũ khí tầm xa trong [DURATION]
 -[VALUE] rank to [NAME] skill,-[VALUE] bậc kỹ năng [NAME]
--[VALUE] seconds of Burn/Shock/Freeze/Poison,-[VALUE] giây Bỏng/Sốc/Đóng băng/Độc
--[VALUE] seconds of Burn/Shock/Freeze/Poison for [DURATION],-[VALUE] giây Bỏng/Sốc/Đóng băng/Độc trong [DURATION]
--[VALUE] seconds to Burn Duration,-[VALUE] giây thời gian Bỏng
--[VALUE] seconds to Burn Duration for [DURATION],-[VALUE] giây thời gian Bỏng trong [DURATION]
--[VALUE] seconds to Freeze duration,-[VALUE] giây thời gian Đóng băng
--[VALUE] seconds to Freeze duration for [DURATION],-[VALUE] giây thời gian Đóng băng trong [DURATION]
--[VALUE] seconds to Poison duration,-[VALUE] giây thời gian Độc
--[VALUE] seconds to Poison duration for [DURATION],-[VALUE] giây thời gian Độc trong [DURATION]
--[VALUE] seconds to Shock duration,-[VALUE] giây thời gian Sốc
--[VALUE] seconds to Shock duration for [DURATION],-[VALUE] giây thời gian Sốc trong [DURATION]
+-[VALUE] seconds of Burn/Shock/Freeze/Poison,-[VALUE] s Bỏng/Sốc/Đóng băng/Độc
+-[VALUE] seconds of Burn/Shock/Freeze/Poison for [DURATION],-[VALUE] s Bỏng/Sốc/Đóng băng/Độc trong [DURATION]
+-[VALUE] seconds to Burn Duration,-[VALUE] s thời gian Bỏng
+-[VALUE] seconds to Burn Duration for [DURATION],-[VALUE] s thời gian Bỏng trong [DURATION]
+-[VALUE] seconds to Freeze duration,-[VALUE] s thời gian Đóng băng
+-[VALUE] seconds to Freeze duration for [DURATION],-[VALUE] s thời gian Đóng băng trong [DURATION]
+-[VALUE] seconds to Poison duration,-[VALUE] s thời gian Độc
+-[VALUE] seconds to Poison duration for [DURATION],-[VALUE] s thời gian Độc trong [DURATION]
+-[VALUE] seconds to Shock duration,-[VALUE] s thời gian Sốc
+-[VALUE] seconds to Shock duration for [DURATION],-[VALUE] s thời gian Sốc trong [DURATION]
 -[VALUE] to All Armor per hit,-[VALUE] mọi loại Giáp mỗi đòn
 -[VALUE] to All Armor per hit for [DURATION],-[VALUE] mọi loại Giáp mỗi đòn trong [DURATION]
 -[VALUE] to Armor equipment requirements,-[VALUE] yêu cầu trang bị Giáp
@@ -316,8 +316,8 @@ Critical Hit Chance reduced by [VALUE]%,Tỉ lệ chí mạng giảm [VALUE]%
 Critical Hit Chance reduced by [VALUE]% for [DURATION],Tỉ lệ chí mạng giảm [VALUE]% trong [DURATION]
 Current Player Skill Pts,Điểm kỹ năng hiện có
 Current Player Stat Pts,Điểm chỉ số hiện có
-Current [NAME] cooldown incerased by [VALUE] seconds,Hồi chiêu hiện tại của [NAME] tăng [VALUE] giây
-Current [NAME] cooldown reduced by [VALUE] seconds,Hồi chiêu hiện tại của [NAME] giảm [VALUE] giây
+Current [NAME] cooldown incerased by [VALUE] seconds,Hồi chiêu hiện tại của [NAME] tăng [VALUE] s
+Current [NAME] cooldown reduced by [VALUE] seconds,Hồi chiêu hiện tại của [NAME] giảm [VALUE] s
 Decreases charges in meter by [VALUE],Giảm [VALUE] điện tích trong thanh
 Decreases charges in meter by [VALUE] for [DURATION],Giảm [VALUE] điện tích trong thanh trong [DURATION]
 Default: Converts all Charge Percent to stat,Mặc định: Chuyển toàn bộ phần trăm tích lũy thành chỉ số
@@ -384,7 +384,7 @@ Railman Charge,Railman Charge
 Refund all Skill Points,Hoàn lại toàn bộ điểm kỹ năng
 Removes [VALUE] Stat Point(s),Trừ [VALUE] điểm chỉ số
 Removes current cooldown on [NAME],Xóa hồi chiêu hiện tại của [NAME]
-Set current [NAME] cooldown to [VALUE] seconds,Đặt hồi chiêu hiện tại của [NAME] thành [VALUE] giây
+Set current [NAME] cooldown to [VALUE] seconds,Đặt hồi chiêu hiện tại của [NAME] thành [VALUE] s
 Sets unit visible,Làm mục tiêu hiện hình
 Shadow Bind Stat,Shadow Bind Stat
 Shield Armor,Giáp khiên
@@ -393,13 +393,13 @@ Silence for [DURATION],Câm lặng trong [DURATION]
 Spiders Slain,Nhện đã hạ
 Sturmbeorn Slain,Sturmbeorn đã hạ
 Swaps pos with pet,Đổi chỗ với thú cưng
-Swaps pos with pet in [VALUE] seconds,Đổi chỗ với thú cưng sau [VALUE] giây
+Swaps pos with pet in [VALUE] seconds,Đổi chỗ với thú cưng sau [VALUE] s
 Target Locked,Đã khóa mục tiêu
-Target Locked for [DURATION] seconds,Khóa mục tiêu trong [DURATION] giây
-Time until |c00ff9933Charge|u decay increased by [VALUE] seconds,Thời gian trước khi |c00ff9933Tích lũy|u suy giảm tăng [VALUE] giây
-Time until |c00ff9933Charge|u decay increased by [VALUE] seconds for [DURATION],Thời gian trước khi |c00ff9933Tích lũy|u suy giảm tăng [VALUE] giây trong [DURATION]
-Time until |c00ff9933Charge|u decay reduced by [VALUE] seconds,Thời gian trước khi |c00ff9933Tích lũy|u suy giảm giảm [VALUE] giây
-Time until |c00ff9933Charge|u decay reduced by [VALUE] seconds for [DURATION],Thời gian trước khi |c00ff9933Tích lũy|u suy giảm giảm [VALUE] giây trong [DURATION]
+Target Locked for [DURATION] seconds,Khóa mục tiêu trong [DURATION] s
+Time until |c00ff9933Charge|u decay increased by [VALUE] seconds,Thời gian trước khi |c00ff9933Tích lũy|u suy giảm tăng [VALUE] s
+Time until |c00ff9933Charge|u decay increased by [VALUE] seconds for [DURATION],Thời gian trước khi |c00ff9933Tích lũy|u suy giảm tăng [VALUE] s trong [DURATION]
+Time until |c00ff9933Charge|u decay reduced by [VALUE] seconds,Thời gian trước khi |c00ff9933Tích lũy|u suy giảm giảm [VALUE] s
+Time until |c00ff9933Charge|u decay reduced by [VALUE] seconds for [DURATION],Thời gian trước khi |c00ff9933Tích lũy|u suy giảm giảm [VALUE] s trong [DURATION]
 Transform into a [NAME] for [VALUE1ASDURATION],Biến thành [NAME] trong [VALUE1ASDURATION]
 Transform into a [NAME] permanently,Biến thành [NAME] vĩnh viễn
 Transformation time is decreased by [VALUE]%,Thời gian biến hình giảm [VALUE]%
@@ -493,8 +493,8 @@ Warps to a specific dungeon,Dịch chuyển tới một hầm ngục nhất đ�
 [VALUE]% View Angle Reduction for [DURATION],Giảm [VALUE]% góc nhìn trong [DURATION]
 [VALUE]% bonus to Critical Damage,[VALUE]% sát thương chí mạng cộng thêm
 [VALUE]% bonus to Critical Damage for [DURATION],[VALUE]% sát thương chí mạng cộng thêm trong [DURATION]
-[VALUE]% chance for owner to retarget unit in [VALUE2] meters,[VALUE]% tỉ lệ chủ nhân đổi mục tiêu trong phạm vi [VALUE2] mét
-[VALUE]% chance for owner to retarget unit in [VALUE2] meters for [DURATION] seconds,[VALUE]% tỉ lệ chủ nhân đổi mục tiêu trong phạm vi [VALUE2] mét trong [DURATION] giây
+[VALUE]% chance for owner to retarget unit in [VALUE2] meters,[VALUE]% tỉ lệ chủ nhân đổi mục tiêu trong phạm vi [VALUE2] m
+[VALUE]% chance for owner to retarget unit in [VALUE2] meters for [DURATION] seconds,[VALUE]% tỉ lệ chủ nhân đổi mục tiêu trong phạm vi [VALUE2] m trong [DURATION] s
 [VALUE]% chance of Blindness,[VALUE]% tỉ lệ gây Mù
 [VALUE]% chance of Blindness for [DURATION],[VALUE]% tỉ lệ gây Mù trong [DURATION]
 [VALUE]% chance on kill to [NAME],[VALUE]% tỉ lệ khi hạ gục sẽ [NAME]
@@ -511,8 +511,8 @@ Warps to a specific dungeon,Dịch chuyển tới một hầm ngục nhất đ�
 [VALUE]% chance to Shock for [DURATION],[VALUE]% tỉ lệ gây Sốc trong [DURATION]
 [VALUE]% chance to Stun target,[VALUE]% tỉ lệ làm choáng mục tiêu
 [VALUE]% chance to Stun target for [DURATION],[VALUE]% tỉ lệ làm choáng mục tiêu trong [DURATION]
-[VALUE]% chance to agro monsters [VALUE2] meters away,[VALUE]% tỉ lệ thu hút quái vật trong phạm vi [VALUE2] mét
-[VALUE]% chance to agro monsters [VALUE2] meters away for [DURATION],[VALUE]% tỉ lệ thu hút quái vật trong phạm vi [VALUE2] mét trong [DURATION]
+[VALUE]% chance to agro monsters [VALUE2] meters away,[VALUE]% tỉ lệ thu hút quái vật trong phạm vi [VALUE2] m
+[VALUE]% chance to agro monsters [VALUE2] meters away for [DURATION],[VALUE]% tỉ lệ thu hút quái vật trong phạm vi [VALUE2] m trong [DURATION]
 [VALUE]% chance to break enemy shields,[VALUE]% tỉ lệ phá khiên kẻ địch
 [VALUE]% chance to cast [NAME],[VALUE]% tỉ lệ thi triển [NAME]
 [VALUE]% chance to cast [NAME] at target,[VALUE]% tỉ lệ thi triển [NAME] vào mục tiêu

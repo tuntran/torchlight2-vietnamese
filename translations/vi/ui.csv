@@ -18,7 +18,7 @@ english,vietnamese
 (You may not join a game with a different New Game Plus rank),(Bạn không thể vào game có cấp New Game Plus khác)
 * Improves with Player Level,* Tăng theo cấp nhân vật
 *Level Range increments when the owner of the game passes the maximum level.,*Khoảng cấp độ tăng khi chủ phòng vượt cấp tối đa.
-+<STAT1> meter(s),+<STAT1> mét
++<STAT1> meter(s),+<STAT1> m
 - Complete,- Hoàn thành
 -Firewall Errors Detected-\nPlease Check Your Firewall Settings,-Phát hiện lỗi tường lửa-\nVui lòng kiểm tra cài đặt tường lửa
 -Strict NAT Detected-\nSome games may not be reachable.,-Phát hiện NAT nghiêm ngặt-\nCó thể không vào được một số game.
@@ -35,13 +35,13 @@ english,vietnamese
 4-device limit reached,Đã đạt giới hạn 4 thiết bị
 9999,9999
 <STAT1> degrees,<STAT1> độ
-<STAT1> meters,<STAT1> mét
-<STAT1> seconds,<STAT1> giây
-<STAT1>%/sec,<STAT1>%/giây
-<STAT1>/sec,<STAT1>/giây
+<STAT1> meters,<STAT1> m
+<STAT1> seconds,<STAT1> s
+<STAT1>%/sec,<STAT1>%/s
+<STAT1>/sec,<STAT1>/s
 <STAT1>\nis currently busy.,<STAT1>\nđang bận.
 <STAT1>\nis requesting a trade,<STAT1>\nmuốn giao dịch
-<STAT1>\sec,<STAT1>\giây
+<STAT1>\sec,<STAT1>\s
 <playername> is busy.,<playername> đang bận.
 A player in this game has strict NAT. Connection may fail.,Một người chơi trong game có NAT nghiêm ngặt. Kết nối có thể thất bại.
 ACT I,HỒI I
@@ -424,7 +424,7 @@ EMBERMAGE CHARGE BAR,THANH TÍCH LŨY EMBERMAGE
 ENGINEER CHARGE BAR,THANH TÍCH LŨY ENGINEER
 ERROR,LỖI
 Easy,Dễ
-Echo Pass,Echo Pass
+Echo Pass,Đèo Vọng Âm (Echo Pass)
 Electric,Điện
 Electric Armor,Giáp điện
 Electric Resist,Kháng điện
@@ -734,7 +734,7 @@ Map Control,Điều khiển bản đồ
 Map Overlay Opacity,Độ mờ bản đồ phủ
 Map Overlay Opacity controls the opacity of the \nmap when displayed over the playing area.,Độ mờ bản đồ phủ điều chỉnh độ trong suốt của \nbản đồ khi hiển thị đè lên màn chơi.
 Map Visibility,Hiển thị bản đồ
-Mapworks,Mapworks
+Mapworks,Xưởng Bản Đồ (Mapworks)
 Mapworks Initiating,Mapworks đang khởi động
 Mapworks Safety,An toàn Mapworks
 Master Key,Chìa khóa chủ
@@ -819,7 +819,7 @@ Name of the game,Tên game
 Navigate,Điều hướng
 Near My Level,Gần cấp của tôi
 Necklace,Dây chuyền
-Network bytes/sec out: <STAT1> in: <STAT2>,Mạng byte/giây gửi: <STAT1> nhận: <STAT2>
+Network bytes/sec out: <STAT1> in: <STAT2>,Mạng byte/s gửi: <STAT1> nhận: <STAT2>
 New Game,Trò chơi mới
 New Game Plus,New Game Plus (Chơi lại nâng cao)
 New Game Plus Rank,Bậc New Game Plus
@@ -1328,13 +1328,13 @@ Teleport,Dịch chuyển
 Teleport to your allies or their portals,Dịch chuyển tới đồng đội hoặc cổng của họ
 Thank you for playing the Beta,Cảm ơn bạn đã chơi bản Beta
 That game name already exists. Please choose another name for this game.,Tên game này đã tồn tại. Vui lòng chọn tên khác.
-"The Berserker gains charge by attacking enemies. Upon fully charging the Berserker enters a sped-up |cFFFFBF61Frenzy|u state, where all direct attacks result in critical hits, and other attacks have an increased critical chance. Charge decays after a period of inactivity. \n\nFrenzy lasts for 6(|cFF03BD17+<STAT1>|u) seconds after the first strike.","Berserker tích lũy khi tấn công kẻ địch. Khi đầy, Berserker vào trạng thái |cFFFFBF61Cuồng nộ|u tăng tốc, mọi đòn đánh trực tiếp đều chí mạng và các đòn khác tăng tỉ lệ chí mạng. Tích lũy giảm dần nếu không chiến đấu một lúc. \n\nCuồng nộ kéo dài 6(|cFF03BD17+<STAT1>|u) giây sau đòn đánh đầu tiên."
-"The Embermage gains charge by damaging enemies. When the charge bar is full, the Embermage achieves total concentration for 12 seconds. During this period, skills cost no mana, and skill damage is increased by 25%. Charge will decay after a period of inactivity.","Embermage tích lũy khi gây sát thương lên kẻ địch. Khi thanh tích lũy đầy, Embermage đạt trạng thái tập trung tuyệt đối trong 12 giây. Trong thời gian này, kỹ năng không tốn mana và sát thương kỹ năng tăng 25%. Tích lũy giảm dần nếu không chiến đấu một lúc."
+"The Berserker gains charge by attacking enemies. Upon fully charging the Berserker enters a sped-up |cFFFFBF61Frenzy|u state, where all direct attacks result in critical hits, and other attacks have an increased critical chance. Charge decays after a period of inactivity. \n\nFrenzy lasts for 6(|cFF03BD17+<STAT1>|u) seconds after the first strike.","Berserker tích lũy khi tấn công kẻ địch. Khi đầy, Berserker vào trạng thái |cFFFFBF61Cuồng nộ|u tăng tốc, mọi đòn đánh trực tiếp đều chí mạng và các đòn khác tăng tỉ lệ chí mạng. Tích lũy giảm dần nếu không chiến đấu một lúc. \n\nCuồng nộ kéo dài 6(|cFF03BD17+<STAT1>|u) s sau đòn đánh đầu tiên."
+"The Embermage gains charge by damaging enemies. When the charge bar is full, the Embermage achieves total concentration for 12 seconds. During this period, skills cost no mana, and skill damage is increased by 25%. Charge will decay after a period of inactivity.","Embermage tích lũy khi gây sát thương lên kẻ địch. Khi thanh tích lũy đầy, Embermage đạt trạng thái tập trung tuyệt đối trong 12 s. Trong thời gian này, kỹ năng không tốn mana và sát thương kỹ năng tăng 25%. Tích lũy giảm dần nếu không chiến đấu một lúc."
 "The Embermage is finely attuned to the elements, inflicting elemental effects on nearby enemies and extending the duration of all elemental effects.","Embermage hòa hợp với các nguyên tố, gây hiệu ứng nguyên tố lên kẻ địch gần đó và kéo dài mọi hiệu ứng nguyên tố."
 "The Engineer gains charges by damaging enemies, up to a maximum of five charges. If charges are available, certain skills, like Flame Hammer, will consume a charge to significantly increase power. Some skills consume all available charges, while others help to gain charges more rapidly. Charge will decay after a period of inactivity.","Engineer tích lũy điện tích khi gây sát thương, tối đa năm điện tích. Khi có điện tích, một số kỹ năng như Búa lửa sẽ tiêu một điện tích để tăng mạnh uy lực. Có kỹ năng tiêu hết điện tích, có kỹ năng giúp tích nhanh hơn. Điện tích giảm dần nếu không chiến đấu một lúc."
 The Eve of War,Đêm trước chiến tranh
 The Fate of the World,Số phận thế giới
-The Mapworks,The Mapworks
+The Mapworks,Xưởng Bản Đồ (The Mapworks)
 "The Outlander gains charge by damaging enemies. Charge will decay after a period of inactivity. Combat bonuses are received based on the current amount of charge accrued.  Additionally, Outlanders with no charge get a ""first shot"" bonus, stunning the next enemy they hit.","Outlander tích lũy khi gây sát thương lên kẻ địch. Tích lũy giảm dần nếu không chiến đấu một lúc. Thưởng chiến đấu nhận được tùy theo mức tích lũy hiện tại. Ngoài ra, Outlander khi chưa tích lũy được thưởng ""phát bắn đầu"", làm choáng kẻ địch trúng đòn tiếp theo."
 The Slovak National Symphony Orchestra\n|cFFF5DB94Conducted By|u\nKirk Trevor,The Slovak National Symphony Orchestra\n|cFFF5DB94Chỉ huy|u\nKirk Trevor
 "The amount of electrical damage subtracted from incoming attacks. \nIf an attack is partially electrical and partially other elements, the armor's \neffective reduction is proportionally scaled to the percentage of electrical damage.","Lượng sát thương điện bị trừ khỏi đòn đánh nhận vào. \nNếu đòn đánh vừa điện vừa nguyên tố khác, mức giảm của giáp \nđược tính theo tỉ lệ phần sát thương điện."
@@ -1694,9 +1694,9 @@ reached,đạt
 right arrow,mũi tên phải
 right hand,tay phải
 s,g
-s (seconds),g (giây)
-second,giây
-seconds,giây
+s (seconds),s (giây)
+second,s
+seconds,s
 single handed melee,cận chiến một tay
 single handed ranged,tầm xa một tay
 space,phím cách
