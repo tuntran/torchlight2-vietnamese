@@ -1,0 +1,995 @@
+english,vietnamese
+  ·  Current location: ,  ·  Vị trí hiện tại: 
+  ·  Gold: ,  ·  Vàng: 
+ Help!, Cứu với!
+" When you kill frozen enemies, you blast nearby foes in a 4 meter ring of frost, leaving them more susceptible to further ice attacks."," Khi bạn hạ kẻ địch đang bị đóng băng, bạn bắn ra một vòng băng giá bán kính 4 m lên kẻ địch gần đó, khiến chúng dễ chịu thêm sát thương băng."
+&,&
+(Quest Item),(Vật phẩm nhiệm vụ)
+(Set),(Bộ)
++[VALUE] to all item character stat requirements [DURATION],+[VALUE] cho mọi yêu cầu chỉ số nhân vật của vật phẩm [DURATION]
+- Shield Blocks Damage,- Khiên chặn sát thương
+-[VALUE] to Charm Spell levels,-[VALUE] cấp phép Mê hoặc
+-[VALUE] to all item character stat requirements [DURATION],-[VALUE] cho mọi yêu cầu chỉ số nhân vật của vật phẩm [DURATION]
+-[VALUE]% Wand and Staff Damage,-[VALUE]% sát thương Đũa và Trượng
+-[VALUE]% chance to reflect [VALUE3AND4]% of Missile Damage\n for [DURATION],-[VALUE]% cơ hội phản [VALUE3AND4]% sát thương đạn bắn\n trong [DURATION]
+/BLOWKISS,/BLOWKISS
+/BOW,/BOW
+/BREAKDANCE,/BREAKDANCE
+/BURP,/BURP
+/CLUELESS,/CLUELESS
+/CMON,/CMON
+/COUGH,/COUGH
+/CRY,/CRY
+/DANCE,/DANCE
+/DESPAIR,/DESPAIR
+/DRUMS,/DRUMS
+/EM,/EM
+/FACEPALM,/FACEPALM
+/GUNSHOW,/GUNSHOW
+/JUMP,/JUMP
+/LAUGH,/LAUGH
+/LUTE,/LUTE
+/OOPS,/OOPS
+/ROLL,/ROLL
+/SALUTE,/SALUTE
+/SECRET,/SECRET
+/SLAP,/SLAP
+/SLOWCLAP,/SLOWCLAP
+/TAUNT,/TAUNT
+/VICTORY,/VICTORY
+/WAVE,/WAVE
+/WHATHAVEIDONE,/WHATHAVEIDONE
+1-handed,1 tay
+"10 Down, 90 to Go!","Xong 10, còn 90!"
+2-handed,2 tay
+"20 Down, 80 to Go!","Xong 20, còn 80!"
+3 Sisters,3 Sisters
+"30 Down, 70 to Go!","Xong 30, còn 70!"
+"40 Down, 60 to Go!","Xong 40, còn 60!"
+"50 Down, 50 to Go!","Xong 50, còn 50!"
+"60 Down, 40 to Go!","Xong 60, còn 40!"
+"70 Down, 30 to Go!","Xong 70, còn 30!"
+"80 Down, 20 to Go!","Xong 80, còn 20!"
+"90 Down, 10 to Go!","Xong 90, còn 10!"
+<playername> is already trading.,<playername> đang giao dịch rồi.
+"A blast from your pack rockets you swiftly forward, knocking back foes. 3 bolts of energy discharge from your suit on impact, striking remote enemies. Every enemy hit also recharges your mana by 5%, for up to 5 targets.","Một luồng đẩy từ ba lô phóng bạn lao nhanh về phía trước, hất văng kẻ địch. Khi va chạm, bộ giáp phóng ra 3 tia năng lượng đánh vào kẻ địch ở xa. Mỗi kẻ địch trúng đòn hồi cho bạn 5% mana, tối đa 5 mục tiêu."
+"A blast of cursed breath poisons enemies. If they are killed, they are converted into Shadowling Fiends that fight for you for ten seconds. Note that the Death Ritual skill improves all Shadowling summon duration and attack power.","Một luồng hơi thở nguyền rủa đầu độc kẻ địch. Nếu chúng chết, chúng biến thành Shadowling Fiend chiến đấu cho bạn trong mười giây. Lưu ý: kỹ năng Nghi lễ tử thần tăng thời gian triệu hồi và sức tấn công của mọi Shadowling."
+"A focused surge of energy draws a foe into striking range. You gain a 20% chance to stun for 3 seconds for every |c00ff9933Charge|u you have, but the skill itself neither gains nor expends |c00ff9933Charge|u. ","Một luồng năng lượng tập trung kéo kẻ địch vào tầm đánh. Bạn được thêm 20% cơ hội choáng trong 3 s cho mỗi |c00ff9933Charge|u đang có, nhưng bản thân kỹ năng không tích cũng không tiêu |c00ff9933Charge|u. "
+A healing burst.,Một đợt hồi máu.
+A huge overhand smash sends out 8 radiating magma fissures to seek and destroy your enemies.,"Một cú đập vung qua đầu cực mạnh tạo ra 8 khe nứt dung nham tỏa ra, tự tìm và tiêu diệt kẻ địch."
+"A pulse of energy expands outwards, shattering delicate objects in the vicinity","Một xung năng lượng lan ra, làm vỡ các đồ vật dễ vỡ xung quanh"
+"A quick, retaliatory strike against an attacker",Một đòn đánh trả nhanh vào kẻ tấn công
+A shock incapacitates enemies for a short time.,Một cú sốc làm kẻ địch bất động trong thời gian ngắn.
+"A vortex of flame surrounds you, damaging foes within a 3 meter radius.","Một cơn lốc lửa bao quanh bạn, gây sát thương kẻ địch trong bán kính 3 m."
+Absorbs all nearby railman charge,Hấp thụ mọi charge railman gần đó
+Acclaimed,Được tán dương
+Acknowledged,Đã ghi nhận
+Acquired by Tarroch on his travels in the Brackenwild.,Tarroch có được trong chuyến du hành ở Brackenwild.
+Added [CHARACTERNAME] as a friend!,Đã thêm [CHARACTERNAME] làm bạn!
+Aereon,Aereon
+Alchemist Room,Phòng giả kim
+All the Colors of the Dark,All the Colors of the Dark
+Allies are rigged to explode upon death,Đồng minh bị gài nổ khi chết
+Ally,Đồng minh
+Aloe Gel,Gel lô hội
+"An Iridian Focus, just what we need! To those Ratlins, I'm sure this is just another shiny for them to collect. If only they knew what it can do when you send a few thousand jags of ember current through it!\n\nAh, I won't bore you with the details... Here's your reward!","Một Iridian Focus, đúng thứ chúng ta cần! Với lũ Ratlin, chắc đây chỉ là một món lấp lánh để sưu tầm. Giá mà chúng biết nó làm được gì khi bạn truyền vài nghìn luồng điện ember qua nó!\n\nThôi, tôi không làm bạn chán với chi tiết nữa... Phần thưởng của bạn đây!"
+An extreme long range shot of focussed energy that blasts a single target for high damage.,"Một phát bắn năng lượng tập trung tầm cực xa, gây sát thương lớn lên một mục tiêu."
+Ancestors:,Tổ tiên:
+Ancient Spectral Dragon,Ancient Spectral Dragon
+Another Realm,Cõi khác
+Another device has newer progress. Confirm to load it and continue from there. Cancel to keep playing here; you will be asked again when you return to the game.,Một thiết bị khác có tiến trình mới hơn. Xác nhận để tải và chơi tiếp từ đó. Hủy để tiếp tục chơi ở đây; bạn sẽ được hỏi lại khi quay lại game.
+Another device has newer progress. You can load it after you leave the online game.,Một thiết bị khác có tiến trình mới hơn. Bạn có thể tải nó sau khi rời game trực tuyến.
+Antropophagus,Antropophagus
+"Arcane shields advance forwards, knocking back enemies.  Deals increased damage when buffed.","Khiên huyền bí tiến về phía trước, hất văng kẻ địch. Gây thêm sát thương khi được cường hóa."
+Arming-Sword,Kiếm Arming
+Army of the Undead,Army of the Undead
+Aruk The Cruel,Aruk The Cruel
+"As a token of my gratitude, I would like you to have this!","Để tỏ lòng biết ơn, tôi muốn tặng bạn món này!"
+Ascendant,Thăng hoa
+"Attacks using your wand can result in bizarre, random elemental disturbances. These effects can also happen with the Magma Mace, Magma Spear, Icy Blast and Shockbolts skills.","Đòn đánh bằng đũa có thể gây ra nhiễu loạn nguyên tố kỳ quái, ngẫu nhiên. Hiệu ứng này cũng xảy ra với các kỹ năng Chùy dung nham, Magma Spear, Vụ nổ băng và Shockbolts."
+Avoid the Lava,Tránh dung nham
+BANDIT KINGS,BANDIT KINGS
+BOLETUS REX,BOLETUS REX
+Balanced,Cân bằng
+Bandit Chest,Rương thổ phỉ
+Barely Known,Ít người biết
+Barrels Broken,Thùng đã phá
+Berkley,Berkley
+Beyond the Darkness,Beyond the Darkness
+Big Treasure Chest,Rương báu lớn
+Billy,Billy
+Black Heart,Black Heart
+Blade of the Ripper,Blade of the Ripper
+Bleak Chamber,Bleak Chamber
+Blood and Black Lace,Blood and Black Lace
+Bones,Xương
+Bongo,Bongo
+Boss Chest,Rương trùm
+Bowser,Bowser
+Broken Detonator,Kíp nổ hỏng
+Brood Hive,Tổ bầy
+Bud,Bud
+Bugbear,Bugbear
+Bunny,Bunny
+Buy-back space is limited; older items may be replaced.\n\n,Ô mua lại có hạn; vật phẩm cũ có thể bị thay thế.\n\n
+Cabin Trunk,Rương hành lý
+Cannot enchant item,Không thể phù phép vật phẩm
+Carried item,Vật phẩm đang cầm
+Catacombs Boss,Trùm Hầm Mộ Ngầm (Catacombs Boss)
+Causes enemies within range to flee in mortal terror,Khiến kẻ địch trong tầm hoảng sợ bỏ chạy
+Celebrated,Lừng danh
+Champions Defeated,Tinh anh đã hạ
+"Changes that need a restart, such as language, take effect the next time the game starts. Confirm to save and quit the game, then open it again.","Các thay đổi cần khởi động lại, như ngôn ngữ, sẽ có hiệu lực lần sau khi mở game. Xác nhận để lưu và thoát game, rồi mở lại."
+"Changes that need a restart, such as language, take effect the next time the game starts. To apply them now, close the game from the app switcher and open it again.","Các thay đổi cần khởi động lại, như ngôn ngữ, sẽ có hiệu lực lần sau khi mở game. Để áp dụng ngay, hãy đóng game từ trình chuyển ứng dụng rồi mở lại."
+Chaos,Hỗn loạn
+Chest of Kings,Rương của các vua
+Chest of Queens,Rương của các nữ hoàng
+Chest of Wazir,Rương của Wazir
+Chester,Chester
+Chests Opened,Rương đã mở
+Chewie,Chewie
+Choose a Door,Chọn một cánh cửa
+Claim\n,Nhận\n
+Clockwork Core,Lõi dây cót
+Clyde,Clyde
+Congratulations,Chúc mừng
+Connection failed: Bad password,Kết nối thất bại: Sai mật khẩu
+Converts each point of Fame earned into gold. And hopefully this will wrap around and do another line and well ... you know do stuff that would be cool!,"Đổi mỗi điểm Danh vọng nhận được thành vàng. Và hy vọng dòng này sẽ xuống hàng và... bạn biết đấy, làm gì đó hay ho!"
+Cookie,Cookie
+Couldn't reach iCloud. Continuing with the progress saved on this device.,Không kết nối được iCloud. Tiếp tục với tiến trình lưu trên thiết bị này.
+Crab Nest,Tổ cua
+Crafted by the most powerful necromancer alive ... and dead.,Do gã chiêu hồn sư mạnh nhất còn sống... và đã chết tạo ra.
+Crafted by the most powerful necromancer alive and dead.,Do gã chiêu hồn sư mạnh nhất còn sống và đã chết tạo ra.
+Critical Strike,Chí mạng
+Crow's Pass,Crow's Pass
+Crows' Pass,Crows' Pass
+Ctrl-click to split stack,Ctrl-click để tách chồng
+"Curse an enemy, dealing damage over time and causing enemies to flee upon its death.","Nguyền một kẻ địch, gây sát thương theo thời gian và khiến kẻ địch xung quanh bỏ chạy khi nó chết."
+DLAA,DLAA
+DLSS needs the Direct3D 11 renderer and a GeForce RTX graphics card.,DLSS cần trình kết xuất Direct3D 11 và card đồ họa GeForce RTX.
+Danger,Nguy hiểm
+Dear players:,Các bạn game thủ thân mến:
+Death,Cái chết
+Defeat the Troll,Hạ gục Troll
+Defeat the Witches,Hạ gục các Phù thủy
+Defeating enemies with melee attacks causes them to explode in a poisonous burst.,Hạ kẻ địch bằng đòn cận chiến khiến chúng nổ tung thành luồng độc.
+Defeating enemies with ranged attacks converts them into short-lived Shadowling bats which will attack foes,"Hạ kẻ địch bằng đòn tầm xa biến chúng thành dơi Shadowling tồn tại ngắn, tấn công kẻ thù"
+Demigod,Á thần
+Desi,Desi
+Destroy,Phá hủy
+Destroy the risen graves,Phá hủy các nấm mồ trỗi dậy
+Detonator,Kíp nổ
+Devestating explosion on death,Nổ tung dữ dội khi chết
+Didgit,Didgit
+Dig for Buried Treasure,Đào kho báu chôn giấu
+"Discharging the energy from your suit into the earth causes a massive shockwave to expand outward, knocking back and weakening foes within 24 meters. |cFFFF0000Tremor only does the listed damage when it uses one|u |c00ff9933Charge|u.","Xả năng lượng từ bộ giáp xuống đất tạo ra sóng chấn động cực mạnh lan ra, hất văng và làm suy yếu kẻ địch trong 24 m. |cFFFF0000Tremor chỉ gây sát thương ghi trên khi dùng một|u |c00ff9933Charge|u."
+Discovered\nEmberscratch Minehead,Đã khám phá\nEmberscratch Minehead
+Discovered\nEstherian Refuge,Đã khám phá\nEstherian Refuge
+Discovered\nForsaken Gate,Đã khám phá\nForsaken Gate
+Discovered\nGravedeep,Đã khám phá\nGravedeep
+Discovered\nPrison Caravan,Đã khám phá\nPrison Caravan
+Discovered\nSadwa Mesa,Đã khám phá\nSadwa Mesa
+Discovered\nSkull Hollow,Đã khám phá\nSkull Hollow
+Discovered\nSlavers' Camp,Đã khám phá\nSlavers' Camp
+Discovered\nStygian Aerie Approach,Đã khám phá\nStygian Aerie Approach
+Discovered\nThe Beast Warrens,Đã khám phá\nThe Beast Warrens
+Discovered\nThe Bone Clutch,Đã khám phá\nThe Bone Clutch
+Discovered\nThe Cairn Pit,Đã khám phá\nThe Cairn Pit
+Discovered\nThe Downfalls,Đã khám phá\nThe Downfalls
+Discovered\nThe Embercraft,Đã khám phá\nThe Embercraft
+Discovered\nThe Lost Hold,Đã khám phá\nThe Lost Hold
+Discovered\nThe Rot Gardens,Đã khám phá\nThe Rot Gardens
+Discovered\nThe Ship Graveyard,Đã khám phá\nThe Ship Graveyard
+Discovered\nThe Swarmstacks,Đã khám phá\nThe Swarmstacks
+Discovered\nTower of the Moon,Đã khám phá\nTower of the Moon
+Discovered\nWatchweald Approach,Đã khám phá\nWatchweald Approach
+Discovered\nWellspring Approach,Đã khám phá\nWellspring Approach
+Discovered\nWicker Grove,Đã khám phá\nWicker Grove
+Discovered\nWidowmaker Woods,Đã khám phá\nWidowmaker Woods
+Disenchant chance:,Tỉ lệ gỡ phép:
+Distinguished,Xuất chúng
+Dizzy,Choáng váng
+Dodie,Dodie
+"Don't save your |cFFFFBA00Ember|u for later! Use them in any piece of equipment with an open |cFFFFBA00Socket|u. You will find better varieties soon, and the ancient art of combining gems to make better ones has been lost in this era.","Đừng để dành |cFFFFBA00Ember|u! Hãy lắp chúng vào bất kỳ trang bị nào còn |cFFFFBA00Socket|u trống. Bạn sẽ sớm tìm được loại tốt hơn, và thuật ghép ngọc để tạo ngọc tốt hơn đã thất truyền ở thời đại này."
+Door #1,Cửa số 1
+Door #2,Cửa số 2
+Door #3,Cửa số 3
+Dot,Dot
+Drag a spell here to learn it,Kéo phép vào đây để học
+Dragon Boss,Trùm Rồng
+Duel wield only,Chỉ cầm song thủ
+Duplicate login,Đăng nhập trùng
+Each enemy you kill with a melee weapon has a chance of spurring you into an adrenaline-fueled rampage.\n   |cFF4AC4F725% Faster Attack for 5 seconds\n   25% Cast Speed for 5 seconds\n   12% Movement Speed for 5 seconds|u,Mỗi kẻ địch bạn hạ bằng vũ khí cận chiến có cơ hội đẩy bạn vào cơn cuồng bạo đầy adrenaline.\n   |cFF4AC4F725% tốc đánh trong 5 s\n   25% tốc thi triển trong 5 s\n   12% tốc chạy trong 5 s|u
+Edgar,Edgar
+Eggs,Trứng
+"Electrical damage has a chance to randomly |cFFFFBA00Shock|u enemies for 3 to 5 seconds. When you hit a shocked target, the impact releases 3 small Charged Bolts that can strike multiple targets up to 10 meters away.","Sát thương điện có cơ hội ngẫu nhiên gây |cFFFFBA00Sốc|u kẻ địch trong 3 đến 5 s. Khi bạn đánh trúng mục tiêu bị sốc, va chạm phóng ra 3 Tia điện tích nhỏ có thể đánh nhiều mục tiêu trong phạm vi 10 m."
+Electrical jolt when struck - Resists Electricity,Giật điện khi bị đánh - Kháng điện
+"Elemental Armors, like Fire Armor, help reduce the elemental damage you take, as well as reducing the chance of harmful effects, like Burning.","Giáp nguyên tố, như Fire Armor, giúp giảm sát thương nguyên tố bạn nhận, đồng thời giảm cơ hội dính hiệu ứng có hại như Thiêu đốt."
+Embercraft Repair,Sửa chữa Embercraft
+Emberscratch Minehead,Emberscratch Minehead
+Emberworks,Emberworks
+Eminent,Kiệt xuất
+"Empty Skill, used to reserve a guid for auto attack","Empty Skill, used to reserve a guid for auto attack"
+Enchant price:,Giá phù phép:
+Encrusted Construct,Encrusted Construct
+"Enrage, dealing only critical strikes until charge bar is emptied.","Nổi cơn thịnh nộ, chỉ đánh chí mạng cho đến khi thanh charge cạn."
+Enter Haunted Quarter,Vào Haunted Quarter
+Enter Ice Labs,Vào Ice Labs
+Enter Icedeep Caverns,Vào Icedeep Caverns
+Enter Korari Cave,Vào Korari Cave
+Enter Luminous Arena,Vào Luminous Arena
+Enter Norsk Leiren,Vào Norsk Leiren
+Enter Notch's Mine,Vào Notch's Mine
+Enter The Ancient Vaults of Chaos,Vào The Ancient Vaults of Chaos
+Enter The Bone Gallery,Vào The Bone Gallery
+Enter The Burial Chambers,Vào The Burial Chambers
+Enter The Catacombs,Vào The Catacombs
+Enter The Caves,Vào The Caves
+Enter The Corrupted Crypt,Vào The Corrupted Crypt
+Enter The Forgotten Halls,Vào The Forgotten Halls
+Enter The Foul Cave of Shadows,Vào The Foul Cave of Shadows
+Enter The Fungal Caves,Vào The Fungal Caves
+Enter The Howling Cave of Doom,Vào The Howling Cave of Doom
+Enter The Ice Caves,Vào The Ice Caves
+Enter The Lost Hold,Vào The Lost Hold
+Enter The Lost Okwari Caves,Vào The Lost Okwari Caves
+Enter The Shadowy Crevasse,Vào The Shadowy Crevasse
+Enter The Warbeast Den,Vào The Warbeast Den
+Enter The Wellspring Temple,Vào The Wellspring Temple
+Enter The Whispering Cave,Vào The Whispering Cave
+Enter The Widows Veil,Vào The Widows Veil
+"Enter a berserk state, always critting and dealign bonus crit damage. Each crit consumes some charge until the bar is empty","Vào trạng thái cuồng nộ, luôn chí mạng và gây thêm sát thương chí mạng. Mỗi đòn chí mạng tiêu một ít charge cho đến khi thanh cạn"
+Enter an enlightened state,Vào trạng thái giác ngộ
+Enter the Watchweald Temple,Vào the Watchweald Temple
+Entered\nAnother Realm,Đã vào\nAnother Realm
+Entered\nEmberscratch Minehead,Đã vào\nEmberscratch Minehead
+Entered\nEstherian Refuge,Đã vào\nEstherian Refuge
+Entered\nForsaken Gate,Đã vào\nForsaken Gate
+Entered\nGravedeep,Đã vào\nGravedeep
+Entered\nPrison Caravan,Đã vào\nPrison Caravan
+Entered\nSadwa Mesa,Đã vào\nSadwa Mesa
+Entered\nSkull Hollow,Đã vào\nSkull Hollow
+Entered\nSlavers' Camp,Đã vào\nSlavers' Camp
+Entered\nStorm Armory,Đã vào\nStorm Armory
+Entered\nStygian Aerie Approach,Đã vào\nStygian Aerie Approach
+Entered\nThe Beast Warrens,Đã vào\nThe Beast Warrens
+Entered\nThe Bone Clutch,Đã vào\nThe Bone Clutch
+Entered\nThe Cairn Pit,Đã vào\nThe Cairn Pit
+Entered\nThe Downfalls,Đã vào\nThe Downfalls
+Entered\nThe Embercraft,Đã vào\nThe Embercraft
+Entered\nThe Lost Hold,Đã vào\nThe Lost Hold
+Entered\nThe Rot Gardens,Đã vào\nThe Rot Gardens
+Entered\nThe Ship Graveyard,Đã vào\nThe Ship Graveyard
+Entered\nThe Swarmstacks,Đã vào\nThe Swarmstacks
+Entered\nWatchweald Approach,Đã vào\nWatchweald Approach
+Entered\nWellspring Approach,Đã vào\nWellspring Approach
+Entered\nWicker Grove,Đã vào\nWicker Grove
+Entered\nWidowmaker Woods,Đã vào\nWidowmaker Woods
+Equip destination: ,Vị trí trang bị: 
+Equipped item,Vật phẩm đang trang bị
+Estherian Refuge,Estherian Refuge
+Estherian Shrine Boss,Trùm Miếu Estherian (Estherian Shrine Boss)
+"Every time the Arbiter deals critical damage, the surge of elemental energy reinvigorates him.","Mỗi khi Arbiter gây sát thương chí mạng, luồng năng lượng nguyên tố dâng trào hồi sức cho anh ta."
+Exalted,Tôn quý
+Exit Luminous Arena,Rời Luminous Arena
+Exit to Salt Barrens,Ra Salt Barrens
+Extra Fast - Elemental attacks,Cực nhanh - Đòn nguyên tố
+Ezrek Kahn,Ezrek Kahn
+FAIL,THẤT BẠI
+Fabled,Huyền thoại
+Faceless King,Faceless King
+Falcor,Falcor
+Famous,Nổi tiếng
+Fastest Attack Speed,Tốc đánh nhanh nhất
+"Feed fish to your pet to turn them into creatures with varying abilities, strengths, and weaknesses.","Cho thú cưng ăn cá để biến chúng thành sinh vật với năng lực, sức mạnh và điểm yếu khác nhau."
+Filter By Lvl Range,Lọc theo khoảng cấp
+Filthy Lucre,Của phi nghĩa
+Final Boss Room,Phòng trùm cuối
+Final Round,Vòng cuối
+Fire a deadly spiral of arrows to strike the enemies all around you,"Bắn một vòng xoắn mũi tên chết chóc, đánh mọi kẻ địch xung quanh bạn"
+"Fire damage can randomly cause enemies to |cFFFFBA00Burn|u, doing extra damage over 3 to 7 seconds. Burning bypasses armor and is good for taking down tougher enemies.","Sát thương lửa có thể ngẫu nhiên khiến kẻ địch |cFFFFBA00Thiêu đốt|u, gây thêm sát thương trong 3 đến 7 s. Thiêu đốt xuyên giáp, rất hợp để hạ những kẻ địch lì đòn."
+First Mate,Thuyền phó
+Flammable Lantern,Đèn lồng dễ cháy
+Flash freese the air in a given area to immobilize your enemies!,Đóng băng tức thì không khí trong một vùng để giam chân kẻ địch!
+Flying Fish School,Đàn cá chuồn
+Folk Hero,Anh hùng dân gian
+Forgotten Chamber,Căn phòng bị lãng quên
+Forsaken Gate,Forsaken Gate
+Friend added.,Đã thêm bạn.
+GP,GP
+Gabe,Gabe
+Gel,Gel
+Gem Rescue Challenge,Thử thách giải cứu ngọc
+Ginger,Ginger
+Give Offering,Dâng lễ vật
+Gold Chest,Rương vàng
+Gold from the sale of items.,Vàng từ việc bán vật phẩm.
+Gold from the sale of items. Insufficient funds were available for requested purchases.,Vàng từ việc bán vật phẩm. Không đủ tiền cho các món yêu cầu mua.
+Gold from the sale of items.\n\nYour pet has also returned with some selected items. Insignificant funds for all items requested.,Vàng từ việc bán vật phẩm.\n\nThú cưng của bạn cũng đã mang về một số món đã chọn. Không đủ tiền cho tất cả các món yêu cầu.
+Gold from the sale of items.\n\nYour pet has also returned with your selected items.,Vàng từ việc bán vật phẩm.\n\nThú cưng của bạn cũng đã mang về các món bạn chọn.
+Grand Illusion,Ảo ảnh vĩ đại
+Grants mastery of Wands and Staves and grants reduced requirements for Rings and Amulets.  Only one Arcane Tools spell may be equipped at a time.,"Cho phép thành thạo Đũa và Trượng, đồng thời giảm yêu cầu cho Nhẫn và Bùa hộ mệnh. Mỗi lúc chỉ trang bị được một phép Công cụ bí thuật."
+Grave of a Fallen Warrior,Mộ của chiến binh đã ngã xuống
+Gravedeep,Gravedeep
+Gretsch,Gretsch
+"Hail, Traveler!\nA member of our crew had ventured to Zeryphesh to obtain a replacement for our Iridian Focus. Upon returning, a band of fiendish Ratlins attacked him and stole the Focus!\nCould you go to the Mesa just North of here and see if you can win the Iridian Focus back from those treacherous beasts?","Chào lữ khách!\nMột người trong đoàn chúng tôi đã đến Zeryphesh để tìm vật thay thế cho Iridian Focus. Trên đường về, một bầy Ratlin hung ác tấn công anh ấy và cướp mất Focus!\nBạn có thể đến Mesa ngay phía bắc đây, xem có giành lại Iridian Focus từ lũ thú phản trắc đó được không?"
+Head,Đầu
+Heals the player and allies,Hồi máu cho người chơi và đồng minh
+Heirloom,Gia bảo
+"Help us, friend!  There seems to be no end of these goblins!","Giúp chúng tôi với, anh bạn! Lũ goblin này cứ kéo đến không dứt!"
+Help!,Cứu với!
+Help! Please ... help me!,Cứu với! Làm ơn... cứu tôi!
+Help! Please ... help us!,Cứu với! Làm ơn... cứu chúng tôi!
+Higher level monsters do more |cFFFFBA00Damage|u and have more |cFFFFBA00Armor|u and |cFFFFBA00Health|u. These key combat statistics make fighting monsters above your own an increasingly difficult task.,Quái cấp cao gây nhiều |cFFFFBA00Sát thương|u hơn và có nhiều |cFFFFBA00Giáp|u cùng |cFFFFBA00Máu|u hơn. Những chỉ số chiến đấu then chốt này khiến việc đánh quái cấp cao hơn bạn ngày càng khó.
+Hold [CTRL] and left-click to,Giữ [CTRL] và nhấp chuột trái để
+Honored,Được kính trọng
+Hood,Mũ trùm
+"Hurl a dart that inflicts a rare, deadly disease.\nDying under the effects of this plague results in an infectious explosion.","Phóng một mũi phi tiêu gây ra căn bệnh hiếm gặp, chết người.\nKẻ nào chết khi đang nhiễm dịch sẽ nổ tung, lây lan bệnh."
+I can't thank you enough for helping me!,Tôi không biết cảm ơn bạn sao cho đủ!
+"I do not know that I will make it out of this cave but, please:  Save everyone else that you can!","Tôi không biết mình có thoát khỏi hang này không, nhưng xin bạn: hãy cứu được ai thì cứu!"
+I guess all's well that ends with me not getting eaten by a monster.,"Chắc là mọi chuyện ổn cả, miễn tôi không bị quái vật ăn thịt."
+"I just need a few minutes to purify the Tranquil Censer ... It has touched the ground, and now is unclean. It is marred by the stain of necromantic ...\n... actually, I think it's just dirt. I can probably just polish it. I'm sure it'll be fine.","Tôi chỉ cần vài phút để thanh tẩy Tranquil Censer... Nó đã chạm đất, giờ bị ô uế. Nó bị vấy bẩn bởi vết nhơ của thuật chiêu hồn...\n... thật ra, tôi nghĩ chỉ là bụi đất thôi. Chắc lau sơ là được. Tôi tin là ổn thôi."
+"I really should try to be more careful. My father's always saying: ""You really should try to be more careful."" I guess I should stop talking to strangers, huh?\n\nUm ...\n\nI should go now.","Đúng là tôi nên cẩn thận hơn. Cha tôi lúc nào cũng nói: ""Con thật sự nên cẩn thận hơn."" Chắc tôi nên thôi nói chuyện với người lạ, nhỉ?\n\nỪm...\n\nTôi nên đi thôi."
+"I would like you to have this, as a token of my gratitude!","Tôi muốn tặng bạn món này, để tỏ lòng biết ơn!"
+I'm afraid it's too late for most of these soldiers. They will not see Zeryphesh again.,E là đã quá muộn với phần lớn những người lính này. Họ sẽ không còn thấy lại Zeryphesh nữa.
+I'm afraid it's too late for these soldiers.,E là đã quá muộn với những người lính này.
+I'm leaving to buy the full version of the game!,Tôi đi mua bản đầy đủ của game đây!
+"I'm sure we'll meet again, someday ... you probably won't remember me, but I'll remember you.","Tôi tin là một ngày nào đó ta sẽ gặp lại... có lẽ bạn sẽ không nhớ tôi, nhưng tôi sẽ nhớ bạn."
+Ice Caves,Hang băng
+Ice Caves Boss,Trùm Hang băng
+"Ice damage can randomly cause enemies to |cFFFFBA00Freeze|u, slowing their attacks, skills and movement by 33% for 3 to 4 seconds.","Sát thương băng có thể ngẫu nhiên khiến kẻ địch |cFFFFBA00Đóng băng|u, làm chậm đòn đánh, kỹ năng và di chuyển 33% trong 3 đến 4 s."
+"If you are wielding two similar weapons, like any two melee weapons or two pistols, you have a chance to |cFFFFBA00Execute|u, striking with both weapons at one time. Investing in your Focus attribute improves this chance.","Nếu bạn cầm hai vũ khí cùng loại, như hai vũ khí cận chiến bất kỳ hoặc hai khẩu súng lục, bạn có cơ hội |cFFFFBA00Kết liễu|u, đánh bằng cả hai vũ khí cùng lúc. Tăng điểm Tập trung sẽ cải thiện tỉ lệ này."
+"If you die, the chests will disappear.","Nếu bạn chết, các rương sẽ biến mất."
+"If you find good loot which your character can't use, consider trading it with another player or keeping it in your |cFFFFBA00Shared Stash|u for your other characters to use.","Nếu tìm được đồ tốt mà nhân vật không dùng được, hãy thử trao đổi với người chơi khác hoặc cất vào |cFFFFBA00Kho đồ chung|u cho các nhân vật khác của bạn dùng."
+"If you find yourself dying too much, try to increase your armor. Higher armor equipment reduces damage that monsters deal to you.","Nếu bạn chết quá nhiều, hãy thử tăng giáp. Trang bị giáp cao hơn giúp giảm sát thương quái gây ra cho bạn."
+"If you're angry, count to ten then kill, kill, kill again!","Nếu bạn tức giận, hãy đếm đến mười rồi giết, giết, giết tiếp!"
+Ignite Braziers in Order,Thắp các lò lửa theo thứ tự
+Illustrious,Hiển hách
+Immortal,Bất tử
+Improves Mana recharge rate.  Only one Concentration spell may be equipped at a time.,Tăng tốc hồi mana. Mỗi lúc chỉ trang bị được một phép Tập trung cao độ.
+Improves damage of all weapons when dual-wielding.  Only one Dual Wielding spell may be equipped at a time.,Tăng sát thương mọi vũ khí khi cầm song thủ. Mỗi lúc chỉ trang bị được một phép Song thủ.
+"Improves the potency of potions, increases the rate of Experience and Fame gain, and reduces resurrection penalties.  Only one Adventuring spell may be equipped at a time.","Tăng hiệu lực bình thuốc, tăng tốc nhận Kinh nghiệm và Danh vọng, giảm hình phạt hồi sinh. Mỗi lúc chỉ trang bị được một phép Phiêu lưu."
+"In |cFFFFBA00Multi-Player|u games, any loot that you find will be visible only to you. Feel free to take everything! The other players will get their own loot. ","Trong chế độ |cFFFFBA00Nhiều người chơi|u, đồ rơi bạn tìm thấy chỉ mình bạn thấy. Cứ nhặt hết đi! Người chơi khác sẽ có đồ riêng của họ. "
+"In |cFFFFBA00Multi-Player|u games, the monsters you fight will do more damage to you and take more damage to defeat, based on the numbers of players nearby. Those nearby players will also get full experience for each monster killed.","Trong chế độ |cFFFFBA00Nhiều người chơi|u, quái sẽ gây nhiều sát thương hơn và trâu hơn, tùy theo số người chơi ở gần. Những người chơi gần đó cũng nhận đủ kinh nghiệm cho mỗi con quái bị hạ."
+Incorrect number of skill points.,Số điểm kỹ năng không đúng.
+Increases the chance and improves the damage of all critical strikes.  Only one Critical Strikes spell may be equipped at a time.,Tăng tỉ lệ và sát thương của mọi đòn chí mạng. Mỗi lúc chỉ trang bị được một phép Đòn chí mạng.
+Increases the chance to block with a shield.  Only one Blocking spell may be equipped at a time.,Tăng tỉ lệ chặn đòn bằng khiên. Mỗi lúc chỉ trang bị được một phép Đỡ đòn.
+Increases the chance to find magic items and gold.  Only one Treasure Hunter spell may be equipped at a time.,Tăng cơ hội tìm vật phẩm phép và vàng. Mỗi lúc chỉ trang bị được một phép Thợ săn kho báu.
+"Increases your pet and minion's power, and decreases the pet's town-travel time.  Only one Pet Mastery spell may be equipped at a time.","Tăng sức mạnh của thú cưng và tay sai, giảm thời gian thú cưng về thị trấn. Mỗi lúc chỉ trang bị được một phép Pet Mastery."
+Indy,Indy
+Infected Hive,Tổ bầy nhiễm bệnh
+"Intense focus allows you to master your Charge, and channel it immediately into your Health and Mana pools, while conferring additional resistances to elemental damage. Bonuses are proportional to the amount of Charge consumed.","Sự tập trung cao độ giúp bạn làm chủ Charge, dồn ngay vào Máu và Mana, đồng thời tăng kháng sát thương nguyên tố. Phần thưởng tỉ lệ với lượng Charge đã tiêu."
+"Intense focus allows you to master your Rage, and channel it immediately into your Mana pool, while conferring additional resistances to elemental damage. Bonuses are proportional to the amount of Rage consumed.","Sự tập trung cao độ giúp bạn làm chủ Rage, dồn ngay vào Mana, đồng thời tăng kháng sát thương nguyên tố. Phần thưởng tỉ lệ với lượng Rage đã tiêu."
+Invalid username or password,Tên đăng nhập hoặc mật khẩu không hợp lệ
+"It appears you have found my body.  Very good.  This is where my memories are stored including the locations of multiple caches of treasure.  I could share these with you, if you would help me reacquire the rest of my components.\n\nWe should begin with my |cFFD1FF7ACognition Linkage|u.  Without that, I won't be able to do much more than repeat this message.  My sensors tell me it is somewhere nearby.  Find it and reinstall it, and I will direct you to one of those treasure troves.","Có vẻ bạn đã tìm thấy thân thể của tôi. Rất tốt. Đây là nơi lưu trữ ký ức của tôi, gồm cả vị trí của nhiều kho báu cất giấu. Tôi có thể chia sẻ với bạn, nếu bạn giúp tôi lấy lại các bộ phận còn lại.\n\nTa nên bắt đầu với |cFFD1FF7ACognition Linkage|u của tôi. Thiếu nó, tôi chẳng làm được gì hơn ngoài lặp lại lời nhắn này. Cảm biến cho biết nó ở đâu đó gần đây. Hãy tìm và lắp lại, tôi sẽ chỉ cho bạn một trong những kho báu đó."
+"It is ... too late for me. I am Undone. I had hoped ... to make it as far as the human inn, but it seems I will ... perish here. Did any of my other kindred make it? Ah ... I see not.\n\nYou may ... be too late. The Estherians are dying. We are being ... dissolved ... by a plague. A magical plague. Some are ... trying to help ... our friend Syl, and the human Alchemist. Nothing ... is working. Our time ... is ending ...","Đã... quá muộn với tôi. Tôi đã tan rã. Tôi đã mong... đến được quán trọ của loài người, nhưng có vẻ tôi sẽ... bỏ mạng ở đây. Có đồng bào nào của tôi đến được không? À... tôi hiểu rồi.\n\nCó lẽ bạn... đã đến quá muộn. Người Estherian đang chết dần. Chúng tôi đang bị... hòa tan... bởi một dịch bệnh. Một dịch bệnh ma thuật. Vài người đang... cố giúp... bạn chúng tôi là Syl, và nhà Giả kim người. Chẳng có gì... hiệu quả. Thời gian của chúng tôi... sắp hết..."
+"It is my duty to tend to the Honored Dead.  But they are angry, and have risen from their tombs!\n\nThe Tranquil Censer should calm them once again.  But they attacked me, and, during the struggle, I dropped it. Can you help me get it back?\n","Nhiệm vụ của tôi là chăm sóc các Honored Dead. Nhưng họ đang phẫn nộ và đã trỗi dậy khỏi mộ!\n\nTranquil Censer có thể làm họ yên lại. Nhưng họ đã tấn công tôi, và trong lúc giằng co tôi làm rơi nó. Bạn giúp tôi lấy lại được không?\n"
+"It's lucky you came along!  Take this, as a token of my gratitude.  Now, if you please, the Ambassador would like a word with you.","May mà bạn đến kịp! Nhận lấy món này để tỏ lòng biết ơn. Giờ, nếu bạn không phiền, Ambassador muốn nói chuyện với bạn."
+Item Level,Cấp vật phẩm
+Item(s) Identified,Đã giám định vật phẩm
+Jackal Bass Hole,Hố cá vược Jackal
+Jonas,Jonas
+Kindle,Nhóm lửa
+King's Mail Cervelliere,King's Mail Cervelliere
+Kona,Kona
+Kubrick,Kubrick
+LOCKED,ĐÃ KHÓA
+Ladder Up,Thang lên
+Lady Vengeance,Quý bà báo thù
+Lamarr,Lamarr
+Largemouth Hole,Hố cá miệng rộng
+Leaving\nEmberscratch Minehead,Đang rời\nEmberscratch Minehead
+Leaving\nEstherian Refuge,Đang rời\nEstherian Refuge
+Leaving\nForsaken Gate,Đang rời\nForsaken Gate
+Leaving\nGravedeep,Đang rời\nGravedeep
+Leaving\nPrison Caravan,Đang rời\nPrison Caravan
+Leaving\nSadwa Mesa,Đang rời\nSadwa Mesa
+Leaving\nSkull Hollow,Đang rời\nSkull Hollow
+Leaving\nSlavers' Camp,Đang rời\nSlavers' Camp
+Leaving\nStorm Armory,Đang rời\nStorm Armory
+Leaving\nStygian Aerie Approach,Đang rời\nStygian Aerie Approach
+Leaving\nThe Beast Warrens,Đang rời\nThe Beast Warrens
+Leaving\nThe Bone Clutch,Đang rời\nThe Bone Clutch
+Leaving\nThe Cairn Pit,Đang rời\nThe Cairn Pit
+Leaving\nThe Downfalls,Đang rời\nThe Downfalls
+Leaving\nThe Embercraft,Đang rời\nThe Embercraft
+Leaving\nThe Lost Hold,Đang rời\nThe Lost Hold
+Leaving\nThe Rot Gardens,Đang rời\nThe Rot Gardens
+Leaving\nThe Ship Graveyard,Đang rời\nThe Ship Graveyard
+Leaving\nThe Swarmstacks,Đang rời\nThe Swarmstacks
+Leaving\nWatchweald Approach,Đang rời\nWatchweald Approach
+Leaving\nWellspring Approach,Đang rời\nWellspring Approach
+Leaving\nWicker Grove,Đang rời\nWicker Grove
+Leaving\nWidowmaker Woods,Đang rời\nWidowmaker Woods
+Left hand,Tay trái
+Left pet tag,Thẻ thú cưng trái
+Left-Click to assign Skills or Items,Nhấp chuột trái để gán Kỹ năng hoặc Vật phẩm
+Legs,Chân
+"Let me tell you a little about Ember Truffles.  Lots of plants and even some animals absorb Ember essence, if they're exposed to high enough concentrations of it.  Those plants and animals can be harvested, and the Ember distilled out of them, to make it absorbable by humans.  This work is mainly done by Imperial Alchemists which is probably what happened to the guy you're looking for.\n\nBut sometimes, in the wild, plants and animals absorb Ember and it changes them.  They begin to move by themselves.  Some of them even develop a rudimentary intelligence.  Most of the time, that's not too horrific but, when the plant or animal is big or dangerous enough, well, they can get pretty vicious.  You've probably even faced one or two creatures that have absorbed a little too much Ember.","Để tôi kể bạn nghe đôi chút về Ember Truffle. Rất nhiều cây cỏ, thậm chí cả vài loài vật, hấp thụ tinh chất Ember nếu tiếp xúc với nồng độ đủ cao. Có thể thu hoạch chúng rồi chưng cất Ember ra để con người hấp thụ được. Việc này chủ yếu do các Giả kim sư Đế quốc làm, có lẽ đó là chuyện đã xảy ra với gã bạn đang tìm.\n\nNhưng đôi khi, ngoài hoang dã, cây cỏ và động vật hấp thụ Ember rồi biến đổi. Chúng bắt đầu tự di chuyển. Một số còn phát triển trí khôn sơ khai. Đa phần thì không đến nỗi đáng sợ, nhưng khi cây hay con vật đó đủ lớn hoặc đủ nguy hiểm, thì chúng có thể trở nên khá hung dữ. Chắc bạn cũng đã đụng độ vài sinh vật hấp thụ hơi quá nhiều Ember rồi."
+Levels Explored,Số tầng đã khám phá
+Leyline mana regen buff,Cường hóa hồi mana Leyline
+Lich Grave,Mộ Lich
+Lift Down,Thang máy xuống
+Lift Up,Thang máy lên
+Liked,Được yêu mến
+Lily Mae,Lily Mae
+Linking a TapTap account is available after signing in with Steam.,Có thể liên kết tài khoản TapTap sau khi đăng nhập bằng Steam.
+Lionized,Được tôn vinh
+Lob a destructive cannon shot at foes.,Bắn một phát pháo vòng cầu hủy diệt vào kẻ địch.
+"Lob a sticky bomb that adheres to an enemy, detonating on death.  The weight of the bomb slightly reduces attack and casting speeds.\n 1 Charge: 50% increased damage","Ném một quả bom dính bám vào kẻ địch, phát nổ khi nó chết. Sức nặng của bom làm giảm nhẹ tốc đánh và tốc thi triển.\n 1 Charge: tăng 50% sát thương"
+"Lob a sticky bomb that adheres to an enemy, detonating on death.  The weight of the bomb slightly reduces attack and casting speeds.\n 1 |c00ff9933Charge|u: 50% increased damage","Ném một quả bom dính bám vào kẻ địch, phát nổ khi nó chết. Sức nặng của bom làm giảm nhẹ tốc đánh và tốc thi triển.\n 1 |c00ff9933Charge|u: tăng 50% sát thương"
+Local Hero,Anh hùng địa phương
+Local Legend,Huyền thoại địa phương
+Locked,Đã khóa
+Locked Bandit Chest,Rương thổ phỉ bị khóa
+Locked Golden Chest,Rương vàng bị khóa
+Locked Kennel Door,Cửa chuồng bị khóa
+Locked Vyrax's Tower,Tháp của Vyrax bị khóa
+Lucy,Lucy
+Lulu,Lulu
+Map Monster Affixes,Thuộc tính quái trên bản đồ
+Marbles,Bi
+Marlowe,Marlowe
+Mask of Kings,Mặt nạ các vua
+Mask of Queens,Mặt nạ các nữ hoàng
+Mask of Wariz,Mặt nạ Wariz
+Masque of the Red Death,Masque of the Red Death
+"Mastery of Bows, Pistols, Crossbows, Shotgonnes, and Cannons.  Only one Ranged Weapons Expertise spell may be equipped at a time.","Thành thạo Cung, Súng lục, Nỏ, Súng hoa cải và Pháo. Mỗi lúc chỉ trang bị được một phép Thành thạo vũ khí tầm xa."
+"Mastery of Claws, Swords, Axes, Maces and Polearms.  Only one Weapons Expertise spell may be equipped at a time.","Thành thạo Vuốt, Kiếm, Rìu, Chùy và Vũ khí cán dài. Mỗi lúc chỉ trang bị được một phép Thành thạo vũ khí."
+Mastery of all forms of armor reduces requirements and improves armor absorption.  Only one Armor Expertise spell may be equipped at a time.,"Thành thạo mọi loại giáp, giảm yêu cầu và tăng khả năng hấp thụ của giáp. Mỗi lúc chỉ trang bị được một phép Thành thạo giáp."
+Maverick,Maverick
+Maximum enchantments reached,Đã đạt số lần phù phép tối đa
+Maxwell,Maxwell
+Memorable,Đáng nhớ
+Merryweather Bush,Bụi Merryweather
+Mia,Mia
+Mila,Mila
+Milo,Milo
+Missing Latchkey Ember,Thiếu Latchkey Ember
+Missing Passkey Ember,Thiếu Passkey Ember
+Mondon's Vestment,Áo lễ của Mondon
+Mondons Vestment,Áo lễ của Mondon
+"Monster! Monster!\n\nThere's a monster back there! I was walking along, and these soldiers came by ... I think they were soldiers ... and said there was a monster headed right toward us! They told me to run! So I dropped my pack and ran!\n\nDo you think the soldiers might need help? It's just ... I kind of need to go back. I left my |cFFEAAA15coinpurse|u in my pack ... but I don't want to get eaten by the monster!\n\nYou look trustworthy. Can I pay you to go back and retrieve my coinpurse?",Quái vật! Quái vật!\n\nCó quái vật đằng kia! Tôi đang đi thì mấy người lính đi ngang... tôi nghĩ họ là lính... và bảo có một con quái vật đang lao thẳng về phía chúng tôi! Họ bảo tôi chạy đi! Thế là tôi vứt ba lô mà chạy!\n\nBạn nghĩ mấy người lính có cần giúp không? Chỉ là... tôi cũng cần quay lại. Tôi để quên |cFFEAAA15túi tiền|u trong ba lô... nhưng tôi không muốn bị quái vật ăn thịt!\n\nTrông bạn đáng tin. Tôi trả tiền để bạn quay lại lấy túi tiền giúp tôi được không?
+Monsters Defeated,Quái đã hạ
+Most enchanters can |cFFFFBA00enchant|u any item two times.  Others are more skilled and can grant a third or fourth enchantment! Enchanters can also remove existing enchantments allowing items to be enchanted again.,Phần lớn thợ phù phép có thể |cFFFFBA00phù phép|u một vật phẩm hai lần. Số khác giỏi hơn và có thể ban lần phù phép thứ ba hoặc thứ tư! Thợ phù phép cũng có thể gỡ phù phép hiện có để vật phẩm được phù phép lại.
+"Most melee weapons do |cFFFFBA00Splash Damage|u, hitting adjacent monsters in an arc in front of you. Two-handed weapons have longer and wider arcs and do a larger amount of damage to these Splash targets.","Phần lớn vũ khí cận chiến gây |cFFFFBA00Sát thương lan|u, đánh trúng quái kề bên theo một cung trước mặt bạn. Vũ khí hai tay có cung dài và rộng hơn, gây nhiều sát thương lan hơn."
+Mountain of the Cannibal God,Mountain of the Cannibal God
+Mr Kibbles,Mr Kibbles
+Mysterious Socket,Ổ cắm bí ẩn
+Mythic,Thần thoại
+Navigate the Maze,Vượt qua mê cung
+Nearby enemies are teleported away according to the caster's whim.  Affected enemies resist further teleportation for a short time.,Kẻ địch gần đó bị dịch chuyển đi tùy ý người thi triển. Kẻ địch bị ảnh hưởng sẽ kháng dịch chuyển thêm trong thời gian ngắn.
+Needs Bell,Cần chuông
+Newer Progress,Tiến trình mới hơn
+No gems to destroy,Không có ngọc để phá
+No gems to recover,Không có ngọc để lấy lại
+No item to pass down,Không có vật phẩm để truyền lại
+Not of This Earth,Not of This Earth
+Nothing Happens,Không có gì xảy ra
+Notice,Thông báo
+OLD! not in use,OLD! not in use
+"Oh, how it burns","Ôi, bỏng quá"
+"Oh, thank you! Thank you! Thank you!\n\nHere: Take this. I know it's not much, but if I give you any more of a reward, my father will think I spent half our profits on wine!","Ôi, cảm ơn bạn! Cảm ơn! Cảm ơn!\n\nĐây: nhận lấy. Tôi biết không nhiều, nhưng nếu thưởng bạn hơn nữa, cha tôi sẽ nghĩ tôi tiêu nửa tiền lời vào rượu mất!"
+Ollie,Ollie
+Other left hand,Tay trái phụ
+Other right hand,Tay phải phụ
+Otis,Otis
+Owen,Owen
+Ozzy,Ozzy
+Pancakes,Pancakes
+Pay Tribute\n|cFFEAAA15(2500 Gold)|u,Cống nạp\n|cFFEAAA15(2500 vàng)|u
+Pele,Pele
+Percy,Percy
+Performance,Hiệu năng
+Pestileeeence!,Dịch bệnhhhh!
+Pet / ,Thú cưng / 
+Phase Pillar Challenge,Thử thách cột Phase
+Physical & Elemental,Vật lý & Nguyên tố
+Pixel,Pixel
+Place Gem,Đặt ngọc
+Place item here to destroy gems,Đặt vật phẩm vào đây để phá ngọc
+Place item here to enchant,Đặt vật phẩm vào đây để phù phép
+Place item here to pass down,Đặt vật phẩm vào đây để truyền lại
+Place item here to recover gems,Đặt vật phẩm vào đây để lấy lại ngọc
+Play a Game on the Internet\n( not available in demo ),Chơi trên Internet\n( không có trong bản demo )
+Play a Game on the Local Network\n( not available in demo ),Chơi qua mạng LAN\n( không có trong bản demo )
+Player / ,Người chơi / 
+Please enter the account name,Vui lòng nhập tên tài khoản
+Please try saving your settings again.,Vui lòng thử lưu cài đặt lại.
+Please! Help me! I can't hold these things off by myself!,Làm ơn! Giúp tôi! Một mình tôi không cầm cự nổi lũ này!
+"Please! I need your help!\n\nSome thugs took all my money! I was coming back along the trading road, and these, these thugs just came out of nowhere! They threatened me with their swords, and then they took my |cFFEAAA15cash box|u! Oh, my father's going to kill me when he finds out!\n\nCan you try to get it back for me? I'll reward you if you do!","Làm ơn! Tôi cần bạn giúp!\n\nMấy tên côn đồ lấy hết tiền của tôi! Tôi đang trên đường thương mại trở về thì bọn chúng, bọn côn đồ đó, từ đâu xông ra! Chúng dọa tôi bằng kiếm rồi cướp |cFFEAAA15hộp tiền|u của tôi! Ôi, cha tôi mà biết thì giết tôi mất!\n\nBạn lấy lại giúp tôi được không? Tôi sẽ thưởng cho bạn!"
+"Please, take this, as a token of my gratitude!","Xin hãy nhận lấy, để tỏ lòng biết ơn của tôi!"
+"Please, you must go to the mesa to the north and retrieve the Focus!","Làm ơn, bạn phải đến cao nguyên phía bắc và lấy lại Focus!"
+Pocket,Túi
+Points Remaining,Điểm còn lại
+"Poison damage has a chance to randomly |cFFFFBA00Poison|u enemies, reducing their armor and damage dealing by 33% for 3 to 5 seconds.","Sát thương độc có cơ hội ngẫu nhiên |cFFFFBA00Đầu độc|u kẻ địch, giảm giáp và sát thương gây ra của chúng 33% trong 3 đến 5 s."
+Poison the spider nests.,Đầu độc các tổ nhện.
+Portal to Estherian City,Cổng đến Estherian City
+Pow,Bụp
+Power Source,Nguồn năng lượng
+Press 'Destroy' to destroy gems,Nhấn 'Phá' để phá ngọc
+Press 'Enchant' to receive a random effect,Nhấn 'Phù phép' để nhận một hiệu ứng ngẫu nhiên
+Press 'Recover' to recover gems,Nhấn 'Lấy lại' để lấy lại ngọc
+Press 'Retire' to pass down Heirloom,Nhấn 'Nghỉ hưu' để truyền lại Gia bảo
+Prestigious,Danh giá
+Prison Caravan,Prison Caravan
+Professor,Giáo sư
+Prominent,Có tiếng
+Protect the Crystals From\nthe Goblin Hordes!,Bảo vệ các pha lê khỏi\nđám Goblin!
+Provides a resistance to slowing and immobilizing effects.  Only one Willpower spell may be equipped at a time.,Kháng hiệu ứng làm chậm và giam chân. Mỗi lúc chỉ trang bị được một phép Ý chí.
+Purchase,Mua
+Purchase Shovel\n|cFFEAAA15(1000 Gold)|u,Mua xẻng\n|cFFEAAA15(1000 vàng)|u
+Purchase Shovel\n|cFFEAAA15(5 Crab Legs)|u,Mua xẻng\n|cFFEAAA15(5 càng cua)|u
+Put the lotion in the bucket!,Đổ kem dưỡng vào xô!
+Pya,Pya
+Quality,Chất lượng
+Quatermass and the Pit,Quatermass and the Pit
+"Railman shifts into overdrive, gaining a large speed bonus for a short duration.  Afterwards the Railman is slowed while his armor recharges","Railman tăng tốc tối đa, nhận thưởng tốc độ lớn trong thời gian ngắn. Sau đó Railman bị chậm lại trong lúc giáp nạp lại năng lượng"
+Ramsey,Ramsey
+Recognized,Được công nhận
+Recover,Lấy lại
+"Reduces the purchase prices at Merchants, Enchanters, and Gamblers. Improves the sale prices of your own goods.  Only one Barter spell may be equipped at a time.","Giảm giá mua ở Thương nhân, Thợ phù phép và Tay cờ bạc. Tăng giá bán đồ của bạn. Mỗi lúc chỉ trang bị được một phép Mặc cả."
+Reload Area,Tải lại khu vực
+Remarkable,Đáng chú ý
+Remember to |cFFFFBA00feed Fish to your Pet!|u It will make your pet stronger and give you a critical combat boost when the going gets tough. Look for fishing holes in the wilderness.,Nhớ |cFFFFBA00cho thú cưng ăn Cá!|u Nó sẽ giúp thú cưng mạnh hơn và cho bạn lợi thế chiến đấu then chốt lúc nguy cấp. Hãy tìm các hố câu cá ngoài hoang dã.
+Renowned,Vang danh
+"Replay Mode: It appears you have found my body.  Very good.  This is where my memories are stored including the locations of multiple caches of treasure.  I could share these with you, if you would help me reacquire the rest of my components.\n\nWe should begin with my Cognition Linkage.  Without that, I won't be able to do much more than repeat this message.  My sensors tell me it is somewhere nearby.  Find it and reinstall it, and I will direct you to one of those treasure troves.","Chế độ phát lại: Có vẻ bạn đã tìm thấy thân thể của tôi. Rất tốt. Đây là nơi lưu trữ ký ức của tôi, gồm cả vị trí của nhiều kho báu cất giấu. Tôi có thể chia sẻ với bạn, nếu bạn giúp tôi lấy lại các bộ phận còn lại.\n\nTa nên bắt đầu với Cognition Linkage của tôi. Thiếu nó, tôi chẳng làm được gì hơn ngoài lặp lại lời nhắn này. Cảm biến cho biết nó ở đâu đó gần đây. Hãy tìm và lắp lại, tôi sẽ chỉ cho bạn một trong những kho báu đó."
+Research Adrenal Glands!,Nghiên cứu tuyến thượng thận!
+Respected,Được nể trọng
+Restart and Install,Khởi động lại và cài đặt
+Resurrect,Hồi sinh
+"Resurrect at the entrance to this area, but lose [GOLD] Gold.","Hồi sinh ở lối vào khu vực này, nhưng mất [GOLD] vàng."
+"Resurrect at the entrance to this floor, but lose [GOLD] Gold.","Hồi sinh ở lối vào tầng này, nhưng mất [GOLD] vàng."
+"Resurrect here, but lose [GOLD] Gold.","Hồi sinh tại chỗ, nhưng mất [GOLD] vàng."
+"Resurrect here, but lose [XP] Experience and [FAME] Fame.","Hồi sinh tại chỗ, nhưng mất [XP] kinh nghiệm và [FAME] danh vọng."
+Resurrect in town and lose nothing.,Hồi sinh ở thị trấn và không mất gì.
+Retire,Nghỉ hưu
+Retired,Đã nghỉ hưu
+Return To Town,Về thị trấn
+Return To Zeryphesh,Về Zeryphesh
+Return to Blightbogs,Quay lại Blightbogs
+Return to Surface,Lên mặt đất
+Return to The Blightbogs,Quay lại The Blightbogs
+Return to normal,Trở lại bình thường
+Reveals the properties of an unidentified item.,Hiện thuộc tính của một vật phẩm chưa giám định.
+Rhea,Rhea
+Right hand,Tay phải
+Right pet tag,Thẻ thú cưng phải
+Right-click to equip,Nhấp chuột phải để trang bị
+Ring 1,Nhẫn 1
+Ring 2,Nhẫn 2
+Ripley,Ripley
+Rooty,Rooty
+Round One,Vòng một
+Round Two,Vòng hai
+Sadwa Mesa,Sadwa Mesa
+Satchel,Túi đeo
+School of Warsnouts,Đàn cá Warsnout
+Scout,Trinh sát
+Scrap,Phế liệu
+Sea Chest,Rương biển
+"Select a skill to inspect its current rank, next rank and requirements.\n\nUse the original school tabs to explore your class.","Chọn một kỹ năng để xem bậc hiện tại, bậc kế tiếp và yêu cầu.\n\nDùng các thẻ trường phái gốc để khám phá lớp nhân vật của bạn."
+Selected item,Vật phẩm đã chọn
+Sell the following carried pet items? Equipped items stay.\nTotal gold: ,Bán các vật phẩm thú cưng đang mang sau đây? Đồ đang trang bị được giữ lại.\nTổng vàng: 
+Send pet to town?\nAll carried items except equipped and quest items will be sold.\nOrders are delivered to your backpack.\nPrepaid gold: ,Gửi thú cưng về thị trấn?\nMọi vật phẩm đang mang trừ đồ trang bị và đồ nhiệm vụ sẽ bị bán.\nĐồ đặt mua được giao vào ba lô của bạn.\nVàng trả trước: 
+Sentinal Pistol,Súng lục Sentinal
+Sepulcher of Sorrows,Sepulcher of Sorrows
+Settings could not be saved,Không lưu được cài đặt
+Settings saved,Đã lưu cài đặt
+Shark Frenzy,Cá mập cuồng loạn
+Sherlock,Sherlock
+Shift-click to buy,Shift-click để mua
+Shift-click to sell,Shift-click để bán
+Shift-click to transfer,Shift-click để chuyển
+Shoulders,Vai
+Sign in with TapTap,Đăng nhập bằng TapTap
+Skills/Spells Cast,Kỹ năng/phép đã dùng
+Skull Hollow,Skull Hollow
+Skylar,Skylar
+Slavers Den,Hang của bọn buôn nô lệ
+Slavers' Camp,Slavers' Camp
+Slowest Attack Speed,Tốc đánh chậm nhất
+Small Treasure Chest,Rương báu nhỏ
+"So what kind of monster was it? I never saw it ... I was too busy running.\n\nWhat? No monster? But, then, why would those soldiers say there was one ... unless ...\n\nSay, you don't think they were lying to me, do you?\n\nWait! You don't think they weren't really soldiers, do you?\n\nI am so gullible.","Vậy đó là quái vật gì? Tôi có thấy đâu... tôi còn mải chạy.\n\nGì cơ? Không có quái vật nào? Nhưng vậy sao mấy người lính đó lại bảo có... trừ khi...\n\nNày, bạn không nghĩ là họ lừa tôi chứ?\n\nKhoan! Bạn không nghĩ họ thật ra chẳng phải lính chứ?\n\nTôi đúng là cả tin quá."
+"So, yeah. I'm a dealer in ... ""antiquities,"" like. See? This and that, nothing special. ""Estate"" stuff, you might say. I deal with anybody's got an ... antiquity ... what they don't need no more, right? They're not usin' it anymore, so I sell it for 'em.\n\nOnly sometimes I have to deal with people what can't be trusted, if you know what I mean. I dig stuff up, sell it on to these people, and pocket a small ... ""commission,"" like.\n\nBut my latest, well, ""buyers"" ... these guys don't understand how business works. They took my ... |cFFEAAA15antiquity|u ... and didn't pay me!\n\nThink you can convince them to hand over my ... antiquity? I'll pay you good money ...","Thế này nhé. Tôi buôn... ""đồ cổ"" ấy mà. Thấy chưa? Cái này cái kia, chẳng có gì đặc biệt. Đồ ""di sản"", có thể nói vậy. Tôi giao dịch với bất kỳ ai có... đồ cổ... mà họ không cần nữa, hiểu không? Họ đâu có dùng nữa, nên tôi bán hộ thôi.\n\nChỉ là đôi khi tôi phải làm ăn với hạng người không tin được, hiểu ý tôi chứ. Tôi đào đồ lên, bán lại cho mấy kẻ đó, rồi bỏ túi chút... ""hoa hồng"" ấy mà.\n\nNhưng mấy ""khách mua"" mới nhất của tôi... bọn chúng chẳng hiểu làm ăn là gì. Chúng lấy... |cFFEAAA15đồ cổ|u... của tôi mà không trả tiền!\n\nBạn nghĩ có thuyết phục được chúng giao lại... đồ cổ của tôi không? Tôi sẽ trả bạn hậu hĩnh..."
+"So, you're going after the Alchemist?  I might be able to help you.  I'm a botanist, serving the Empire by gathering various Ember-infused plants.  And I've found a virtual treasure trove of |cFFD1FF7AEmber Truffles|u, down in the |cFFD1FF7AMuckery|u but some of them have already attained sentience, and that's making it difficult for me to gather them.\n\nIf you can bring me, say, a dozen |cFFD1FF7AEmber Truffles|u, I'll keep ten for the Empire, and I'll use the other two to make a |cFFD1FF7ASuper Mana Potion|u for you.  Do we have a deal?","Vậy bạn đang truy đuổi tên Alchemist à? Có lẽ tôi giúp được. Tôi là nhà thực vật học, phục vụ Đế quốc bằng việc thu thập các loại cây nhiễm Ember. Tôi vừa tìm thấy cả một kho báu |cFFD1FF7AEmber Truffle|u ở dưới |cFFD1FF7AMuckery|u, nhưng vài cây đã có tri giác, khiến tôi khó mà hái được.\n\nNếu bạn mang về cho tôi, chẳng hạn, một tá |cFFD1FF7AEmber Truffle|u, tôi sẽ giữ mười cây cho Đế quốc, còn hai cây kia tôi sẽ làm một |cFFD1FF7ABình mana siêu cấp|u cho bạn. Thỏa thuận nhé?"
+Some equipment can only be used if you meet level or stat requirements. Requirements you don't currently meet are displayed in red.,Một số trang bị chỉ dùng được khi bạn đạt yêu cầu cấp hoặc chỉ số. Các yêu cầu bạn chưa đạt được hiển thị màu đỏ.
+Soul Basin,Bồn linh hồn
+Spawn Punchbag,Tạo bao cát
+Spawn Skeletons,Tạo bộ xương
+Spawn a railman charge,Tạo một charge railman
+"Spearing all enemies within 6 meters, you draw them swiftly into melee range.","Xiên mọi kẻ địch trong 6 m, bạn kéo chúng thật nhanh vào tầm cận chiến."
+Spooky,Rùng rợn
+Sputnik,Sputnik
+Start Halfway Through,Bắt đầu từ giữa chặng
+Start in Third Area,Bắt đầu ở khu vực thứ ba
+Stay Close to Raise the Totems,Đứng gần để dựng các cột Totem
+Stay Warm to Survive,Giữ ấm để sống sót
+Stay Within the Light,Ở trong vùng sáng
+Steam Stats:,Thống kê Steam:
+Steamer Trunk,Rương hơi nước
+Step into darkness,Bước vào bóng tối
+Step into darkness ...,Bước vào bóng tối...
+Storm Armory,Kho vũ khí Bão tố
+Stygian Aerie Approach,Stygian Aerie Approach
+Success!,Thành công!
+Survive in the Arena,Sống sót trong đấu trường
+Survive the Attack,Sống sót qua đợt tấn công
+Tabitha,Tabitha
+TapTap Log In,Đăng nhập TapTap
+Thank the Guardians! I thought I was doomed to a life of slavery ...,Tạ ơn các Guardian! Tôi cứ tưởng mình phải làm nô lệ cả đời...
+"Thank you for your help.  The others are too injured to go on, so it falls to me to stay here and guard them, in addition to the Ambassador.","Cảm ơn bạn đã giúp đỡ. Những người khác bị thương quá nặng không đi tiếp được, nên tôi phải ở lại đây canh giữ họ, cùng với Ambassador."
+Thank you for your understanding and support!,Cảm ơn sự thông cảm và ủng hộ của bạn!
+Thanks again for your help!,Một lần nữa cảm ơn bạn đã giúp!
+The Alchemist,The Alchemist
+The Artificer,The Artificer
+The Beast Warrens,The Beast Warrens
+"The Berserker drives a glacial spike into his foes. The spike explodes after 2 seconds, dealing ice damage to nearby enemies, freezing them, and reducing ice resistance.\n\nDriving a second glacial spike into the first causes them to simultaneously shatter, increasing damage and affecting a larger area.","Berserker cắm một mũi gai băng vào kẻ địch. Mũi gai phát nổ sau 2 s, gây sát thương băng lên kẻ địch gần đó, đóng băng chúng và giảm kháng băng.\n\nCắm mũi gai băng thứ hai vào mũi thứ nhất khiến cả hai cùng vỡ tung, tăng sát thương và mở rộng vùng ảnh hưởng."
+The BlightBogs,The BlightBogs
+The Bone Clutch,The Bone Clutch
+The Cairn Pit,The Cairn Pit
+The Clockwork Core,The Clockwork Core
+The Downfalls,The Downfalls
+The Dwarven Labs,The Dwarven Labs
+The Embercraft,The Embercraft
+The Empty Quarter,The Empty Quarter
+The Forgotten Halls,The Forgotten Halls
+The Gorgon,The Gorgon
+The Grand Regent,The Grand Regent
+The Grand Regent is dead?  The plague turned him into a host for a Nether-Beast?  I ... I ... This is too much!,Grand Regent đã chết? Dịch bệnh biến ông ta thành vật chủ cho một Nether-Beast? Tôi... tôi... Thế này thì quá sức chịu đựng!
+The Haunted Quarter,The Haunted Quarter
+The Honored Dead did so much for us when they were alive ... we should not treat them with disrespect now that they are dead!\n\nThe Tranquil Censer would put them to rest again ... if only I had not dropped it!  Are you sure you cannot find it?,Các Honored Dead đã làm rất nhiều cho chúng ta khi còn sống... chúng ta không nên bất kính với họ khi họ đã khuất!\n\nTranquil Censer sẽ giúp họ yên nghỉ lần nữa... giá mà tôi không làm rơi nó! Bạn chắc là không tìm thấy nó chứ?
+The King In Masks,The King In Masks
+The Luminous Arena,The Luminous Arena
+The Outlander hurls a spinning Glaive that seeks out foes and triggers a swirling vortex that draws enemies in.,Outlander ném một chiếc Glaive xoay tròn tự tìm kẻ địch và tạo ra một cơn lốc xoáy hút kẻ địch vào.
+"The Railman's armor primes its ember core to split, emitting vast amounts of energy.  Gravitational bursts are generated as a side effect.  (Channeled Spell) (Does not consume charge meter)","Giáp của Railman kích lõi ember tách ra, phóng ra lượng năng lượng khổng lồ. Các vụ nổ trọng lực xuất hiện như tác dụng phụ. (Phép vận công) (Không tiêu thanh charge)"
+"The Railman's armor pulses shockwaves for a time, reducing attack and movement speed of enemies around him","Giáp của Railman phát sóng chấn động trong một lúc, giảm tốc đánh và tốc chạy của kẻ địch quanh anh ta"
+The Rot Gardens,The Rot Gardens
+The Rules of the Game,Luật chơi
+The Shining Censer,The Shining Censer
+The Ship Graveyard,The Ship Graveyard
+The Siege Guardian,The Siege Guardian
+The Swarmstacks,The Swarmstacks
+The Temple Steppes\nvia\nThe Path of the Honored Dead,The Temple Steppes\nqua\nThe Path of the Honored Dead
+"The ancient standard of your tribe imbues you and your allies with increased evasion, resistance to knockback, and increased charge gain while within its 9 meter influence.","Lá cờ cổ của bộ tộc ban cho bạn và đồng minh thêm né tránh, kháng hất văng và tăng tích charge khi ở trong phạm vi ảnh hưởng 9 m."
+"The bone-cracking cold of the north expands outward from you, slowly sapping the life of all foes within 16 meters.","Cái lạnh thấu xương của phương bắc lan ra từ bạn, từ từ rút sinh lực mọi kẻ địch trong 16 m."
+"The damage you do is reduced by your target's |cFFFFBA00Armor|u; more Armor means less damage.  Attacks can score a |cFFFFBA00Critical Hit|u, doing extra damage. Check the |cFFFFBA00Arcane Statistics|u panel  for more combat details. ","Sát thương bạn gây ra bị giảm bởi |cFFFFBA00Giáp|u của mục tiêu; càng nhiều Giáp thì càng ít sát thương. Đòn đánh có thể gây |cFFFFBA00Chí mạng|u, tăng thêm sát thương. Xem bảng |cFFFFBA00Chỉ số huyền bí|u để biết thêm chi tiết chiến đấu. "
+"The earth is sundered and 5 geysers burst forth at the target location, blinding and damaging foes with superheated air and water.","Mặt đất nứt toác và 5 mạch nước phun trào ở vị trí mục tiêu, làm mù và gây sát thương kẻ địch bằng hơi nước và nước siêu nóng."
+The new account will reset the friend list and will not affect existing local save progress.,Tài khoản mới sẽ đặt lại danh sách bạn bè và không ảnh hưởng đến tiến trình lưu cục bộ hiện có.
+The only thing harder than steel is cold steel.,Thứ duy nhất cứng hơn thép là thép lạnh.
+"The shadow wolf spirit overtakes you! While the skill remains active, you dash continuously through foes, leaving them bleeding in your wake.","Linh hồn sói bóng tối nhập vào bạn! Khi kỹ năng còn hiệu lực, bạn lướt liên tục xuyên qua kẻ địch, để lại chúng chảy máu sau lưng."
+The spark to make things work ... and fire to make things die.,Tia lửa để vận hành mọi thứ... và ngọn lửa để kết liễu mọi thứ.
+There are more goblins over there!,Còn nhiều goblin đằng kia nữa!
+This character is no longer available. Choose a character to continue.,Nhân vật này không còn khả dụng. Hãy chọn một nhân vật để tiếp tục.
+This is the |cFFFFBA00Enchantment interface|u. Place items here and pay the fee to receive random enchantments. But remember: There's a chance that all of your item's enchantments will be removed.,Đây là |cFFFFBA00giao diện Phù phép|u. Đặt vật phẩm vào đây và trả phí để nhận phù phép ngẫu nhiên. Nhưng nhớ rằng: có khả năng mọi phù phép của vật phẩm sẽ bị xóa.
+This is the |cFFFFBA00Gambling interface|u. All of the merchant's items have unknown properties; you'll have to purchase them to find out what they do. Every item is guaranteed to be magical.,Đây là |cFFFFBA00giao diện Đánh bạc|u. Mọi vật phẩm của thương nhân đều có thuộc tính ẩn; bạn phải mua mới biết chúng làm gì. Mọi vật phẩm đều chắc chắn là đồ phép.
+"This is the |cFFFFBA00Transmutation interface|u. Place items here and attempt to combine them with the transmute button. There are many recipes for transmuting items, so try different combinations.","Đây là |cFFFFBA00giao diện Biến đổi|u. Đặt vật phẩm vào đây và thử kết hợp chúng bằng nút biến đổi. Có nhiều công thức biến đổi vật phẩm, hãy thử các tổ hợp khác nhau."
+This is your |cFFFFBA00Shared Stash|u. Placing items here makes them accessible to other characters you have created.,Đây là |cFFFFBA00Kho đồ chung|u của bạn. Vật phẩm đặt ở đây sẽ dùng được cho các nhân vật khác bạn đã tạo.
+"This is your |cFFFFBA00Stash|u. You can place items here for long-term storage. If your inventory is getting full, offload some artifacts here.","Đây là |cFFFFBA00Kho đồ|u của bạn. Bạn có thể cất vật phẩm ở đây lâu dài. Nếu túi đồ sắp đầy, hãy dỡ bớt cổ vật vào đây."
+Three Sisters,Three Sisters
+"Throw a flask containing a virulent disease, which rapidly propagates betweenfoes.","Ném một bình chứa dịch bệnh độc hại, lây lan nhanh giữa các kẻ địch."
+Tiger Lilly,Tiger Lilly
+Time Expired,Hết giờ
+To Crows Pass,Đến Crows Pass
+To Drigung Grotto,Đến Drigung Grotto
+To Echo Pass,Đến Echo Pass
+To Frosted Hills\nvia\nCrows Pass,Đến Frosted Hills\nqua\nCrows Pass
+To Haunted Quarter,Đến Haunted Quarter
+To Imperial Camp,Đến Imperial Camp
+To Jehannum,Đến Jehannum
+To Mapworks,Đến Mapworks
+To Middenmine,Đến Middenmine
+To Ossean Wastes,Đến Ossean Wastes
+To Path of the Honored Dead,Đến Path of the Honored Dead
+To Plunder Cove,Đến Plunder Cove
+To Rivenskull Gorge,Đến Rivenskull Gorge
+To Salt Barrens,Đến Salt Barrens
+To Sundered Battlefield,Đến Sundered Battlefield
+To Swarm Point,Đến Swarm Point
+To Tarroch's Rift,Đến Tarroch's Rift
+To Tarroch's Tomb,Đến Tarroch's Tomb
+To The Blightbogs,Đến The Blightbogs
+To The Broken Mines,Đến The Broken Mines
+To The Broken Mines\nvia\nThe Minehead,Đến The Broken Mines\nqua\nThe Minehead
+To The Emberscratch Mines,Đến The Emberscratch Mines
+To The Emberworks,Đến The Emberworks
+To The Empty Quarter,Đến The Empty Quarter
+To The Enclave,Đến The Enclave
+To The Forsaken Vaults,Đến The Forsaken Vaults
+To The Frosted Hills,Đến The Frosted Hills
+To The Rotting Crypt of Madness,Đến The Rotting Crypt of Madness
+To The Salt Barrens\nvia\nThe Empty Quarter,Đến The Salt Barrens\nqua\nThe Empty Quarter
+To The Stygian Aerie,Đến The Stygian Aerie
+To The Temple Steppes,Đến The Temple Steppes
+To The Undercurrents,Đến The Undercurrents
+To The Witherways,Đến The Witherways
+To Tower of the Moon,Đến Tower of the Moon
+To Wellspring Treasury,Đến Wellspring Treasury
+"To provide long-term and stable operations, the game account system is upgraded to TapTap login starting today. You need to register or sign in with the new account system to continue playing online mode.","Để vận hành lâu dài và ổn định, hệ thống tài khoản game được nâng cấp sang đăng nhập TapTap kể từ hôm nay. Bạn cần đăng ký hoặc đăng nhập bằng hệ thống tài khoản mới để tiếp tục chơi chế độ trực tuyến."
+To shared\nstash,Kho đồ\nchung
+Tolerated,Được dung thứ
+Tomb of Ligeia,Tomb of Ligeia
+Topper,Topper
+Travel to Estheria,Đi đến Estheria
+Travel to Zeryphesh,Đi đến Zeryphesh
+Tunic of Triangulation,Áo chẽn Tam giác đạc (Tunic of Triangulation)
+Twitch of the Death Nerve,Twitch of the Death Nerve
+Ultra Performance,Hiệu năng tối đa
+"Um ... I know this is a lot to ask, us being strangers ... but, um, I seem to have misplaced my |cFFEAAA15pocketwatch|u. It's about yea big, with a little windy thing on top, and, um, numbers ... on the face. Like, well ... a watch.\n\nI had it when I stopped to chat with those other fellows, earlier, but I don't remember seeing it after that. I must have dropped it.\n\nWait ... you don't think they stole it, do you?\n\nUm ... any chance you could go ask them ...? I'd go ... but they seemed kind of, um, mean.","Ừm... tôi biết đây là chuyện lớn, chúng ta lại là người lạ... nhưng, ừm, hình như tôi để lạc mất |cFFEAAA15đồng hồ bỏ túi|u. Nó to cỡ này, có cái núm vặn nho nhỏ trên đầu, và, ừm, mấy con số... trên mặt. Kiểu như... một cái đồng hồ.\n\nLúc dừng lại nói chuyện với mấy gã kia ban nãy tôi vẫn còn cầm nó, nhưng sau đó thì tôi không nhớ có thấy nữa. Chắc tôi làm rơi rồi.\n\nKhoan... bạn không nghĩ là họ lấy trộm nó chứ?\n\nỪm... bạn đi hỏi họ giúp tôi được không...? Tôi cũng định đi... nhưng trông họ hơi, ừm, dữ."
+Un-learn this spell,Bỏ học phép này
+Unable to connect to authentication server.,Không kết nối được máy chủ xác thực.
+Unable to disconnected,Không thể ngắt kết nối
+Unattainable,Không thể đạt được
+Underwater Webs,Mạng nhện dưới nước
+Unidentified items cannot be used-,Không thể dùng vật phẩm chưa giám định-
+Unlit Brazier,Lò lửa chưa thắp
+Unlit Campfire,Lửa trại chưa thắp
+Unrecognized,Vô danh
+Use an Identify Scroll to reveal enchantments or reach level,Dùng Cuộn giám định để hiện thuộc tính phù phép hoặc đạt cấp
+Valve,Van
+Vanquish your foes\nwith haste,Tiêu diệt kẻ thù\nthật nhanh
+Vault,Kho
+Vault_wall_crawler_spawner,Vault_wall_crawler_spawner
+Video,Video
+Violet,Violet
+WINTER WIDOW,WINTER WIDOW
+Waiting for TapTap authorization...,Đang chờ TapTap cấp quyền...
+Warp to Zeryphesh,Dịch chuyển đến Zeryphesh
+Warp to portal in,Dịch chuyển đến cổng ở
+Watchweald Approach,Watchweald Approach
+Watchweald Portal,Cổng Watchweald
+Water Guardian Palace,Cung điện Thủy hộ vệ
+Wave Four,Đợt bốn
+Wave Three,Đợt ba
+"Well, well!  Back so soon?  Oh, you don't have the tools yet ... \n\nWell, come back when you do!","Ồ kìa! Quay lại sớm thế? Ồ, bạn chưa có dụng cụ à...\n\nThôi, khi nào có thì quay lại nhé!"
+"Well, you look like you could help. I suppose you only speak some Vilderan barbarian language, don't you? So hard to find any translators out here, so far from the Empire ...\n\nHello! You help me! Okay? See? Help ... me. No speak! Okay! No speak? Just listen! ""Listen.""\n\nMe ... lose ... something. |cFFEAAA15Necklace|u! See? ""Neck. Lace."" Bandits ... take! Me ... want neck-lace back! See? You! Kill bandits ... get neck-lace! Bring neck-lace back! Me give money! ""Money."" Okay? You understand? ""Money?""\n\nGo on! Go, now! Go get necklace! ""Neck-lace!""","Chà, trông bạn có vẻ giúp được đấy. Chắc bạn chỉ nói được thứ tiếng Vilderan man rợ nào đó, phải không? Ở chốn xa Đế quốc thế này khó kiếm thông dịch viên lắm...\n\nChào! Bạn giúp tôi! Được không? Thấy chưa? Giúp... tôi. Không nói được! Được! Không nói? Cứ nghe! ""Nghe.""\n\nTôi... mất... đồ. |cFFEAAA15Dây chuyền|u! Thấy chưa? ""Dây. Chuyền."" Bọn cướp... lấy! Tôi... muốn dây-chuyền về! Thấy chưa? Bạn! Giết cướp... lấy dây-chuyền! Mang dây-chuyền về! Tôi trả tiền! ""Tiền."" Được không? Bạn hiểu chứ? ""Tiền?""\n\nĐi đi! Đi ngay! Đi lấy dây chuyền! ""Dây-chuyền!"""
+Well-Known,Có tiếng tăm
+Wellspring Approach,Wellspring Approach
+"When foes attack you, your armor has a chance to generate a defensive ""bubble"" around you that prevents further damage. The amount of damage this shield can absorb is equal to 200% of your Armor plus 100. While the Aegis is active, you also get 50% Knockback Resistance.","Khi kẻ địch tấn công bạn, giáp của bạn có cơ hội tạo ra một ""bong bóng"" phòng thủ quanh bạn, chặn thêm sát thương. Lượng sát thương khiên này hấp thụ được bằng 200% Giáp của bạn cộng 100. Khi Aegis còn hiệu lực, bạn cũng được 50% kháng hất văng."
+"When this skill is enabled, the engineer projects a gravity well that draws slowly enemies in, doing slight pulses of electric damage.","Khi bật kỹ năng này, engineer tạo ra một giếng trọng lực từ từ hút kẻ địch vào, gây những xung sát thương điện nhẹ."
+"When you are struck by a nearby enemy, your inner rage physically manifests and retaliates against that foe. Damage is equal to 120% of your weapon's DPS. Individual targets can only be hit once per second at most.","Khi bị kẻ địch gần đó đánh trúng, cơn thịnh nộ bên trong bạn hiện hình và phản đòn kẻ đó. Sát thương bằng 120% DPS vũ khí của bạn. Mỗi mục tiêu chỉ bị đánh tối đa một lần mỗi giây."
+"When you gain a level, remember to assign any points you may have earned to improve your player's attributes. These attributes increase damage and improve defenses.","Khi lên cấp, nhớ phân bổ số điểm nhận được để cải thiện thuộc tính nhân vật. Các thuộc tính này tăng sát thương và cải thiện phòng thủ."
+"When you hit a burning enemy, you do an additional burst of fire damage.","Khi đánh trúng kẻ địch đang cháy, bạn gây thêm một đợt sát thương lửa."
+"When you hit a frozen enemy, you do an additional burst of ice damage.","Khi đánh trúng kẻ địch đang đóng băng, bạn gây thêm một đợt sát thương băng."
+"When you hit a shocked enemy, you do an additional burst of lightning damage.","Khi đánh trúng kẻ địch đang bị sốc, bạn gây thêm một đợt sát thương sét."
+"When you hit a stunned target, an electrical surge helps finish the foe off. This ability cannot trigger more than one time per second.","Khi đánh trúng mục tiêu bị choáng, một luồng điện giúp kết liễu kẻ địch. Khả năng này không kích hoạt quá một lần mỗi giây."
+"When you hit a stunned target, you attach a sticky bomb that explodes three seconds later.  You can place a maximum of one bomb per second.","Khi đánh trúng mục tiêu bị choáng, bạn gắn một quả bom dính phát nổ sau ba giây. Bạn chỉ đặt được tối đa một quả bom mỗi giây."
+"When you hit foes with a melee weapon, you have a chance to direct excess energy into your weapon and then discharge it during attacks over the next 10 seconds. While supercharged you gain additional |c00ff9933Charge|u.","Khi đánh trúng kẻ địch bằng vũ khí cận chiến, bạn có cơ hội dồn năng lượng dư vào vũ khí rồi xả ra trong các đòn đánh trong 10 s tiếp theo. Khi siêu nạp, bạn nhận thêm |c00ff9933Charge|u."
+"When you kill an enemy, you have chance to freeze up to 4 additional enemies within a 7 meter radius.","Khi hạ một kẻ địch, bạn có cơ hội đóng băng thêm tối đa 4 kẻ địch trong bán kính 7 m."
+"When you slay an enemy, you have a chance to absorb enough energy to fill your |c00ff9933Charge|u bar. This ability cannot trigger more often than once every three seconds.","Khi hạ một kẻ địch, bạn có cơ hội hấp thụ đủ năng lượng để làm đầy thanh |c00ff9933Charge|u. Khả năng này không kích hoạt quá một lần mỗi ba giây."
+"When you use |c00ff9933Charge|u for skills, you regain some of your Health.","Khi dùng |c00ff9933Charge|u cho kỹ năng, bạn hồi lại một ít Máu."
+"Whenever you inflict a critical hit, up to two neighboring enemies may be savaged by a manifestation of your bloodlust.","Mỗi khi gây đòn chí mạng, tối đa hai kẻ địch kề bên có thể bị cơn khát máu của bạn hiện hình xé xác."
+"Whenever you land a critical strike with a melee weapon, you draw life essence from the carnage, healing your wounds.","Mỗi khi đánh chí mạng bằng vũ khí cận chiến, bạn hút tinh chất sự sống từ cuộc tàn sát, chữa lành vết thương."
+"While active, attacks inflict an elemental resistance debuff.","Khi kích hoạt, đòn đánh gây hiệu ứng giảm kháng nguyên tố."
+Whirlpool of Fate,Xoáy nước định mệnh
+Whisper sent.,Đã gửi tin nhắn riêng.
+Widely Known,Được biết đến rộng rãi
+Widowmaker Woods,Widowmaker Woods
+Winston,Winston
+"Wow! They actually gave it back to you? That's amazing! I was sure they'd deny they had it ... or at least put up a fight ... oh.\n\nWell, um ... how about I give you a reward, for returning my watch?","Chà! Họ chịu trả lại cho bạn thật à? Tuyệt quá! Tôi cứ tưởng họ sẽ chối là không có... hoặc ít ra cũng đánh nhau một trận... ồ.\n\nỪm, vậy... tôi thưởng bạn chút gì vì đã mang đồng hồ về nhé?"
+Wrong Password,Sai mật khẩu
+"Yeah, that's the thing! Medallion, like. Bit dirty, but that's the way of antiquities, ain't it? People leave 'em lying around, in old boxes, forget all about 'em. Nasty business, but no sense lettin' a prize like this go to waste, eh?","Đúng rồi, chính nó! Huy chương ấy mà. Hơi bẩn, nhưng đồ cổ là vậy, phải không? Người ta để chúng lăn lóc, trong mấy cái hộp cũ, rồi quên béng. Chuyện chẳng hay ho gì, nhưng chẳng lý gì để một món quý thế này bị phí, nhỉ?"
+Yeti,Yeti
+"You ... friend! Me ... friend! You ... kill ... bandits! Me ... not bandit! You no kill ... me! See? No ... kill ... me!\n\nWell, lucky that seems to have sunk in, at any rate.","Bạn... bạn bè! Tôi... bạn bè! Bạn... giết... cướp! Tôi... không phải cướp! Bạn đừng giết... tôi! Thấy chưa? Đừng... giết... tôi!\n\nChà, may mà có vẻ nó đã hiểu ra."
+"You are a master of accurate shooting, and can more precisely target your enemies' vital areas.","Bạn là bậc thầy bắn chính xác, có thể nhắm chuẩn hơn vào điểm yếu chí mạng của kẻ địch."
+"You are trying to buy an item that you cannot use yet, either because you are not high enough level, or don't meet the stat requirements. Any requirements you don't meet are displayed in red text.","Bạn đang mua một vật phẩm chưa dùng được, vì chưa đủ cấp hoặc chưa đạt yêu cầu chỉ số. Các yêu cầu chưa đạt được hiển thị bằng chữ đỏ."
+You bind a group of foes within a 5 meter radius of your target location. All your subsequent melee attacks transfer a percentage of damage to all shadowbound targets.,Bạn trói một nhóm kẻ địch trong bán kính 5 m quanh vị trí mục tiêu. Mọi đòn cận chiến sau đó của bạn truyền một phần trăm sát thương sang tất cả mục tiêu bị trói bóng.
+"You bind the lifeforce of all foes within 6 meters of the target. Upon their death, their life and mana are drawn to you or other players through 3 soul bolts. Stated health and mana recovery is per soul bolt.","Bạn trói sinh lực của mọi kẻ địch trong 6 m quanh mục tiêu. Khi chúng chết, máu và mana của chúng được hút về bạn hoặc người chơi khác qua 3 tia linh hồn. Lượng máu và mana hồi được ghi là cho mỗi tia linh hồn."
+"You call down burning cinders from the sky over a 15 meter radius, setting foes alight and increasing their susceptability to fire damage. Firestorm gains no |c00ff9933Charge|u.","Bạn gọi than hồng cháy rực từ trời xuống trong bán kính 15 m, đốt cháy kẻ địch và khiến chúng dễ chịu sát thương lửa hơn. Bão lửa không tích |c00ff9933Charge|u."
+"You call down lightning from the heavens, blasting nearby foes with multiple storm bolts. While casting Lightning Storm, you take reduced damage.","Bạn gọi sét từ trời xuống, đánh kẻ địch gần đó bằng nhiều tia bão. Khi thi triển Bão sét, bạn nhận ít sát thương hơn."
+"You call down shards of ice from the sky, pummeling foes within a 15 meter radius. Hailstorm gains no |c00ff9933Charge|u.","Bạn gọi những mảnh băng từ trời rơi xuống, dội vào kẻ địch trong bán kính 15 m. Hailstorm không tích |c00ff9933Charge|u."
+"You call forth a shadow hex protecting you from ranged attackers. The shadowmantle can reflect damage back to the attackers, and it has a chance to blind them for 6 seconds.","Bạn triệu hồi một bùa bóng tối bảo vệ bạn khỏi đòn tầm xa. Áo choàng bóng tối có thể phản sát thương về kẻ tấn công, và có cơ hội làm chúng mù trong 6 s."
+"You call forth a terrifying Shadowling Brute at the target location, which lays waste to your enemies.","Bạn triệu hồi một Shadowling hộ pháp đáng sợ tại vị trí mục tiêu, tàn phá kẻ thù của bạn."
+You call forth a wall of thorned vines that prevent foes from approaching,Bạn triệu hồi một bức tường dây leo gai ngăn kẻ địch tiến lại gần
+You call forth an ice shield which reflects projectile missiles back at attackers. You also have a chance to gain 10% of your |c00ff9933Charge Bar|u when the shield is struck. The shield lasts for 10 seconds.,Bạn triệu hồi một khiên băng phản đạn về phía kẻ tấn công. Bạn cũng có cơ hội nhận 10% |c00ff9933thanh Charge|u khi khiên bị đánh trúng. Khiên tồn tại 10 s.
+"You can't find it? But ... if I return without it, I'll be banished!","Bạn không tìm được à? Nhưng... nếu tôi về tay không, tôi sẽ bị trục xuất!"
+You cannot retire until you reach level,Bạn không thể nghỉ hưu cho đến khi đạt cấp
+You caught nothing!,Bạn không câu được gì!
+You channel a potent blast of energy through your shield up to 6 meters away. Damage is derived from your shield's Armor value. Initial physical damage is tripled and the blast range is increased to 9 meters with one |c00ff9933Charge|u. ,"Bạn dồn một luồng năng lượng mạnh qua khiên, xa tối đa 6 m. Sát thương dựa trên chỉ số Giáp của khiên. Với một |c00ff9933Charge|u, sát thương vật lý ban đầu tăng gấp ba và tầm nổ tăng lên 9 m. "
+"You channel the frigid north winds to unleash a blast of icy breath, which immobilizes enemies and makes them more susceptible to damage. The blast reaches 5 meters at a 90 degree angle.","Bạn hút gió bắc lạnh giá để phun ra một luồng hơi thở băng, giam chân kẻ địch và khiến chúng dễ chịu sát thương hơn. Luồng thổi xa 5 m theo góc 90 độ."
+"You coat your projectiles with Venom Ember, giving them a chance to explode on impact and poison nearby foes.","Bạn tẩm Venom Ember lên đạn, cho chúng cơ hội phát nổ khi va chạm và đầu độc kẻ địch gần đó."
+"You coat your weapons with a venomous agent. If an enemy is killed, there is a chance it will explode in a 6 meter cloud of poison, damaging enemies that come into contact with it. ","Bạn tẩm độc lên vũ khí. Nếu một kẻ địch bị hạ, có cơ hội nó nổ thành đám mây độc 6 m, gây sát thương kẻ địch chạm vào."
+You construct a powerful Sledgebot to pulverize your foes.,Bạn chế tạo một Robot búa tạ mạnh mẽ để nghiền nát kẻ thù.
+You create 4 giant pillars of intense flame that seek out and immolate nearby foes. Blazing Pillar is good at building |c00ff9933Charge|u.,Bạn tạo ra 4 cột lửa dữ dội tự tìm và thiêu rụi kẻ địch gần đó. Blazing Pillar tích |c00ff9933Charge|u rất tốt.
+"You create a concentrated sphere of heat, which suddenly expands outward in a devastating 4 meter blast.","Bạn tạo ra một quả cầu nhiệt cô đặc, đột ngột bùng ra thành vụ nổ 4 m hủy diệt."
+You create and deploy a slowly mobile cannon. The cannon lasts for 30 seconds and fires every 4 seconds for 180% of your weapon's DPS.,"Bạn chế tạo và triển khai một khẩu pháo di chuyển chậm. Pháo tồn tại 30 s, bắn mỗi 4 s với 180% DPS vũ khí của bạn."
+"You curse your ammunition, causing it to split into 3 shards upon impact, which seek additional targets.","Bạn nguyền đạn dược, khiến chúng vỡ thành 3 mảnh khi va chạm và tự tìm thêm mục tiêu."
+You curse your projectiles with shadow magic that has a chance of converting slain enemies into Shadowling bats that fight for you for ten seconds. Death Ritual improves Shadowling summon duration and attack damage.,"Bạn nguyền đạn bằng ma thuật bóng tối, có cơ hội biến kẻ địch bị hạ thành dơi Shadowling chiến đấu cho bạn trong mười giây. Nghi lễ tử thần tăng thời gian triệu hồi và sát thương của Shadowling."
+"You deliver a powerful overhand swing. With enough |c00ff9933Charge|u built up, Ember Hammer also increases in damage and range, at the cost of 1 |c00ff9933Charge|u.","Bạn tung một cú vung qua đầu cực mạnh. Khi tích đủ |c00ff9933Charge|u, Ember Hammer tăng thêm sát thương và tầm đánh, tiêu tốn 1 |c00ff9933Charge|u."
+"You deliver a powerful sidelong swing which channels ember energy into a wide, 270 degree arc, destroying shields. Ember Hammer does not gain |c00ff9933Charge|u.","Bạn tung một cú vung ngang cực mạnh, dồn năng lượng ember thành một cung rộng 270 độ, phá hủy khiên. Ember Hammer không tích |c00ff9933Charge|u."
+You deploy a small drone that assaults your enemies with a hail of gunfire for 60 seconds.,Bạn triển khai một drone nhỏ tấn công kẻ địch bằng mưa đạn trong 60 s.
+"You deploy a small drone that assaults your enemies with a hail of gunfire, firing 5 rounds per second. Each rank increases the bot's damage potential.","Bạn triển khai một drone nhỏ tấn công kẻ địch bằng mưa đạn, bắn 5 phát mỗi giây. Mỗi bậc tăng tiềm năng sát thương của bot."
+"You deploy a small drone that generates energy pulses, healing both you and your allies.","Bạn triển khai một drone nhỏ phát xung năng lượng, hồi máu cho cả bạn và đồng minh."
+"You deploy a small drone that heals you and your allies, provided you are within range.","Bạn triển khai một drone nhỏ hồi máu cho bạn và đồng minh, miễn là bạn ở trong tầm."
+"You deploy a trio of spider drones that charge the nearest foes and explode in a 3 meter radius. Upgraded mines do 20% more damage with a 5 meter radius, a 2 second stun, and electric damage over time.","Bạn triển khai bộ ba drone nhện lao vào kẻ địch gần nhất và phát nổ trong bán kính 3 m. Mìn nâng cấp gây thêm 20% sát thương với bán kính 5 m, choáng 2 s và sát thương điện theo thời gian."
+You deploy an immobilization drone which slows enemies within range of its beam. A maximum of 3 targets may be effected at once.,Bạn triển khai một drone giam chân làm chậm kẻ địch trong tầm tia. Tối đa 3 mục tiêu bị ảnh hưởng cùng lúc.
+"You draw energy from your enemies, potentially creating temporary ley-lines.  Channeled.","Bạn hút năng lượng từ kẻ địch, có thể tạo ra các ley-line tạm thời. Vận công."
+You draw wild northern lightning out of your weapon to create an electrical throwing axe with a range of 15 meters.,Bạn rút tia sét hoang dã phương bắc từ vũ khí để tạo một chiếc rìu ném bằng điện có tầm 15 m.
+You enter an enraged state during which your damage is amplified based on the number of foes within 4 meters. The rage lasts for 60 seconds.,"Bạn vào trạng thái phẫn nộ, sát thương được khuếch đại theo số kẻ địch trong 4 m. Cơn thịnh nộ kéo dài 60 s."
+"You execute a brutal series of slashes, inflicting three strikes on all foes within 4 meters. Enemy armor is weakened with each strike.","Bạn tung một loạt nhát chém tàn bạo, đánh ba lần lên mọi kẻ địch trong 4 m. Giáp kẻ địch bị suy yếu sau mỗi đòn."
+"You execute a fiery, spinning leap, up to 7 meters forward. Any foes hit along the way are knocked back and set aflame.","Bạn tung một cú nhảy xoay tròn rực lửa, lao tới tối đa 7 m. Kẻ địch trúng đòn trên đường bị hất văng và bốc cháy."
+"You fire a ball of condensed electrical energy, blasting nearby foes.","Bạn bắn một quả cầu năng lượng điện cô đặc, nổ tung kẻ địch gần đó."
+"You fire a channeled barrage of magma, piercing foes and setting them aflame. Range is 16 meters.","Bạn bắn một loạt dung nham liên tục, xuyên qua kẻ địch và đốt cháy chúng. Tầm 16 m."
+"You fire a cursed projectile that binds and immobilizes your target. Enemies within a 3.5 meter radius of your target have a secondary chance of also being entangled. Entangled foes are slowly crushed, taking damage over time.","Bạn bắn một phát đạn nguyền rủa trói và giam chân mục tiêu. Kẻ địch trong bán kính 3,5 m quanh mục tiêu cũng có cơ hội bị quấn theo. Kẻ địch bị quấn bị nghiền từ từ, chịu sát thương theo thời gian."
+"You fire a flurry of poisonous bolts skyward, which streak to earth in a 4 meter radius around the target location. The hail hits with 8 waves per flurry.","Bạn bắn một loạt tên độc lên trời, rơi xuống trong bán kính 4 m quanh vị trí mục tiêu. Mỗi loạt mưa tên đánh 8 đợt."
+"You fire a long-range, piercing projectile from your cannon. At higher ranks, the blast leaves foes more susceptible to further fire and physical damage.","Bạn bắn một phát đạn xuyên tầm xa từ khẩu pháo. Ở bậc cao, vụ nổ khiến kẻ địch dễ chịu thêm sát thương lửa và vật lý."
+You fire a rapid burst of projectiles that force enemies back and strip away their armor. The intial range is 7 meters.,Bạn bắn một loạt đạn nhanh đẩy lùi kẻ địch và lột giáp của chúng. Tầm ban đầu là 7 m.
+"You fire a trio of chaotic, ricocheting projectiles.",Bạn bắn ra bộ ba đạn hỗn loạn nảy bật.
+"You fling 9 piercing daggers in a wide arc, which poison and cripple many foes at once, reducing the damage they deal.","Bạn phóng 9 con dao xuyên theo một cung rộng, đầu độc và làm tàn phế nhiều kẻ địch cùng lúc, giảm sát thương chúng gây ra."
+"You found it! Capital!\n\nOh, right ... you have no idea what I'm saying, do you?\n\nOkay! You ... okay! Bring back necklace! Okay! Me give money! You give necklace ... me give money. Yes! Yes, you've got it!\n\nHonestly, you'd think you savages would at least try to learn a civilized language ...","Bạn tìm thấy rồi! Tuyệt vời!\n\nÀ phải... bạn chẳng hiểu tôi nói gì, đúng không?\n\nĐược! Bạn... được! Mang dây chuyền về! Được! Tôi trả tiền! Bạn đưa dây chuyền... tôi đưa tiền. Đúng! Đúng, bạn hiểu rồi đấy!\n\nThật tình, lũ mọi rợ các người ít ra cũng nên thử học một thứ tiếng văn minh chứ..."
+"You found some!  Oh, thank the gods. A few moments' work, and yes, there it is:  a healing poultice.  Now it will just take a little rest, and I'll be good as new.\n\nAs it turns out, you brought back more leaves than I needed.  So, here:  a Healing Poultice for you, as a reward.  Should you be badly injured, it'll set you right in no time!","Bạn tìm được rồi! Ôi, tạ ơn thần linh. Vài phút làm việc, và đây rồi: một miếng thuốc đắp chữa thương. Giờ chỉ cần nghỉ ngơi chút, tôi sẽ khỏe như mới.\n\nHóa ra bạn mang về nhiều lá hơn tôi cần. Vậy, đây: một miếng Healing Poultice cho bạn, làm phần thưởng. Nếu bị thương nặng, nó sẽ giúp bạn hồi phục ngay!"
+You generate a gravity well that slowly draws enemies toward you and damaging their armor in small pulses. This effect lasts for 20 seconds.,Bạn tạo ra một giếng trọng lực từ từ hút kẻ địch về phía bạn và bào mòn giáp của chúng bằng những xung nhỏ. Hiệu ứng kéo dài 20 s.
+"You have a passive 15% chance on being struck to gain a burst of speed, granting you the ability to attack faster or escape safely.  Once triggered, Adrenaline Rush has a 10 second cooldown.","Bạn có 15% cơ hội bị động khi bị đánh trúng để bộc phát tốc độ, giúp đánh nhanh hơn hoặc thoát thân an toàn. Sau khi kích hoạt, Adrenaline Rush có thời gian hồi 10 s."
+You have attained the rank of,Bạn đã đạt cấp bậc
+"You have retrieved the Tranquil Censer! Thank you!\n\nI can use the censer to purge the necromantic stain from the Path of the Honored Dead. Guardians willing, that should let the Honored Dead return to their tombs in peace.","Bạn đã lấy lại Tranquil Censer! Cảm ơn bạn!\n\nTôi có thể dùng lư hương để tẩy sạch vết nhơ chiêu hồn khỏi Path of the Honored Dead. Nếu các Guardian phù hộ, việc đó sẽ giúp các Honored Dead yên nghỉ trở lại trong mộ."
+"You have |cFFFFBA00completed a quest|u. To receive your reward, speak to the individual that gave you the quest; you can identify quest NPCs by the |cFFFFBA00?|u above their heads. You can speed things up by using a |cFFFFBA00Waypoint Portal Scroll|u to return directly to Town.","Bạn đã |cFFFFBA00hoàn thành một nhiệm vụ|u. Để nhận thưởng, hãy nói chuyện với người đã giao nhiệm vụ; bạn có thể nhận ra NPC nhiệm vụ nhờ dấu |cFFFFBA00?|u trên đầu họ. Bạn có thể đi nhanh hơn bằng cách dùng |cFFFFBA00Cuộn cổng dịch chuyển|u để về thẳng Thị trấn."
+"You howl in fury, filling nearby foes with terror. Affected foes are slowed and become less able to defend themselves for several seconds.","Bạn gầm lên giận dữ, khiến kẻ địch gần đó khiếp sợ. Kẻ địch bị ảnh hưởng bị làm chậm và khó tự vệ hơn trong vài giây."
+"You hurl a throwing glaive, slicing through your target, rebounding once to strike additional foes, and generating extra |c00ff9933Charge|u.","Bạn ném một chiếc glaive, xẻ qua mục tiêu, nảy lại một lần để đánh thêm kẻ địch, đồng thời tạo thêm |c00ff9933Charge|u."
+"You hurl a throwing glaive, which shatters on impact, damaging and slowing all foes within 4.5 meters.","Bạn ném một chiếc glaive vỡ tung khi va chạm, gây sát thương và làm chậm mọi kẻ địch trong 4,5 m."
+"You hurl forth a wave of ice shards, impaling and freezing foes in its path.","Bạn phóng ra một làn sóng mảnh băng, đâm xuyên và đóng băng kẻ địch trên đường đi."
+You hurl three gouts of flame that ignite the ground for 3 seconds and sometimes cause foes to stumble in panic as they burn. Firebombs gain no |c00ff9933Charge|u.,Bạn ném ba luồng lửa đốt cháy mặt đất trong 3 s và đôi khi khiến kẻ địch đang cháy hoảng loạn loạng choạng. Bom lửa không tích |c00ff9933Charge|u.
+"You hurl two flaming glaives that circle outward in concentric rings, slashing all foes in range and setting them alight.","Bạn ném hai chiếc glaive rực lửa bay vòng ra theo các vòng tròn đồng tâm, chém mọi kẻ địch trong tầm và đốt cháy chúng."
+"You hurl two long columns of icy shards, impaling and freezing foes in their path.","Bạn phóng ra hai cột mảnh băng dài, đâm xuyên và đóng băng kẻ địch trên đường đi."
+"You hurl your glaive, generating a whirlwind that cuts through foes and saps their health. The sandstorm travels 20 meters and generates 1.5% of your charge bar |c00ff9933Charge|u for every enemy hit.","Bạn ném glaive, tạo ra một cơn lốc cắt xuyên kẻ địch và rút máu chúng. Bão cát đi xa 20 m và tạo 1,5% thanh |c00ff9933Charge|u cho mỗi kẻ địch trúng đòn."
+You imbue your weapons with an electrical energy. This power can cause a lightning bolt to arc toward nearby targets when you strike a foe. The lightning can chain up to 2 times.,Bạn truyền năng lượng điện vào vũ khí. Sức mạnh này có thể phóng tia sét sang các mục tiêu gần đó khi bạn đánh trúng kẻ địch. Tia sét có thể nảy tối đa 2 lần.
+You imbue yourself with a bolstering aura which increases your elemental damages and resistances. Boon's benefits are also applied to any allies within 12 meters.,"Bạn tự ban cho mình một vầng hào quang cường hóa, tăng sát thương và kháng nguyên tố. Hiệu ứng của Boon cũng áp dụng cho mọi đồng minh trong 12 m."
+"You invoke an ancient curse that protects you and your allies from physical and elemental damage and reflects some damage back on your attackers. The Stone Pact lasts for twenty seconds, and any ally passing through the pact's area benefits from its effects for the listed duration.","Bạn khởi động một lời nguyền cổ bảo vệ bạn và đồng minh khỏi sát thương vật lý và nguyên tố, đồng thời phản một phần sát thương về kẻ tấn công. Khế ước đá kéo dài hai mươi giây, và bất kỳ đồng minh nào đi qua vùng khế ước đều được hưởng hiệu ứng trong thời gian ghi."
+"You invoke an ancient curse that slows your foes and undermines their defenses. The Blade Pact lasts for seven seconds, and any enemy passing through the pact's area suffers the effects for the listed duration.","Bạn khởi động một lời nguyền cổ làm chậm kẻ địch và làm suy yếu phòng thủ của chúng. Khế ước lưỡi kiếm kéo dài bảy giây, và bất kỳ kẻ địch nào đi qua vùng khế ước đều chịu hiệu ứng trong thời gian ghi."
+"You knock a single enemy back with a devastating strike. After a brief delay, the target explodes, damaging all foes within 4 meters.","Bạn hất văng một kẻ địch bằng một đòn hủy diệt. Sau một chút, mục tiêu nổ tung, gây sát thương mọi kẻ địch trong 4 m."
+"You knock foes back with a devastating strike, incapacitating them for a few seconds. If your foe dies from a Gut Punch, it explodes, damaging nearby enemies.","Bạn hất văng kẻ địch bằng một đòn hủy diệt, khiến chúng bất lực trong vài giây. Nếu kẻ địch chết vì Đấm bụng, nó nổ tung, gây sát thương kẻ địch gần đó."
+"You leap forward, slamming your melee weapon into the ground. Foes at the point of impact are damaged and slowed significantly. Onslaught gains half of normal |c00ff9933Charge|u.","Bạn nhảy tới, nện vũ khí cận chiến xuống đất. Kẻ địch ở điểm va chạm bị sát thương và bị làm chậm đáng kể. Onslaught chỉ tích một nửa |c00ff9933Charge|u bình thường."
+"You lob a Flash-Bang Grenade, blinding enermies over a large area.\n\nIf you have one or more |c00ff9933Charges|u, affected enemies are blinded twice as long and suffer additional damage from all attacks, at the cost of one |c00ff9933Charge|u.","Bạn ném một quả Lựu đạn chớp sáng, làm mù kẻ địch trên diện rộng.\n\nNếu bạn có một hoặc nhiều |c00ff9933Charge|u, kẻ địch bị ảnh hưởng bị mù lâu gấp đôi và chịu thêm sát thương từ mọi đòn đánh, tiêu tốn một |c00ff9933Charge|u."
+"You lob a concussion grenade, which detonates over a large area.\n\nIf you have one or more |c00ff9933Charges|u, the Force Grenade adds +50% electric damage and stuns affected foes for two seconds, at the cost of one |c00ff9933Charge|u.","Bạn ném một quả lựu đạn chấn động, phát nổ trên diện rộng.\n\nNếu bạn có một hoặc nhiều |c00ff9933Charge|u, Lựu đạn lực thêm +50% sát thương điện và làm choáng kẻ địch bị ảnh hưởng trong hai giây, tiêu tốn một |c00ff9933Charge|u."
+"You lob a grenade, which shocks and stuns enemies in a 4 meter radius. Consumes one |c00ff9933Charge|u for two additional grenades.",Bạn ném một quả lựu đạn gây sốc và choáng kẻ địch trong bán kính 4 m. Tiêu một |c00ff9933Charge|u để ném thêm hai quả.
+"You lob a naphtha grenade, filling a large area with fire for 5 seconds.  Enemies continue taking damage until they leave the area.\n\nIf you have one or more |c00ff9933Charges|u, the Fire Grenade affects a larger area and deals 50% more damage, at the cost of one |c00ff9933Charge|u.","Bạn ném một quả lựu đạn naphtha, phủ lửa lên một vùng rộng trong 5 s. Kẻ địch tiếp tục chịu sát thương cho đến khi rời vùng.\n\nNếu bạn có một hoặc nhiều |c00ff9933Charge|u, Lựu đạn lửa ảnh hưởng vùng rộng hơn và gây thêm 50% sát thương, tiêu tốn một |c00ff9933Charge|u."
+"You lunge forward in a 6 meter dash, claws slashing, rending all foes in your path.","Bạn lao tới 6 m, vuốt chém xé toạc mọi kẻ địch trên đường đi."
+"You lunge forward, claws slashing, rending all foes in your path.","Bạn lao tới, vuốt chém xé toạc mọi kẻ địch trên đường đi."
+You may not join a game with a different New Game Plus rank,Bạn không thể vào game có cấp New Game Plus khác
+"You overload your armor's circuits to project a nova of Ember energy, electrocuting up to 5 foes in a 6 meter radius around you. Overload uses all available |c00ff9933Charges|u to increase its damage by 50% per |c00ff9933Charge|u.","Bạn làm quá tải mạch giáp để phóng ra một vụ nổ năng lượng Ember, giật điện tối đa 5 kẻ địch trong bán kính 6 m quanh bạn. Overload dùng mọi |c00ff9933Charge|u hiện có, tăng sát thương 50% cho mỗi |c00ff9933Charge|u."
+"You perform a devastating uppercut that inflicts heavy damage on a single target. With each successive hit, you grow in power. Raze does not generate |c00ff9933Charge|u.","Bạn tung một cú móc ngược hủy diệt gây sát thương nặng lên một mục tiêu. Mỗi đòn trúng liên tiếp, bạn mạnh thêm. Raze không tạo |c00ff9933Charge|u."
+You pierce your foes with a channeled beam of energy from your weapons. Destroyed enemies split the beam and strike nearby targets as a secondary effect.,"Bạn xuyên thủng kẻ địch bằng một tia năng lượng liên tục từ vũ khí. Kẻ địch bị tiêu diệt làm tách tia ra, đánh các mục tiêu gần đó như hiệu ứng phụ."
+"You release 4 electrically charged bolts, which follow the ground and ricochet off neighboring objects",Bạn phóng ra 4 tia điện tích bò dọc mặt đất và nảy bật khỏi các vật thể xung quanh
+"You release a slow-moving electrical orb, which discharges energy into foes as it passes","Bạn phóng ra một quả cầu điện di chuyển chậm, xả năng lượng vào kẻ địch khi bay qua"
+"You route electrical energy from your armor through your shield, providing a chance to stun enemies when you block their attacks.","Bạn dẫn năng lượng điện từ giáp qua khiên, cho cơ hội làm choáng kẻ địch khi bạn chặn đòn của chúng."
+"You saved my life! I thought those ratlins had my number, for sure!",Bạn đã cứu mạng tôi! Tôi cứ tưởng lũ ratlin đó xử tôi chắc rồi!
+"You share a percentage of your |c00ff9933Charge|u benefits with all pets and allies within 16 meters, and you gain the same percentage as an additional bonus to your own benefits.","Bạn chia sẻ một phần trăm lợi ích |c00ff9933Charge|u với mọi thú cưng và đồng minh trong 16 m, và bạn nhận thêm chính phần trăm đó vào lợi ích của mình."
+"You smash enemies in front of you, stunning them, slowing their attacks and knocking them back. Damage is equal to 5 times your shield's Armor value. Each |c00ff9933Charge|u you currently have provides an additional 10% damage bonus. ","Bạn đập kẻ địch trước mặt, làm choáng, làm chậm đòn đánh và hất văng chúng. Sát thương bằng 5 lần chỉ số Giáp của khiên. Mỗi |c00ff9933Charge|u đang có cho thêm 10% sát thương."
+You summon a Wolf Shade ally to sink its icy fangs into your enemies and heal you with their lifeforce. The Shade can be summoned once every minute.,Bạn triệu hồi một đồng minh Wolf Shade cắm nanh băng vào kẻ địch và hồi máu cho bạn bằng sinh lực của chúng. Có thể triệu hồi Shade mỗi phút một lần.
+"You summon a concentrated thunderstorm at a target location, which blasts foes within 7 meters for the duration of its existence. Thunder Locus does not build |c00ff9933Charge|u.","Bạn triệu hồi một cơn giông tập trung tại vị trí mục tiêu, đánh kẻ địch trong 7 m suốt thời gian tồn tại. Tâm sấm không tích |c00ff9933Charge|u."
+You summon a fetish which draws nearby foes toward it and has a chance to stun them. A maximum of 3 foes may be drawn at one time.  Max stun chance of 8%.,Bạn triệu hồi một vật tổ hút kẻ địch gần đó về phía nó và có cơ hội làm choáng chúng. Tối đa 3 kẻ địch bị hút cùng lúc. Tỉ lệ choáng tối đa 8%.
+"You summon a floating hex avatar, which repulses enemies who draw too near.","Bạn triệu hồi một hiện thân bùa chú lơ lửng, đẩy lùi kẻ địch đến quá gần."
+"You summon an astral clone of a fellow Embermage, who joins you in battle with powerful spells.","Bạn triệu hồi một bản sao tinh tú của một Embermage đồng môn, cùng bạn chiến đấu bằng những phép mạnh mẽ."
+"You summon an enormous mace of fire that channels the energy of your weapons, stunning foes in a 5 meter arc and setting them ablaze. Magma Mace does not build |c00ff9933Charge|u.","Bạn triệu hồi một cây chùy lửa khổng lồ dẫn năng lượng của vũ khí, làm choáng kẻ địch trong cung 5 m và đốt cháy chúng. Chùy dung nham không tích |c00ff9933Charge|u."
+"You summon pillars of ice around a target, trapping it within. You, however, can pass through the barrier. Pillars reflect damage back at foes attacking them.","Bạn triệu hồi các cột băng quanh mục tiêu, nhốt nó bên trong. Còn bạn thì đi xuyên qua rào chắn được. Các cột phản sát thương về kẻ tấn công chúng."
+"You sweep your glaive in a 360 degree arc, knocking back and stunning foes within 4 meters, while generating additional |c00ff9933Charge|u for each enemy struck.","Bạn quét glaive theo vòng 360 độ, hất văng và làm choáng kẻ địch trong 4 m, đồng thời tạo thêm |c00ff9933Charge|u cho mỗi kẻ địch trúng đòn."
+"You tap into your armor's energy to project an electrical burst in a 5 meter radius. This electrical surge generates charge for each enemy that is struck, up to five per field.","Bạn khai thác năng lượng giáp để phóng ra một luồng điện bán kính 5 m. Luồng điện tạo charge cho mỗi kẻ địch trúng đòn, tối đa năm mỗi trường."
+"You tear into all enemies directly in front of you, leaving them bleeding for 6 seconds. Base range is 2.7 meters within a 120 degree arc. Eviscerate has a 67% |c00ff9933Charge|u rate penalty.","Bạn xé toạc mọi kẻ địch ngay trước mặt, khiến chúng chảy máu trong 6 s. Tầm cơ bản 2,7 m trong cung 120 độ. Eviscerate bị phạt 67% tốc độ tích |c00ff9933Charge|u."
+"You tear into all enemies directly in front of you, slashing 3 times. Eviscerate attacks gain half of normal |c00ff9933Charge|u.","Bạn xé toạc mọi kẻ địch ngay trước mặt, chém 3 lần. Đòn Eviscerate chỉ tích một nửa |c00ff9933Charge|u bình thường."
+You transfer power from your armor into your weapon ... then discharge it into the enemies you strike.,Bạn truyền năng lượng từ giáp vào vũ khí... rồi xả nó vào kẻ địch bạn đánh trúng.
+"You transform into a spectral wolf and lunge through your enemies, damaging them even as you heal your own body. The healing is limited to a maximum of 2 targets per Burst.","Bạn hóa thành sói linh hồn và lao xuyên qua kẻ địch, gây sát thương đồng thời hồi máu cho bản thân. Lượng hồi máu giới hạn tối đa 2 mục tiêu mỗi lần lao."
+"You unleash a continuous barrage of long-range, homing rockets from your cannon. Bursts of 2 rockets keep firing as long as the mouse button is held down.",Bạn xả liên tục một loạt tên lửa tự dẫn tầm xa từ khẩu pháo. Các loạt 2 tên lửa tiếp tục bắn chừng nào còn giữ chuột.
+You unleash a flurry of 5 prismatic bolts that seek out nearby foes.,Bạn phóng ra một loạt 5 tia lăng kính tự tìm kẻ địch gần đó.
+You unleash a hail of 5 ricocheting icy bolts to slow and immobilize your foes. ,Bạn phóng ra một loạt 5 tia băng nảy bật để làm chậm và giam chân kẻ địch. 
+You unleash a pack of 5 spectral wolves that spread out and attack enemies all around you.,Bạn thả ra một bầy 5 sói linh hồn tản ra tấn công kẻ địch xung quanh.
+"You unleash an arctic blast from deep inside you, throwing out shards of ice to knock back and freeze nearby foes.","Bạn giải phóng một luồng khí băng giá từ sâu bên trong, phóng ra các mảnh băng hất văng và đóng băng kẻ địch gần đó."
+"You unleash channeled bursts of crackling energy, shocking and stunning all foes up to 8 meters away in a 75 degree angle.The energy burst continues and drains mana while the mouse button is held down.","Bạn xả liên tục các luồng năng lượng lách tách, gây sốc và choáng mọi kẻ địch trong 8 m theo góc 75 độ. Luồng năng lượng tiếp tục và hút mana chừng nào còn giữ chuột."
+"You vanish from one location and instantly reappear in another, dealing cold damage in both places within a 2.5 meter burst.","Bạn biến mất khỏi một chỗ và lập tức xuất hiện ở chỗ khác, gây sát thương băng ở cả hai nơi trong vụ nổ 2,5 m."
+"You vault swiftly backward, away from your target. This vault leaves behind a mystic sigil that damages and blinds foes in a 4 meter radius.",Bạn nhảy lùi nhanh ra xa mục tiêu. Cú nhảy để lại một ấn chú huyền bí gây sát thương và làm mù kẻ địch trong bán kính 4 m.
+"You were in some sort of Nether-version of the Empty Quarter?  That's unsettling, because there was a strange, cold wind blowing out of the Empty Quarter while you were gone.","Bạn đã ở trong một phiên bản Nether nào đó của Empty Quarter à? Thật đáng lo, vì trong lúc bạn đi vắng có một cơn gió lạnh kỳ lạ thổi ra từ Empty Quarter."
+You're really amazing. You know that? All my life I've been afraid of people like that ... then you just casually walk up to them and get my money back! Thank you again!,Bạn thật tuyệt vời. Bạn biết không? Cả đời tôi luôn sợ hạng người như thế... vậy mà bạn cứ thản nhiên đến chỗ họ và lấy lại tiền cho tôi! Cảm ơn bạn lần nữa!
+Your Shadowling allies last longer and deal more damage.,Đồng minh Shadowling của bạn tồn tại lâu hơn và gây nhiều sát thương hơn.
+Your acrobatic training increases your odds of dodging a blow. ,Huấn luyện nhào lộn giúp tăng khả năng né đòn của bạn. 
+"Your armor projects Ember energy, creating a forcefield around you, and a half-strength forcefield around allies. Once the forcefield absorbs its maximum damage it dissipates, removing all benefits.\nForcefield uses all available |c00ff9933Charges|u to increase damage absorbtion by 50% per |c00ff9933Charge|u.","Giáp của bạn phóng năng lượng Ember, tạo một trường lực quanh bạn và một trường lực nửa sức quanh đồng minh. Khi trường lực hấp thụ đủ sát thương tối đa, nó tan biến, mất mọi lợi ích.\nForcefield dùng mọi |c00ff9933Charge|u hiện có, tăng khả năng hấp thụ sát thương 50% cho mỗi |c00ff9933Charge|u."
+Your browser will open to complete login.,Trình duyệt sẽ mở để hoàn tất đăng nhập.
+"Your chaotic energy teleports enemies away when they strike you, with a chance of random elemental effects.","Năng lượng hỗn loạn của bạn dịch chuyển kẻ địch đi khi chúng đánh bạn, kèm cơ hội gây hiệu ứng nguyên tố ngẫu nhiên."
+"Your dodge skill increases to 100% for the next second, and then:\n80% for one second ofter that,\n60% for one second ofter that,\n40% for one second ofter that, and then\n20% for the final second.\n","Kỹ năng né của bạn tăng lên 100% trong giây tiếp theo, sau đó:\n80% trong một giây kế,\n60% trong một giây kế,\n40% trong một giây kế, và\n20% trong giây cuối cùng.\n"
+"Your expertise increases damage with all ranged weapons. Bows, crossbows, pistols and wands have increased firing distance.","Sự thành thạo giúp tăng sát thương với mọi vũ khí tầm xa. Cung, nỏ, súng lục và đũa được tăng tầm bắn."
+"Your expertise with armor lets you get the most out of it, increasing its effectiveness, and reducing any damage that actually gets through.","Sự thành thạo giáp giúp bạn tận dụng tối đa nó, tăng hiệu quả và giảm sát thương lọt qua."
+"Your expertise with cannons allows you to load and fire faster, and punch holes in your enemies' vitals.","Sự thành thạo pháo giúp bạn nạp và bắn nhanh hơn, bắn thủng chỗ hiểm của kẻ địch."
+Your expertise with shotgonnes increases the chance that your blasts shock and disorient your targets.,Sự thành thạo shotgonne tăng cơ hội phát bắn gây sốc và làm mất phương hướng mục tiêu.
+Your expertise with the elements allows you to deal more damage with them. Poison receives twice the benefit of the other elements.,Sự thành thạo nguyên tố giúp bạn gây thêm sát thương nguyên tố. Độc được hưởng lợi gấp đôi các nguyên tố khác.
+"Your expertise with |c00ff9933Charge|u lets you gain it faster, and retain it longer.",Sự thành thạo |c00ff9933Charge|u giúp bạn tích nhanh hơn và giữ lâu hơn.
+"Your feral nature allows you to master your Rage and channel it into your Health pool, while conferring an additional resistance to physical damage. Bonuses are proportional to the amount of Rage consumed; half a rage bar gets you half the listed benefits.","Bản năng hoang dã giúp bạn làm chủ Rage và dồn nó vào Máu, đồng thời tăng thêm kháng sát thương vật lý. Phần thưởng tỉ lệ với lượng Rage đã tiêu; nửa thanh rage cho bạn nửa lợi ích ghi trên."
+"Your feral nature grows more powerful and harder to suppress, increasing the duration of your Frenzy states (acquired from filling the |c00ff9933Charge|u Bar).","Bản năng hoang dã của bạn mạnh hơn và khó kìm nén hơn, tăng thời gian trạng thái Cuồng nộ (có được khi làm đầy thanh |c00ff9933Charge|u)."
+"Your ferocity in combat enables you to more frequently strike with two weapons at once. When you successfully execute, you gain |c00ff9933Charge|u more quickly for a short period of time.","Sự hung tợn trong chiến đấu giúp bạn đánh bằng hai vũ khí cùng lúc thường xuyên hơn. Khi kết liễu thành công, bạn tích |c00ff9933Charge|u nhanh hơn trong thời gian ngắn."
+"Your inner savagery rips into your enemies' armor, leaving them more vulnerable with each hit, while at the same time stealing some of their armor for yourself.","Sự man rợ bên trong xé toạc giáp kẻ địch, khiến chúng yếu thế hơn sau mỗi đòn, đồng thời cướp một phần giáp của chúng cho bạn."
+Your mechanically-assisted stomp stuns and burns all enemies in a 4 meter radius around you.,Cú dậm chân trợ lực cơ khí làm choáng và đốt cháy mọi kẻ địch trong bán kính 4 m quanh bạn.
+Your next adventure will begin at Level,Cuộc phiêu lưu tiếp theo của bạn sẽ bắt đầu ở cấp
+Your pet has also returned with some selected items. Insignificant funds for all items requested.,Thú cưng của bạn cũng đã mang về một số món đã chọn. Không đủ tiền cho tất cả các món yêu cầu.
+Your pet has also returned with your selected items.,Thú cưng của bạn cũng đã mang về các món bạn chọn.
+Your pet meets you in town with your requested items.,Thú cưng gặp bạn ở thị trấn cùng các món bạn yêu cầu.
+"Your pet meets you in town, and brings you",Thú cưng gặp bạn ở thị trấn và mang cho bạn
+Your pet meets you in town.,Thú cưng gặp bạn ở thị trấn.
+Your pet meets you in town. Insufficient funds were available for requested purchases.,Thú cưng gặp bạn ở thị trấn. Không đủ tiền cho các món yêu cầu mua.
+Your pet meets you in town. Profits were used to purchase your selected items.,Thú cưng gặp bạn ở thị trấn. Tiền lời đã được dùng để mua các món bạn chọn.
+Your pet returns from town and profits were used to purchase your selected items.,"Thú cưng trở về từ thị trấn, tiền lời đã được dùng để mua các món bạn chọn."
+Your pet returns from town with your requested items.,Thú cưng trở về từ thị trấn cùng các món bạn yêu cầu.
+"Your pet returns from town, and brings you",Thú cưng trở về từ thị trấn và mang cho bạn
+Your pet returns from town.,Thú cưng trở về từ thị trấn.
+Your quest log is full!,Sổ nhiệm vụ của bạn đã đầy!
+"Your skill with a shield goes beyond ""defense"" and straight to ""offense,"" adding some of your shield's armor value directly to your melee attacks as physical damage.","Kỹ năng dùng khiên của bạn vượt khỏi ""phòng thủ"" để thành ""tấn công"", cộng một phần chỉ số giáp của khiên vào đòn cận chiến dưới dạng sát thương vật lý."
+Your skill with giant weaponry allows you to attack faster and adds a chance to stun your foes.,Kỹ năng dùng vũ khí khổng lồ giúp bạn đánh nhanh hơn và thêm cơ hội làm choáng kẻ địch.
+Your skill with pistols enables you to deal more damage when wielding two at once and occasionally fire both simultaneously... to deadly effect.,Kỹ năng dùng súng lục giúp bạn gây thêm sát thương khi cầm hai khẩu cùng lúc và thỉnh thoảng bắn cả hai đồng thời... với hiệu quả chết người.
+"Your skill with staves lowers the elemental resistances of enemies when you strike them. These effects are also applied to the Magma Mace, Magma Spear, Icy Blast and Shockbolts skills.","Kỹ năng dùng trượng giảm kháng nguyên tố của kẻ địch khi bạn đánh trúng. Hiệu ứng này cũng áp dụng cho các kỹ năng Chùy dung nham, Magma Spear, Vụ nổ băng và Shockbolts."
+"Your weapon crushes foes it strikes, creating 4 flaming splinters that seek out enemies within 5 meters. If available, a |c00ff9933Charge|u is consumed to generate two additional blasts.","Vũ khí của bạn nghiền nát kẻ địch nó đánh trúng, tạo ra 4 mảnh vụn rực lửa tự tìm kẻ địch trong 5 m. Nếu có, một |c00ff9933Charge|u sẽ được tiêu để tạo thêm hai vụ nổ."
+Your |cFFFFBA00Pet|u can now buy basic items like potions and scrolls from town.  Check out the fourth tab in your pet's inventory to access the |cFFFFBA00Shopping List|u. Items purchased this way will be added to your inventory when your pet returns.,|cFFFFBA00Thú cưng|u của bạn giờ có thể mua đồ cơ bản như bình thuốc và cuộn giấy ở thị trấn. Xem thẻ thứ tư trong túi đồ thú cưng để mở |cFFFFBA00Danh sách mua sắm|u. Đồ mua theo cách này sẽ được thêm vào túi đồ của bạn khi thú cưng trở về.
+"Your |cFFFFBA00inventory is full|u. Either drop unwanted items, or give them to your pet by opening your pet's inventory and dragging items to empty slots.","|cFFFFBA00Túi đồ của bạn đã đầy|u. Hãy vứt bớt đồ không cần, hoặc đưa cho thú cưng bằng cách mở túi đồ thú cưng và kéo đồ vào ô trống."
+[DMGTYPE] Damage Taken is increased by [VALUE]%,Sát thương [DMGTYPE] phải nhận tăng [VALUE]%
+[ITEM] of Acid Rain,[ITEM] Mưa axit
+[VALUE]% chance to reflect missiles at [VALUE3AND4]% weapon DPS\n for [DURATION],[VALUE]% cơ hội phản đạn với [VALUE3AND4]% DPS vũ khí\n trong [DURATION]
+\nCheck Pet bag for any unsold items.,\nXem túi thú cưng để tìm các món chưa bán.
+\nNo space for this item. Nothing moved.,\nKhông còn chỗ cho vật phẩm này. Không có gì được chuyển.
+\nUnit gold: ,\nVàng mỗi đơn vị: 
+a friend and a blocked player are in this game,có một người bạn và một người chơi bị bạn chặn trong game này
+a friend and a player who has blocked you are in this game,có một người bạn và một người chơi đã chặn bạn trong game này
+a friend is in this game,có một người bạn trong game này
+a player who has blocked you is in this game,có một người chơi đã chặn bạn trong game này
+a player you have blocked is in this game,có một người chơi bị bạn chặn trong game này
+backward,lùi
+chance for proc,cơ hội kích hoạt
+cheat!,gian lận!
+damage per second,sát thương mỗi giây
+forward,tiến
+has befriended you.,đã kết bạn với bạn.
+hour(s),giờ
+hrs,giờ
+mins,phút
+minute(s),phút
+price,giá
+requires Defense,yêu cầu Phòng thủ
+requires Dexterity,yêu cầu Khéo léo
+requires Magic,yêu cầu Phép thuật
+requires Strength,yêu cầu Sức mạnh
+safgtsdfg,safgtsdfg
+second(s),s
+secs,s
+sell price,giá bán
+|cFF94CC94Green|u items have minor enchantments. |cFF9696CFBlue|u items are more rare and powerful. |cFFdbAE12Gold|u items are unique and have the best enchantments. |cFFD17AFFPurple|u items are related to quests.,"Đồ |cFF94CC94xanh lá|u có phù phép nhẹ. Đồ |cFF9696CFxanh dương|u hiếm và mạnh hơn. Đồ |cFFdbAE12vàng|u là đồ độc nhất, có phù phép tốt nhất. Đồ |cFFD17AFFtím|u liên quan đến nhiệm vụ."
+|cFFEAAA15[PLAYERNAME] rolls [RAND_INT_0_100].|u,|cFFEAAA15[PLAYERNAME] tung xúc xắc được [RAND_INT_0_100].|u
+|cFFF5DB94Crest of Pools|u,|cFFF5DB94Huy hiệu Ao hồ (Crest of Pools)|u
+|cFFF5DB94Crest of Rivers|u,|cFFF5DB94Huy hiệu Sông ngòi (Crest of Rivers)|u
+|cFFF5DB94Crest of Tides|u,|cFFF5DB94Huy hiệu Thủy triều (Crest of Tides)|u
+|cFFF5DB94Mask of Kings|u,|cFFF5DB94Mặt nạ các vua|u
+|cFFF5DB94Mask of Queens|u,|cFFF5DB94Mặt nạ các nữ hoàng|u
+|cFFF5DB94Mask of Wariz|u,|cFFF5DB94Mặt nạ Wariz|u
+|cFFF5DB94[PLAYERNAME] Claps slowly with irony.|u,|cFFF5DB94[PLAYERNAME] vỗ tay chậm rãi đầy mỉa mai.|u
+|cFFF5DB94[PLAYERNAME] beckons you to follow.|u,|cFFF5DB94[PLAYERNAME] ra hiệu bạn đi theo.|u
+|cFFF5DB94[PLAYERNAME] blows a kiss.|u,|cFFF5DB94[PLAYERNAME] gửi một nụ hôn gió.|u
+|cFFF5DB94[PLAYERNAME] bows.|u,|cFFF5DB94[PLAYERNAME] cúi chào.|u
+|cFFF5DB94[PLAYERNAME] burps.|u,|cFFF5DB94[PLAYERNAME] ợ.|u
+|cFFF5DB94[PLAYERNAME] coughs.|u,|cFFF5DB94[PLAYERNAME] ho.|u
+|cFFF5DB94[PLAYERNAME] dances brokenly.|u,|cFFF5DB94[PLAYERNAME] nhảy breakdance.|u
+|cFFF5DB94[PLAYERNAME] dances.|u,|cFFF5DB94[PLAYERNAME] nhảy múa.|u
+|cFFF5DB94[PLAYERNAME] despairs.|u,|cFFF5DB94[PLAYERNAME] tuyệt vọng.|u
+|cFFF5DB94[PLAYERNAME] has no clue.|u,|cFFF5DB94[PLAYERNAME] chẳng hiểu gì cả.|u
+|cFFF5DB94[PLAYERNAME] is trolling Justin!|u,|cFFF5DB94[PLAYERNAME] đang troll Justin!|u
+|cFFF5DB94[PLAYERNAME] is very regretful of a recent action.|u,|cFFF5DB94[PLAYERNAME] rất hối hận về việc vừa làm.|u
+|cFFF5DB94[PLAYERNAME] is victorious!|u,|cFFF5DB94[PLAYERNAME] chiến thắng!|u
+|cFFF5DB94[PLAYERNAME] laughs.|u,|cFFF5DB94[PLAYERNAME] cười lớn.|u
+|cFFF5DB94[PLAYERNAME] palms her face in consternation.|u,|cFFF5DB94[PLAYERNAME] ôm mặt ngao ngán.|u
+|cFFF5DB94[PLAYERNAME] palms his face in consternation.|u,|cFFF5DB94[PLAYERNAME] ôm mặt ngao ngán.|u
+|cFFF5DB94[PLAYERNAME] rocks out on the kit.|u,|cFFF5DB94[PLAYERNAME] quẩy trống cực sung.|u
+|cFFF5DB94[PLAYERNAME] rocks out on the lute.|u,|cFFF5DB94[PLAYERNAME] quẩy đàn lute cực sung.|u
+|cFFF5DB94[PLAYERNAME] salutes.|u,|cFFF5DB94[PLAYERNAME] chào kiểu nhà binh.|u
+"|cFFF5DB94[PLAYERNAME] says ""oops.""|u","|cFFF5DB94[PLAYERNAME] nói ""úi.""|u"
+|cFFF5DB94[PLAYERNAME] shows her guns.|u,|cFFF5DB94[PLAYERNAME] khoe cơ bắp.|u
+|cFFF5DB94[PLAYERNAME] shows his guns.|u,|cFFF5DB94[PLAYERNAME] khoe cơ bắp.|u
+|cFFF5DB94[PLAYERNAME] slaps a face.|u,|cFFF5DB94[PLAYERNAME] tát một cái.|u
+|cFFF5DB94[PLAYERNAME] starts crying.|u,|cFFF5DB94[PLAYERNAME] bật khóc.|u
+|cFFF5DB94[PLAYERNAME] taunts.|u,|cFFF5DB94[PLAYERNAME] khiêu khích.|u
+|cFFF5DB94[PLAYERNAME] tries to jump but can't.|u,|cFFF5DB94[PLAYERNAME] cố nhảy mà không được.|u
+|cFFF5DB94[PLAYERNAME][COMMAND_PARAM]|u,|cFFF5DB94[PLAYERNAME][COMMAND_PARAM]|u
+"|cFFFFBA00Cannons|u and |cFFFFBA00Shotgonnes|u attack multiple enemies in wide, but short arcs. |cFFFFBA00Crossbows|u have the longest range. |cFFFFBA00Pistols|u are fast, but have shorter range. |cFFFFBA00Bows|u have an average range.",|cFFFFBA00Pháo|u và |cFFFFBA00Súng hoa cải|u đánh nhiều kẻ địch theo cung rộng nhưng ngắn. |cFFFFBA00Nỏ|u có tầm xa nhất. |cFFFFBA00Súng lục|u nhanh nhưng tầm ngắn hơn. |cFFFFBA00Cung|u có tầm trung bình.
+"|cFFFFBA00Claw|u weapons are fast, but don't hit adjacent monsters. |cFFFFBA00Hammers|u tend to be slow but interrupt monster attacks and skills. |cFFFFBA00Axes|u do more consistent damage. |cFFFFBA00Polearms|u have longer range.",Vũ khí |cFFFFBA00Vuốt|u nhanh nhưng không đánh trúng quái kề bên. |cFFFFBA00Búa|u thường chậm nhưng ngắt được đòn và kỹ năng của quái. |cFFFFBA00Rìu|u gây sát thương ổn định hơn. |cFFFFBA00Vũ khí cán dài|u có tầm xa hơn.
+"|cFFFFBA00Passive|u skills are always in effect, but sometimes you need to have the right weapon equipped.","Kỹ năng |cFFFFBA00Bị động|u luôn có hiệu lực, nhưng đôi khi bạn cần trang bị đúng loại vũ khí."
+"|cFFFFBA00Wands|u and |cFFFFBA00Staves|u do mostly elemental damage, which tends to be useful for Embermage skills and perhaps any character investing in Focus.","|cFFFFBA00Đũa|u và |cFFFFBA00Trượng|u chủ yếu gây sát thương nguyên tố, thường hữu ích cho kỹ năng Embermage và có lẽ cho mọi nhân vật đầu tư vào Tập trung."
+|cFFFFBF61A Gem Socket|u,|cFFFFBF61Một ổ cắm ngọc|u
+|cFFFFBF61Firewood Needed|u,|cFFFFBF61Cần củi|u
+|cFFFFBF61Gem Needed|u,|cFFFFBF61Cần ngọc|u
+|cFFFFBF61Insufficient Funds|u,|cFFFFBF61Không đủ tiền|u
+|cFFFFBF61Locked|u,|cFFFFBF61Đã khóa|u
+|cFFFFBF61Needs Gem|u,|cFFFFBF61Cần ngọc|u
+|cFFFFBF61Needs Plunger|u,|cFFFFBF61Cần cần nổ|u
+|cFFFFBF61Needs Souls|u,|cFFFFBF61Cần linh hồn|u
+|cFFFFBF61Not Enough Crab Legs|u,|cFFFFBF61Không đủ càng cua|u
+|cFFFFBF61Shovel Needed|u,|cFFFFBF61Cần xẻng|u

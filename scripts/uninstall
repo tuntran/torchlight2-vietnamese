@@ -1,0 +1,9 @@
+#!/bin/sh
+# Restore the original DATA.PAK / DATA.PAK.MAN (English and other languages as shipped).
+set -eu
+cd "$(dirname "$0")/.."
+if pgrep -x Torchlight2 >/dev/null; then
+  echo "Torchlight II is running; quit the game first." >&2; exit 1
+fi
+python3 -I tools/pakpatch.py uninstall "$@"
+echo "Done. If the game was set to Tiếng Việt, pick another language in Settings > Game & Interface > Language."

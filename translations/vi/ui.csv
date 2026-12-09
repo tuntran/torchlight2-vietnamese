@@ -1,0 +1,1789 @@
+english,vietnamese
+     MP ,     MP 
+     Points: ,     Điểm: 
+   Points: ,   Điểm: 
+   Prepaid: ,   Trả trước: 
+   Quantity: ,   Số lượng: 
+  Gold: ,  Vàng: 
+ - Set , - Bộ 
+ . Following items will be lost:\n, . Các vật phẩm sau sẽ bị mất:\n
+ Following monsters will not be created:\n, Các quái vật sau sẽ không được tạo:\n
+ Following skills will be lost:\n, Các kỹ năng sau sẽ bị mất:\n
+" Inventory slot missing, items will be lost:\n"," Thiếu ô túi đồ, vật phẩm sẽ bị mất:\n"
+ not active. Following items will be lost:\n, không hoạt động. Các vật phẩm sau sẽ bị mất:\n
+ not active. Following monsters will not be created:\n, không hoạt động. Các quái vật sau sẽ không được tạo:\n
+ not active. Following skills will be lost: , không hoạt động. Các kỹ năng sau sẽ bị mất: 
+" not active. Inventory slot missing, items will be lost:\n"," không hoạt động. Thiếu ô túi đồ, vật phẩm sẽ bị mất:\n"
+( only below 100% UI Scale ),( chỉ khi Tỉ lệ UI dưới 100% )
+(You may not join a game with a different New Game Plus rank),(Bạn không thể vào game có cấp New Game Plus khác)
+* Improves with Player Level,* Tăng theo cấp nhân vật
+*Level Range increments when the owner of the game passes the maximum level.,*Khoảng cấp độ tăng khi chủ phòng vượt cấp tối đa.
++<STAT1> meter(s),+<STAT1> m
+- Complete,- Hoàn thành
+-Firewall Errors Detected-\nPlease Check Your Firewall Settings,-Phát hiện lỗi tường lửa-\nVui lòng kiểm tra cài đặt tường lửa
+-Strict NAT Detected-\nSome games may not be reachable.,-Phát hiện NAT nghiêm ngặt-\nCó thể không vào được một số game.
+/EMOTE,/EMOTE
+0,0
+0GP,0GP
+1 or More Mods Missing,Thiếu 1 hoặc nhiều mod
+11,11
+120 FPS (High Refresh Rate),120 FPS (Tần số quét cao)
+200/200,200/200
+3D Render Scale,Tỉ lệ dựng hình 3D
+3D Render Scale draws the game world at a lower resolution.\nThe interface stays sharp. Lowering it improves frame rate.,Tỉ lệ dựng hình 3D vẽ thế giới game ở độ phân giải thấp hơn.\nGiao diện vẫn sắc nét. Giảm xuống giúp tăng FPS.
+3x,3x
+4-device limit reached,Đã đạt giới hạn 4 thiết bị
+9999,9999
+<STAT1> degrees,<STAT1> độ
+<STAT1> meters,<STAT1> m
+<STAT1> seconds,<STAT1> s
+<STAT1>%/sec,<STAT1>%/s
+<STAT1>/sec,<STAT1>/s
+<STAT1>\nis currently busy.,<STAT1>\nđang bận.
+<STAT1>\nis requesting a trade,<STAT1>\nmuốn giao dịch
+<STAT1>\sec,<STAT1>\s
+<playername> is busy.,<playername> đang bận.
+A player in this game has strict NAT. Connection may fail.,Một người chơi trong game có NAT nghiêm ngặt. Kết nối có thể thất bại.
+ACT I,HỒI I
+ACT II,HỒI II
+ACT III,HỒI III
+ACT IV,HỒI IV
+Abandon,Bỏ
+Abandon Quest,Bỏ nhiệm vụ
+Abandon Quest (you can get it again),Bỏ nhiệm vụ (có thể nhận lại)
+Absorbed,Hấp thụ
+Accept Quest,Nhận nhiệm vụ
+Accept Reward Later,Nhận thưởng sau
+Accept Trade Request,Đồng ý giao dịch
+Accept quest,Nhận nhiệm vụ
+Account:,Tài khoản:
+Active Quests,Nhiệm vụ đang làm
+Active Skill Swap,Đổi kỹ năng chủ động
+Add Friend,Kết bạn
+Add One,Thêm một
+Add point to Dexterity,Cộng điểm Khéo léo
+Add point to Focus,Cộng điểm Tập trung
+Add point to Strength,Cộng điểm Sức mạnh
+Add point to Vitality,Cộng điểm Thể lực
+Adding prepays gold; removing refunds it. Orders stay when you leave this page.,Thêm sẽ trả trước vàng; bỏ ra sẽ hoàn tiền. Đơn vẫn giữ khi bạn rời trang này.
+Additional damage applied to any normal attack \nwhen wielding two similar weapons,Sát thương cộng thêm cho mọi đòn đánh thường \nkhi cầm hai vũ khí cùng loại
+Additional electrical damage added to any successful electrical attack,Sát thương điện cộng thêm cho mọi đòn điện trúng đích
+Additional fire damage added to any successful fire attack,Sát thương lửa cộng thêm cho mọi đòn lửa trúng đích
+Additional ice damage added to any successful ice attack,Sát thương băng cộng thêm cho mọi đòn băng trúng đích
+Additional physical damage added to any successful physical attack,Sát thương vật lý cộng thêm cho mọi đòn vật lý trúng đích
+Additional poison damage added to any successful poison attack,Sát thương độc cộng thêm cho mọi đòn độc trúng đích
+Additonal damage applied to target \nwhen hit with a Critical attack,Sát thương cộng thêm lên mục tiêu \nkhi trúng đòn Chí mạng
+"Additonal range on missile weapons. \nThis applies to bows, crossbows, pistols, rifles and wands.","Tầm bắn cộng thêm cho vũ khí tầm xa. \nÁp dụng cho cung, nỏ, súng lục, súng trường và đũa phép."
+Adjust,Điều chỉnh
+Adjusted range of this weapon,Tầm đánh đã điều chỉnh của vũ khí này
+Aegis,Aegis
+Aegis Skills,Kỹ năng Aegis
+After the Alchemist,Sau Alchemist
+Aggressive,Hung hăng
+All,Tất cả
+All (quantity),Tất cả (số lượng)
+All Games,Mọi game
+All Skills,Mọi kỹ năng
+Already Looted!,Đã nhặt rồi!
+Already in the same room.,Đã ở cùng phòng.
+Already joining a room.,Đang vào một phòng.
+Alternate Right Skill([KB:SkillSwap]),Kỹ năng phải thay thế([KB:SkillSwap])
+Always,Luôn luôn
+Always Enabled,Luôn bật
+Always Show Item Names([KB:ShowItems]),Luôn hiện tên vật phẩm([KB:ShowItems])
+Always Show Player Names,Luôn hiện tên người chơi
+Amulet Slot (Empty),Ô dây chuyền (Trống)
+An error occured in the game. Error message is,Đã xảy ra lỗi trong game. Thông báo lỗi là
+"Another player has initiated a Mapworks run in this dungeon, or players are in transition and Mapworks cannot safely initiate a new run.  Please try again shortly!","Người chơi khác đã bắt đầu lượt Mapworks trong hầm ngục này, hoặc người chơi đang chuyển cảnh nên Mapworks chưa thể bắt đầu lượt mới. Vui lòng thử lại sau!"
+Anti-Aliasing *,Khử răng cưa *
+Anti-Aliasing improves visual quality.\nDisabling Anti-Aliasing will improve frame rate.,Khử răng cưa giúp hình ảnh đẹp hơn.\nTắt khử răng cưa sẽ tăng FPS.
+Apply,Áp dụng
+Apply Settings and Close,Áp dụng và đóng
+Apply Settings?,Áp dụng cài đặt?
+Apply and Refresh,Áp dụng và làm mới
+Arcane Statistics,Chỉ số bí thuật
+Arcane Statistics [[KB:Journal]],Chỉ số bí thuật [[KB:Journal]]
+Are you sure you want to abandon this Quest?,Bạn có chắc muốn bỏ nhiệm vụ này?
+Are you sure you want to delete this character?,Bạn có chắc muốn xóa nhân vật này?
+Are you sure you want to proceed to the next |cFFEAAA15New Game Plus|u mode?,Bạn có chắc muốn chuyển sang chế độ |cFFEAAA15New Game Plus|u tiếp theo?
+Armor,Giáp
+Armor Bonus,Giáp cộng thêm
+Armor for sale,Giáp đang bán
+"Armor is the amount of physical damage subtracted from incoming attacks. \nIf an attack is partially physical and partially elemental, the armor's effective \nreduction is proportionally scaled to the percentage of physical damage.","Giáp là lượng sát thương vật lý bị trừ khỏi đòn đánh nhận vào. \nNếu đòn đánh vừa vật lý vừa nguyên tố, mức giảm của giáp \nđược tính theo tỉ lệ phần sát thương vật lý."
+Armor/Trinkets,Giáp/Trang sức
+Armor\n(directly reduces incoming attack damage),Giáp\n(trực tiếp giảm sát thương nhận vào)
+ArtCoding\n\n|cFFF5DB94Armor Contest Winners|u\nHenrik Langergaard Jepsen\nIan Mayhew,ArtCoding\n\n|cFFF5DB94Thắng giải thi thiết kế giáp|u\nHenrik Langergaard Jepsen\nIan Mayhew
+Assign,Gán
+Assign slot,Gán ô
+Assign |cFFA1D0FCskills and consumables |uto the quick bar by drag and dropping them onto a slot or simply click on the slot to show a list of assignable options.,"Gán |cFFA1D0FCkỹ năng và vật phẩm tiêu hao |uvào thanh nhanh bằng cách kéo thả vào ô, hoặc bấm vào ô để xem danh sách có thể gán."
+Attack,Tấn công
+Attack Only Valid Targets,Chỉ đánh mục tiêu hợp lệ
+Attack Speed,Tốc độ đánh
+Attack Speed Bonus,Tốc độ đánh cộng thêm
+Attempt to enchant this item,Thử phù phép vật phẩm này
+Attempting Connection,Đang kết nối
+Attempting connection,Đang kết nối
+Attempts Remaining,Số lần còn lại
+Audio,Âm thanh
+Audio Settings,Cài đặt âm thanh
+Augmented!,Đã cường hóa!
+Auto-Equip Items,Tự trang bị đồ
+Auto-Equip Items will equip items on your character when you pick them up if an empty slot for that item exists.,Tự trang bị đồ sẽ mặc vật phẩm lên nhân vật khi nhặt nếu còn ô trống phù hợp.
+Auto-Target,Tự chọn mục tiêu
+Automap,Bản đồ
+Automap Reset,Đặt lại bản đồ
+Automap Zoom In,Phóng to bản đồ
+Automap Zoom Out,Thu nhỏ bản đồ
+Automatically identified at level,Tự giám định ở cấp
+Average Attack Speed,Tốc độ đánh trung bình
+Average Damage Dealt,Sát thương gây ra trung bình
+Average Damage Taken,Sát thương nhận vào trung bình
+Average Level of Players,Cấp trung bình của người chơi
+Average Time Per Level,Thời gian trung bình mỗi màn
+Avg. Equipment Level,Cấp trang bị trung bình
+Axe,Rìu
+BATCH COUNT: <STAT1>\nBATCH UI COUNT: <STAT2>,SỐ BATCH: <STAT1>\nSỐ BATCH UI: <STAT2>
+BERSERKER CHARGE BAR,THANH TÍCH NỘ BERSERKER
+BIG TEXT,CHỮ LỚN
+BOSSNAME,BOSSNAME
+Back,Quay lại
+Bad Map: Dungeon not found,Bản đồ lỗi: Không tìm thấy hầm ngục
+Bag,Túi
+Base Dexterity,Khéo léo gốc
+Base Focus,Tập trung gốc
+Base Mana Regeneration,Hồi mana gốc
+Base Strength,Sức mạnh gốc
+Base Vitality,Thể lực gốc
+Base dexterity before bonuses,Khéo léo gốc trước khi cộng thưởng
+Base focus before bonuses,Tập trung gốc trước khi cộng thưởng
+Base strength before bonuses,Sức mạnh gốc trước khi cộng thưởng
+Base vitality before bonuses,Thể lực gốc trước khi cộng thưởng
+Basic Attack,Đánh thường
+Befriend Player,Kết bạn với người chơi
+Belt,Thắt lưng
+Belt Slot (Empty),Ô thắt lưng (Trống)
+Berserker,Berserker
+Best HP,HP tốt nhất
+Best HP/MP,HP/MP tốt nhất
+Best Health Potion,Bình máu tốt nhất
+Best MP,MP tốt nhất
+Best Mana Potion,Bình mana tốt nhất
+Best Pet Health Potion,Bình máu thú cưng tốt nhất
+Best Pet Mana Potion,Bình mana thú cưng tốt nhất
+"Best for first-time players,\n|cFFA1D0FCNormal Mode|u presents a wide range of challenge without requiring in-depth knowledge of the game.","Phù hợp cho người mới,\n|cFFA1D0FCChế độ Thường|u có nhiều thử thách mà không cần hiểu sâu về game."
+Best health potion,Bình máu tốt nhất
+Best mana potion,Bình mana tốt nhất
+Best rejuvenation potion,Bình hồi phục tốt nhất
+Blast Cannon,Pháo nổ
+Blast fish out of the water with dynamite!,Dùng thuốc nổ để hất cá lên khỏi mặt nước!
+Blazing Pillar,Cột lửa rực cháy
+Blitz Skills,Kỹ năng Blitz
+Block,Đỡ đòn
+Block Chance,Tỉ lệ đỡ đòn
+Block List,Danh sách chặn
+Block Player,Chặn người chơi
+Blocked,Đã chặn
+Blocked [CHARACTERNAME] from future games.,Đã chặn [CHARACTERNAME] khỏi các game sau này.
+Bloom,Bloom
+Bloom adds glow effects to the game.\nDisabling bloom may improve frame rate.,Bloom thêm hiệu ứng phát sáng.\nTắt bloom có thể tăng FPS.
+Bonus dexterity from equipment and effects,Khéo léo cộng thêm từ trang bị và hiệu ứng
+Bonus focus from equipment and effects,Tập trung cộng thêm từ trang bị và hiệu ứng
+Bonus multiplier to base dexterity,Hệ số nhân cộng thêm cho Khéo léo gốc
+Bonus multiplier to base focus,Hệ số nhân cộng thêm cho Tập trung gốc
+Bonus multiplier to base strength,Hệ số nhân cộng thêm cho Sức mạnh gốc
+Bonus multiplier to base vitality,Hệ số nhân cộng thêm cho Thể lực gốc
+Bonus strength from equipment and effects,Sức mạnh cộng thêm từ trang bị và hiệu ứng
+Bonus vitality from equipment and effects,Thể lực cộng thêm từ trang bị và hiệu ứng
+Boots,Giày
+Boots Slot (Empty),Ô giày (Trống)
+Bow,Cung
+Breakables,Vật phá được
+Breakables Broken,Vật đã phá
+Browse to Website,Mở trang web
+Bruce Miles\nLev Liberman\nLani Minella\nAnna Vocino\nRowell Gormon\nSusanna Burney\nMike Vaughn\nSam Brando\nKate Yeager\nBobby Baldwin\nEric Newsome\nPeta Johnson\nChris Ackerman\n\n|cFFF5DB94Recorded at|u\nPure Audio,Bruce Miles\nLev Liberman\nLani Minella\nAnna Vocino\nRowell Gormon\nSusanna Burney\nMike Vaughn\nSam Brando\nKate Yeager\nBobby Baldwin\nEric Newsome\nPeta Johnson\nChris Ackerman\n\n|cFFF5DB94Thu âm tại|u\nPure Audio
+"Brutal and swift, Berserkers call upon powerful beast magic to augment their deadly combat skills.","Tàn bạo và nhanh nhẹn, Berserker dùng ma thuật thú dữ để tăng sức mạnh cho các kỹ năng cận chiến chết người."
+Bulk sell,Bán hàng loạt
+Busy,Bận
+Buy,Mua
+Buy Full Version,Mua bản đầy đủ
+Buy Price,Giá mua
+Buy back,Mua lại
+Buy items back from the merchant,Mua lại vật phẩm từ thương nhân
+By exiting to the |cFFEAAA15Main Menu|u now you will lose any progress you have made since entering the current level!\n,"Nếu thoát ra |cFFEAAA15Menu chính|u bây giờ, bạn sẽ mất mọi tiến độ kể từ khi vào màn hiện tại!\n"
+"By perfoming this action, all socketables in the item will be destroyed, leaving the slots empty.","Thực hiện thao tác này sẽ phá hủy mọi ngọc khảm trong vật phẩm, để trống các lỗ khảm."
+"By perfoming this action, the equipment will be destroyed, returning to you any socketables that it contained.","Thực hiện thao tác này sẽ phá hủy trang bị, trả lại cho bạn các ngọc khảm bên trong."
+CHARACTER STRENGTH,SỨC MẠNH NHÂN VẬT
+COMPLETE,HOÀN THÀNH
+Camera Zoom In,Phóng to camera
+Camera Zoom Out,Thu nhỏ camera
+Cancel,Hủy
+Cancel Connection,Hủy kết nối
+Cancel Trade Request,Hủy yêu cầu giao dịch
+Cancel and Discard Changes,Hủy và bỏ thay đổi
+Canceling in,Hủy sau
+Cannon,Đại bác
+Cannot depart here or now. Your pet needs an order or items to sell.,Không thể khởi hành lúc này. Thú cưng cần lệnh hoặc vật phẩm để bán.
+Cannot enchant,Không thể phù phép
+Caps Lock is on,Caps Lock đang bật
+Cast Active Skill,Dùng kỹ năng chủ động
+Cast Speed Bonus,Tốc độ thi triển cộng thêm
+Casual,Thong thả
+Catalog (tap item for details),Danh mục (chạm vật phẩm để xem chi tiết)
+Center UI Globes,Đưa quả cầu UI vào giữa
+Center UI Globes causes the health and mana globes to be \nplaced next to the hotbar instead of the corners of the screen.,Đưa quả cầu UI vào giữa sẽ đặt quả cầu máu và mana \ncạnh thanh nhanh thay vì ở góc màn hình.
+Champions Killed,Tinh anh đã hạ
+"Chance any normal attack or damaging skill \nwill result in a 'Critical', dealing maximum damage \nplus the Critical Damage modifier (below)","Tỉ lệ đòn đánh thường hoặc kỹ năng gây sát thương \ntrở thành 'Chí mạng', gây sát thương tối đa \ncộng thêm hệ số Sát thương chí mạng (bên dưới)"
+"Chance any normal attack will result in a 'Fumble',\nreducing damage by a Penalty amount (right below)","Tỉ lệ đòn đánh thường bị 'Hụt tay',\ngiảm sát thương theo mức Phạt (ngay bên dưới)"
+"Chance that any incoming direct attack will be blocked,\nmitigating all damage. \nA character must have a shield equipped to block attacks.","Tỉ lệ đỡ được đòn tấn công trực tiếp,\nchặn toàn bộ sát thương. \nNhân vật phải cầm khiên mới đỡ được đòn."
+"Chance that any incoming direct attack\nwill be dodged, mitigating all damage","Tỉ lệ né được đòn tấn công trực tiếp,\nchặn toàn bộ sát thương"
+Chance that any ranged attack will be reflected,Tỉ lệ phản lại đòn tầm xa
+"Chance, when wielding two similar weapons,\nthat a normal attack will be upgraded to a \ndouble attack using both weapons","Tỉ lệ, khi cầm hai vũ khí cùng loại,\nđòn đánh thường được nâng thành \nđòn đánh đôi bằng cả hai vũ khí"
+Change,Đổi
+Change sort order,Đổi thứ tự sắp xếp
+Changes are saved with Apply.,Bấm Áp dụng để lưu thay đổi.
+Character,Nhân vật
+Character Mod Details,Chi tiết mod của nhân vật
+Character Panel,Bảng nhân vật
+Character Panel [[KB:StatMenu]],Bảng nhân vật [[KB:StatMenu]]
+Character Saved,Đã lưu nhân vật
+Character Stats Menu,Menu chỉ số nhân vật
+Character is un-playable because it was created with an unknown mod. Mod Guid: ,Không thể chơi nhân vật vì được tạo bằng mod không rõ. Mod Guid: 
+Character not playable in Demo Mode,Không chơi được nhân vật ở chế độ Demo
+Characters,Nhân vật
+Charges,Lượt sạc
+Charm Spell,Phép mê hoặc
+Chat,Trò chuyện
+Cheated items equipped,Đang trang bị đồ gian lận
+Check your gold and the four-item limit.,Kiểm tra vàng và giới hạn bốn vật phẩm.
+Checking room...,Đang kiểm tra phòng...
+Chest,Rương
+Chest Armor,Áo giáp
+Chest Slot (Empty),Ô áo giáp (Trống)
+Choose Map Destination,Chọn điểm đến bản đồ
+Choose a reward,Chọn phần thưởng
+Choose a spell to permanently unlearn,Chọn phép để xóa vĩnh viễn
+Choose one reward,Chọn một phần thưởng
+Choose slot,Chọn ô
+Cinematic,Điện ảnh
+Cinematics,Đoạn phim
+Claim later,Nhận sau
+Claim reward,Nhận thưởng
+Claim: ,Nhận: 
+Class Skill,Kỹ năng lớp
+Claw,Vuốt
+Clear,Xóa
+Clear Assignment,Xóa gán
+Clear binding,Xóa phím
+Clear orders,Xóa lệnh
+Clear trade items and gold,Xóa vật phẩm và vàng giao dịch
+Click for Best Health Potion ( [KB:BESTPETPOTION] ),Bấm để dùng bình máu tốt nhất ( [KB:BESTPETPOTION] )
+Click for Best Mana Potion ( [KB:BESTPETMANA] ),Bấm để dùng bình mana tốt nhất ( [KB:BESTPETMANA] )
+Click for Social Options,Bấm để xem tùy chọn xã hội
+"Click on the |cFFFFBA00Send Pet To Town|u icon in your pet's inventory or near his health badge to send them off to sell your excess items, so that you can keep adventuring.","Bấm biểu tượng |cFFFFBA00Gửi thú cưng về thị trấn|u trong túi đồ thú cưng hoặc cạnh huy hiệu máu của nó để gửi đi bán đồ thừa, để bạn tiếp tục phiêu lưu."
+Close,Đóng
+Close Active Portal,Đóng cổng đang mở
+Close All Menus,Đóng mọi menu
+Close Panel,Đóng bảng
+Cold Steel Mastery,Tinh thông Thép lạnh
+Collar,Vòng cổ
+Collar Slot\n\n |c00ff9933The best way to find\nCollars is to fish in\ndangerous areas!|u,Ô vòng cổ\n\n |c00ff9933Cách tốt nhất để tìm\nvòng cổ là câu cá ở\nkhu vực nguy hiểm!|u
+Combat Log,Nhật ký chiến đấu
+CombatLog,Nhật ký chiến đấu
+Combine ingredients\nto learn,Kết hợp nguyên liệu\nđể học
+ComboText,ComboText
+Compatibility options,Tùy chọn tương thích
+Compatible rooms only,Chỉ phòng tương thích
+Complete,Hoàn thành
+Completed Quests,Nhiệm vụ đã xong
+Configure bar,Thiết lập thanh
+Confirm,Xác nhận
+Confirm Password,Xác nhận mật khẩu
+Confirm Reward Selection,Xác nhận chọn thưởng
+Confirm Trade,Xác nhận giao dịch
+Confirm sale,Xác nhận bán
+Conflict,Xung đột
+Conflict with Control,Xung đột với phím
+Connect to online services first.,Hãy kết nối dịch vụ trực tuyến trước.
+Connected successfully.,Kết nối thành công.
+Connected to host. Connecting to peers...,Đã kết nối chủ phòng. Đang kết nối người chơi khác...
+Connecting,Đang kết nối
+Connecting to host...,Đang kết nối chủ phòng...
+Connecting to lobby service...,Đang kết nối dịch vụ sảnh...
+Connecting to online services...,Đang kết nối dịch vụ trực tuyến...
+Connection failed,Kết nối thất bại
+Connection failed: Blocked by player in game,Kết nối thất bại: Bị người chơi trong game chặn
+Connection failed: Game full,Kết nối thất bại: Game đã đầy
+Connection failed: Game no longer exists,Kết nối thất bại: Game không còn tồn tại
+Connection failed: Incorrect password,Kết nối thất bại: Sai mật khẩu
+Connection failed: Version mismatch,Kết nối thất bại: Khác phiên bản
+Console,Bảng lệnh
+Console commands used.,Đã dùng lệnh console.
+Construction Skills,Kỹ năng Construction
+Consumables,Vật phẩm tiêu hao
+Consumables Inventory,Túi đồ tiêu hao
+Consumables Tab,Tab tiêu hao
+Continue,Tiếp tục
+Continue Anyway,Vẫn tiếp tục
+Continue to the \nRunic Games account management website?,Tiếp tục tới trang \nquản lý tài khoản Runic Games?
+Control,Phím
+Controller,Tay cầm
+Controller Vibration,Rung tay cầm
+Controls,Điều khiển
+Conveys,Truyền
+Cooldown,Hồi chiêu
+Cost: 1 skill point,Giá: 1 điểm kỹ năng
+Could not add this friend.,Không thể kết bạn với người này.
+Could not confirm whether linking finished. Please sign in again.,Không xác nhận được việc liên kết đã xong. Vui lòng đăng nhập lại.
+Could not connect to lobby server,Không thể kết nối máy chủ sảnh
+Could not reach the account service. Please try again later.,Không thể kết nối dịch vụ tài khoản. Vui lòng thử lại sau.
+Crash Report,Báo cáo lỗi
+Create Game,Tạo game
+Create a New Game,Tạo game mới
+"Create a new account, \nmanage an existing account,\nor retrive a lost password.","Tạo tài khoản mới, \nquản lý tài khoản,\nhoặc lấy lại mật khẩu."
+"Create an open room, or set a password for private play. Invited friends must still enter the password.","Tạo phòng mở, hoặc đặt mật khẩu để chơi riêng. Bạn bè được mời vẫn phải nhập mật khẩu."
+Create or join an Internet room with an open slot first.,Hãy tạo hoặc vào một phòng Internet còn chỗ trước.
+Create or manage your account!,Tạo hoặc quản lý tài khoản!
+Credits,Nhóm phát triển
+Crit and Dodge,Chí mạng và Né tránh
+Critical,Chí mạng
+Critical Chance,Tỉ lệ chí mạng
+Critical Damage,Sát thương chí mạng
+Critical Damage Bonus,Sát thương chí mạng cộng thêm
+Crossbow,Nỏ
+Ctr,Ctr
+Ctrl,Ctrl
+Ctrl-click to Split Stack,Ctrl-click để tách chồng
+Current Level: ,Cấp hiện tại: 
+Current Location,Vị trí hiện tại
+Current Party,Tổ đội hiện tại
+Current Rank,Bậc hiện tại
+"Customize keys for skills, items and menus.","Tùy chỉnh phím cho kỹ năng, vật phẩm và menu."
+Cycle Skills Down,Đổi kỹ năng xuống
+Cycle Skills Up,Đổi kỹ năng lên
+DEMO,DEMO
+Damage,Sát thương
+Damage Arc,Vòng sát thương
+Damage Dealt,Sát thương gây ra
+Damage Per Second,Sát thương mỗi giây
+Damage Taken,Sát thương nhận vào
+Damage penalty applied to a Fumbled attack,Mức giảm sát thương của đòn Hụt tay
+Damage per Second,Sát thương mỗi giây
+Daphne Cabral\nEmily and Bunny\nGabbers\nKatie Garner\nZoey Baldree\nEmma June Baldree\nGearbox\nWade Callender\nDavid Eddings\nBen Donges\nFalcor \n,Daphne Cabral\nEmily and Bunny\nGabbers\nKatie Garner\nZoey Baldree\nEmma June Baldree\nGearbox\nWade Callender\nDavid Eddings\nBen Donges\nFalcor \n
+Dead,Đã chết
+Deaths,Số lần chết
+Decline,Từ chối
+Decline Quest,Từ chối nhiệm vụ
+Decline Trade Request,Từ chối giao dịch
+Defaults,Mặc định
+Defeated,Đã bị hạ
+Defense,Phòng thủ
+Defensive,Phòng thủ
+Defensive Spell,Phép phòng thủ
+Delete,Xóa
+Demo Mode,Chế độ Demo
+Description,Mô tả
+Description of the game,Mô tả game
+Destroy the Gems currently socketed into this item,Phá hủy các ngọc đang khảm trong vật phẩm này
+"Destroy this item, in order to recover any socketed Gems",Phá hủy vật phẩm này để lấy lại các ngọc đã khảm
+Details,Chi tiết
+Dexterity,Khéo léo
+Dexterity Bonus,Khéo léo cộng thêm
+Dialog,Hội thoại
+Dialog Text,Chữ hội thoại
+Difficulty,Độ khó
+Difficulty of Server,Độ khó máy chủ
+Difficulty of games to list,Độ khó của game cần liệt kê
+Difficulty of the game,Độ khó của game
+Disabling Hardware Skinning can drastically decrease frame rate.\nHardware Skinning enables GFX card acceleration of skinning.\nOnly disable for compatibility reasons.,Tắt Hardware Skinning có thể giảm FPS rất nhiều.\nHardware Skinning dùng card đồ họa để tăng tốc skinning.\nChỉ tắt khi gặp lỗi tương thích.
+Disconnected,Mất kết nối
+Disenchant Item Cost,Phí gỡ phù phép
+Display,Hiển thị
+"Display, detail and visual effects.","Hiển thị, chi tiết và hiệu ứng hình ảnh."
+Do you wish to Exit?,Bạn muốn thoát?
+Do you wish to continue?,Bạn muốn tiếp tục?
+Do you wish to travel to Cacklespit's Realm?,Bạn muốn đi tới Cacklespit's Realm?
+Do you wish to travel to The Blightbogs?,Bạn muốn đi tới The Blightbogs?
+Do you wish to travel to Zeryphesh?,Bạn muốn đi tới Zeryphesh?
+Do you wish to travel to the Estherian Enclave?,Bạn muốn đi tới Estherian Enclave?
+Do you wish to travel to the Imperial Camp?,Bạn muốn đi tới Imperial Camp?
+Dodge,Né tránh
+Dodge Chance,Tỉ lệ né tránh
+Dodge Mastery,Tinh thông Né tránh
+"Doing so will start your adventure anew. All of your items, statistics and skills will remain unchanged, but the game will begin at level |cFFA1D0FC<STAT1>|u.\n\nYou will be unable to play with any characters who do not occupy the same New Game Plus tier.","Làm vậy sẽ bắt đầu lại cuộc phiêu lưu. Mọi vật phẩm, chỉ số và kỹ năng giữ nguyên, nhưng game sẽ bắt đầu ở cấp |cFFA1D0FC<STAT1>|u.\n\nBạn sẽ không thể chơi cùng nhân vật ở bậc New Game Plus khác."
+Done,Xong
+"Draws up to 120 frames per second on displays that support it.\nSmoother, but uses more battery and runs warmer.",Vẽ tối đa 120 khung hình/giây trên màn hình hỗ trợ.\nMượt hơn nhưng tốn pin và nóng máy hơn.
+Drop potion to heal or restore mana,Thả bình để hồi máu hoặc mana
+Dual Wielding Bonus,Thưởng song thủ
+Dual-wield only,Chỉ song thủ
+Dungeon Properties,Thuộc tính hầm ngục
+Duration,Thời gian
+Dynamic Resolution,Độ phân giải động
+Dynamic Resolution lowers the 3D resolution in busy scenes to keep the frame rate steady.\nThe interface stays sharp.,Độ phân giải động giảm độ phân giải 3D ở cảnh đông để giữ FPS ổn định.\nGiao diện vẫn sắc nét.
+Dynamite,Thuốc nổ
+EMBERMAGE CHARGE BAR,THANH TÍCH LŨY EMBERMAGE
+ENGINEER CHARGE BAR,THANH TÍCH LŨY ENGINEER
+ERROR,LỖI
+Easy,Dễ
+Echo Pass,Đèo Vọng Âm (Echo Pass)
+Electric,Điện
+Electric Armor,Giáp điện
+Electric Resist,Kháng điện
+Elemental Armors,Giáp nguyên tố
+Elemental Attunement,Hòa hợp nguyên tố
+Elemental Damage Bonuses,Sát thương nguyên tố cộng thêm
+Elemental Damage Reductions,Giảm sát thương nguyên tố
+Elemental Damages,Sát thương nguyên tố
+Elite,Tinh nhuệ
+Ember Hammer,Búa Ember
+Embermage,Embermage
+Emberquake,Địa chấn Ember
+Empty,Trống
+Empty Socket,Lỗ khảm trống
+Enable/Disable Level Difference Filter,Bật/Tắt lọc chênh lệch cấp
+Enables verbal alerts for low Mana or Health and fleeing pets,Bật cảnh báo bằng giọng khi thiếu mana/máu và khi thú cưng bỏ chạy
+Enabling Always Show Player Names will set all other players \nto have their name visible above their head at all times.\n\nDisabling Always Show Player Names will cause them to be displayed \nonly if the Show Items Toggle is on or the Show Items Modifier button is pressed.,Bật Luôn hiện tên người chơi sẽ luôn hiển thị tên \ncủa người chơi khác trên đầu họ.\n\nTắt Luôn hiện tên người chơi thì tên chỉ hiện \nkhi bật Hiện vật phẩm hoặc khi giữ phím Hiện vật phẩm.
+Enchant,Phù phép
+Enchant Item Cost,Phí phù phép
+Enchanted,Đã phù phép
+Enchanter,Thợ phù phép
+"Enchanters can bestow new properties on your equipment.\n\nNot all Enchanters are the same - some can enchant an item only once, while others may do so 2 or more times.\n\nNot all Enchanters provide the same enchantments - some may even add sockets to your equipment.","Thợ phù phép có thể ban thuộc tính mới cho trang bị.\n\nMỗi thợ phù phép một khác - có người chỉ phù phép một lần, có người làm được 2 lần trở lên.\n\nHiệu ứng phù phép cũng khác nhau - có người còn thêm lỗ khảm cho trang bị."
+Enchantments,Phù phép
+Engineer,Engineer
+Enter,Vào
+Entrance,Lối vào
+Equip,Trang bị
+Equipment,Trang bị
+Equipment Augmented!,Trang bị đã cường hóa!
+Equipment Inventory,Túi trang bị
+Equipment Tab,Tab trang bị
+Equipment change failed; the previous equipment was restored.,Đổi trang bị thất bại; đã khôi phục trang bị trước.
+Equipped,Đang trang bị
+"Equipped with Ember-powered weapons and armor, Engineers keep the frontier in working order.","Với vũ khí và giáp chạy bằng Ember, Engineer giữ cho vùng biên giới luôn vận hành."
+Error,Lỗi
+Eviscerate,Moi ruột
+Execute Chance,Tỉ lệ kết liễu
+Exit,Thoát
+Exit the game on another device and try again.,Thoát game trên thiết bị khác rồi thử lại.
+Exit to main menu,Thoát ra menu chính
+Exit?,Thoát?
+Experience,Kinh nghiệm
+Experience Reward,Thưởng kinh nghiệm
+Experience progress to next level,Tiến độ kinh nghiệm lên cấp
+FPS Details,Chi tiết FPS
+FPS: <STAT1>,FPS: <STAT1>
+FXAA smooths jagged edges in the 3D scene.\nDisabling FXAA can improve frame rate.,FXAA làm mượt cạnh răng cưa trong cảnh 3D.\nTắt FXAA có thể tăng FPS.
+Failed to add as friend - invalid name!,Kết bạn thất bại - tên không hợp lệ!
+Failed to block - invalid name!,Chặn thất bại - tên không hợp lệ!
+Failed to remove friend - invalid name!,Xóa bạn thất bại - tên không hợp lệ!
+Failed to send private message - invalid name!,Gửi tin nhắn riêng thất bại - tên không hợp lệ!
+Failed to unblock - invalid name!,Bỏ chặn thất bại - tên không hợp lệ!
+Failed to vote kick - invalid name!,Bỏ phiếu đuổi thất bại - tên không hợp lệ!
+Failed to whisper - invalid name!,Nhắn riêng thất bại - tên không hợp lệ!
+Fame,Danh vọng
+Fame Increased,Danh vọng tăng
+Fame Reward,Thưởng danh vọng
+Fame progress to next level,Tiến độ danh vọng lên cấp
+Fast Attack Speed,Tốc độ đánh nhanh
+Feed,Cho ăn
+Filter By Level Range,Lọc theo khoảng cấp
+Filter By Name Prefix,Lọc theo tiền tố tên
+Filters,Bộ lọc
+Filters never create or join a room. Select a room before joining.,Bộ lọc không tạo hay vào phòng. Hãy chọn phòng trước khi vào.
+Fire,Lửa
+Fire Armor,Giáp lửa
+Fire Bash,Đập lửa
+Fire Resist,Kháng lửa
+Firewall Problems Detected!,Phát hiện lỗi tường lửa!
+Fish,Cá
+Fish Caught,Cá đã câu
+Fishing,Câu cá
+Fishing Luck Bonus,May mắn câu cá cộng thêm
+Flame Hammer,Búa lửa
+Fleeing,Bỏ chạy
+Floating Damage & Text,Số sát thương & chữ nổi
+"Floating Damage & Text sets the behavior of the floating numbers and \ntext events that appear over player characters and monsters in the game.\n\nVerbose - All events are displayed\nNormal - Block, parry, shield shatter, and damage absorption events are muted\nSparse - Only critical damage, death blows, and quest\system events are displayed\nNone - Only quest\system events are displayed","Số sát thương & chữ nổi quyết định cách hiển thị các con số và \nchữ sự kiện nổi trên nhân vật và quái vật trong game.\n\nChi tiết - Hiện mọi sự kiện\nThường - Ẩn sự kiện đỡ đòn, gạt đòn, vỡ khiên và hấp thụ sát thương\nÍt - Chỉ hiện sát thương chí mạng, đòn kết liễu và sự kiện nhiệm vụ\hệ thống\nKhông - Chỉ hiện sự kiện nhiệm vụ\hệ thống"
+Floating Joystick,Joystick nổi
+Floor,Tầng
+Focus,Tập trung
+Focus Bonus,Tập trung cộng thêm
+Forcefield,Trường lực
+Forgot Password,Quên mật khẩu
+Forgot your password?,Quên mật khẩu?
+Found,Đã tìm thấy
+Free,Miễn phí
+Friend,Bạn bè
+Friends,Bạn bè
+Friends List,Danh sách bạn bè
+Friends Only,Chỉ bạn bè
+Frost Skills,Kỹ năng Frost
+Fullscreen,Toàn màn hình
+Fumble Chance,Tỉ lệ hụt tay
+Fumble Damage Penalty,Mức giảm sát thương khi hụt tay
+Fumble Recovery,Hồi phục sau hụt tay
+Function 1,Chức năng 1
+Function 10,Chức năng 10
+Function 11,Chức năng 11
+Function 12,Chức năng 12
+Function 2,Chức năng 2
+Function 3,Chức năng 3
+Function 4,Chức năng 4
+Function 5,Chức năng 5
+Function 6,Chức năng 6
+Function 7,Chức năng 7
+Function 8,Chức năng 8
+Function 9,Chức năng 9
+Fusillade,Loạt đạn
+Game,Game
+Game & Interface,Trò chơi & Giao diện
+Game Name,Tên game
+Game Name Exists,Tên game đã tồn tại
+Game Rank,Bậc game
+Game Rooms,Phòng game
+Game Settings,Cài đặt game
+Gameplay,Lối chơi
+Games must be within this many levels of your player level to display,Game phải chênh không quá số cấp này so với nhân vật của bạn mới hiển thị
+Games only with friends in them,Chỉ game có bạn bè
+Gem Saver,Giữ ngọc
+Gem Smasher,Đập ngọc
+Gems,Ngọc
+Glaive Throw,Ném Glaive
+Glancing Blow,Đòn sượt
+Gloves,Găng tay
+Gloves Slot (Empty),Ô găng tay (Trống)
+Go to Runic Accounts website,Tới trang tài khoản Runic
+Gold,Vàng
+Gold Drop Bonus,Vàng rơi thêm
+Gold Gathered,Vàng đã nhặt
+Gold Reward,Thưởng vàng
+Gold: ,Vàng: 
+Golden Key,Chìa khóa vàng
+Graphics,Đồ họa
+Gravity Well,Giếng trọng lực
+Greataxe,Rìu lớn
+Greathammer,Búa lớn
+Greatsword,Đại kiếm
+HDR Highlights,Làm sáng HDR
+HP,HP
+HP ,HP 
+Hailstorm,Mưa đá
+Hard,Khó
+Hardcore,Hardcore
+Hardcore Mode means that death is PERMANENT! Only for the Brave.,Chế độ Hardcore nghĩa là chết là VĨNH VIỄN! Chỉ dành cho người dũng cảm.
+Hardcore characters must join Hardcore games.,Nhân vật Hardcore phải vào game Hardcore.
+Hardware Skinning *,Hardware Skinning *
+Has played modded games.,Đã chơi game có mod.
+Health,Máu
+Health Potion,Bình máu
+Health Regeneration,Hồi máu
+Helmet,Mũ
+Helmet Slot (Empty),Ô mũ (Trống)
+Help,Trợ giúp
+Hide,Ẩn
+High,Cao
+Highest Damage Dealt,Sát thương gây ra cao nhất
+Highest Damage Taken,Sát thương nhận vào cao nhất
+Hold Position,Đứng yên
+"Hold |cFFFFBA00[ALT]|u to see any items scattered on the ground, or toggle this view with the magnifying glass icon.","Giữ |cFFFFBA00[ALT]|u để xem vật phẩm rơi trên đất, hoặc bật/tắt bằng biểu tượng kính lúp."
+Holding |cFFFFBA00[CTRL]|u while attacking will only move you or use a skill if you have a target highlit. This is useful to prevent inadvertent movement during fast combat.,Giữ |cFFFFBA00[CTRL]|u khi tấn công sẽ chỉ di chuyển hoặc dùng kỹ năng nếu có mục tiêu được chọn. Hữu ích để tránh đi lung tung khi đánh nhanh.
+Holding |cFFFFBA00[SHIFT]|u while attacking will force you to remain in place during combat.,Giữ |cFFFFBA00[SHIFT]|u khi tấn công sẽ buộc bạn đứng yên trong lúc chiến đấu.
+Holding |cFFFFBA00[SHIFT]|u while clicking on an item in a Merchant screen will instantly sell or buy it.,Giữ |cFFFFBA00[SHIFT]|u khi bấm vào vật phẩm ở màn hình thương nhân sẽ bán hoặc mua ngay.
+Holding |cFFFFBA00[SHIFT]|u while clicking on an item will cause your pet to run and pick it up.,Giữ |cFFFFBA00[SHIFT]|u khi bấm vào vật phẩm sẽ cho thú cưng chạy tới nhặt.
+Howl,Hú
+Hunter Skills,Kỹ năng Hunter
+I,I
+IDENTIFY?,GIÁM ĐỊNH?
+II,II
+III,III
+"IME is not available in Fullscreen mode.\nTo use IME, enable\n|cFFEAAA15Windowed Fullscreen Mode|u\nfrom the Settings menu.","IME không dùng được ở chế độ Toàn màn hình.\nĐể dùng IME, hãy bật\n|cFFEAAA15Toàn màn hình dạng cửa sổ|u\ntrong menu Cài đặt."
+INVALID LEVEL DELTA,CHÊNH LỆCH CẤP KHÔNG HỢP LỆ
+INVALID SERVER NAME,TÊN MÁY CHỦ KHÔNG HỢP LỆ
+ITEMS,VẬT PHẨM
+Ice,Băng
+Ice Armor,Giáp băng
+Ice Resist,Kháng băng
+Iceshield,Khiên băng
+Identify,Giám định
+Identify Scroll,Cuộn giám định
+"If you choose this option, your results will be","Nếu chọn tùy chọn này, kết quả của bạn sẽ là"
+In Memoriam\nBen Boos,Tưởng nhớ\nBen Boos
+Incomplete,Chưa xong
+Incorrect number of stat points.,Số điểm chỉ số không đúng.
+Incorrect password. Please try again.,Sai mật khẩu. Vui lòng thử lại.
+Increase in the chance to catch better fish,Tăng tỉ lệ câu được cá tốt hơn
+Increase in the chance to find higher classes\nof magical loot from monsters and chests,Tăng tỉ lệ tìm được đồ ma thuật\ncấp cao hơn từ quái vật và rương
+Increases physical and elemental armor,Tăng giáp vật lý và giáp nguyên tố
+Increases the chance to block attacks with a shield,Tăng tỉ lệ đỡ đòn bằng khiên
+Increases the chance to evade enemy attacks,Tăng tỉ lệ né đòn của kẻ địch
+Increases the chance to parry enemy attacks when using melee weapons,Tăng tỉ lệ gạt đòn của kẻ địch khi dùng vũ khí cận chiến
+Increases the chance to perform a critical attack\n,Tăng tỉ lệ ra đòn chí mạng\n
+Increases the chance to strike with two similar weapons simultaneously,Tăng tỉ lệ đánh cùng lúc bằng hai vũ khí cùng loại
+Increases the damage done by weapons,Tăng sát thương của vũ khí
+Increases the damage done for critical attacks,Tăng sát thương của đòn chí mạng
+Increases the magic damage done by weapons and skills,Tăng sát thương phép của vũ khí và kỹ năng
+Inferno Skills,Kỹ năng Inferno
+Inflicts ,Gây 
+Ingredients,Nguyên liệu
+Input Settings,Cài đặt điều khiển
+Inspect,Xem
+Inspect Player,Xem người chơi
+Interact,Tương tác
+Interface,Giao diện
+Internet,Internet
+Invalid Description,Mô tả không hợp lệ
+Invalid username or password\nor\naccount not associated with purchase,Sai tên đăng nhập hoặc mật khẩu\nhoặc\ntài khoản không gắn với giao dịch mua
+Inventory,Túi đồ
+Inventory Panel,Bảng túi đồ
+Inventory [[KB:InventoryMenu]],Túi đồ [[KB:InventoryMenu]]
+Inventory full. The item is still equipped.,Túi đồ đầy. Vật phẩm vẫn đang được trang bị.
+Invitation sent.,Đã gửi lời mời.
+Invite,Mời
+Invite to Game,Mời vào game
+Item Display,Hiển thị vật phẩm
+Item Modified,Vật phẩm đã thay đổi
+Item must be identified before use,Vật phẩm phải được giám định trước khi dùng
+Items Enchanted,Vật phẩm đã phù phép
+Items Identified,Vật phẩm đã giám định
+Items Transmuted,Vật phẩm đã biến đổi
+Items or prices changed. Select the items again.,Vật phẩm hoặc giá đã thay đổi. Hãy chọn lại vật phẩm.
+Join,Vào
+Join Game,Vào game
+Join the Selected Game,Vào game đã chọn
+Journal,Nhật ký
+Justin Miller\nLeo Miller\nMatt Munroe\nAdam Perin\nWonder Russell\nErich Schaefer\nMax Schaefer\nTim Swope\nJamus Thayn\nMatt Tinari\nMatt Tanwanteng\nJesse Tucker\nColin Turner\nMatt Uelmen\nBrian Ward\nAaron Wardell\nJD Wiker\nMatt Wyatt\nJolene Ziegler\n,Justin Miller\nLeo Miller\nMatt Munroe\nAdam Perin\nWonder Russell\nErich Schaefer\nMax Schaefer\nTim Swope\nJamus Thayn\nMatt Tinari\nMatt Tanwanteng\nJesse Tucker\nColin Turner\nMatt Uelmen\nBrian Ward\nAaron Wardell\nJD Wiker\nMatt Wyatt\nJolene Ziegler\n
+Keep the defaults unless you encounter compatibility issues.,Giữ mặc định trừ khi gặp lỗi tương thích.
+Key,Phím
+Keyboard,Bàn phím
+Keyboard & Mouse,Bàn phím & Chuột
+"Keyboard, mouse and controller.","Bàn phím, chuột và tay cầm."
+Keys,Phím
+Kick,Đuổi
+LAN,LAN
+LAN Games,Game LAN
+LMB,Chuột trái
+Lan Play,Chơi LAN
+Language *,Ngôn ngữ *
+"Language, information and play preferences.","Ngôn ngữ, thông tin và tùy chọn chơi."
+Largest health potion,Bình máu lớn nhất
+Largest mana potion,Bình mana lớn nhất
+Largest rejuvenation potion,Bình hồi phục lớn nhất
+Later,Để sau
+Learn,Học
+"Leave your current game and join your friend? Your progress will be saved. If you are hosting, other players will be disconnected.","Rời game hiện tại để vào game của bạn bè? Tiến độ sẽ được lưu. Nếu bạn là chủ phòng, người chơi khác sẽ bị ngắt kết nối."
+Leave your current game before accepting a Steam invitation.,Hãy rời game hiện tại trước khi nhận lời mời Steam.
+Left / Right,Trái / Phải
+Left Hand Weapon Slot (Empty),Ô vũ khí tay trái (Trống)
+Left Mouse Button Attack,Tấn công bằng chuột trái
+Left hand require,Tay trái yêu cầu
+Left stick / D-pad,Cần trái / D-pad
+Legendary,Huyền thoại
+Legendary ,Huyền thoại · 
+Leggings,Quần giáp
+Leggings Slot (Empty),Ô quần giáp (Trống)
+Level,Cấp
+Level Data,Dữ liệu màn
+Level Range,Khoảng cấp
+Level Range of Server,Khoảng cấp của máy chủ
+Level Range*,Khoảng cấp*
+Level Up,Lên cấp
+Level is greater than maximum level.,Cấp vượt quá cấp tối đa.
+Light,Nhẹ
+Lighting Info,Thông tin ánh sáng
+Lighting Only,Chỉ ánh sáng
+Link TapTap,Liên kết TapTap
+"Link TapTap account ""{0}"" to this Steam account? Afterwards you can sign in to the same account with either one. This cannot be undone.","Liên kết tài khoản TapTap ""{0}"" với tài khoản Steam này? Sau đó bạn có thể đăng nhập cùng tài khoản bằng một trong hai. Không thể hoàn tác."
+Linking TapTap account...,Đang liên kết tài khoản TapTap...
+Linking failed. Please try again later.,Liên kết thất bại. Vui lòng thử lại sau.
+Lists games that are password protected or not,Liệt kê game có hoặc không có mật khẩu
+Load,Tải game
+Lobby Options,Tùy chọn sảnh
+Log,Nhật ký
+Log In,Đăng nhập
+Log in,Đăng nhập
+Log out,Đăng xuất
+Logged In,Đã đăng nhập
+Login Failed,Đăng nhập thất bại
+Login failed,Đăng nhập thất bại
+Long Range Mastery,Tinh thông Tầm xa
+Lootables Looted,Rương đã mở
+Lore Skills,Kỹ năng Lore
+Low,Thấp
+Low Resource Verbal Alerts,Cảnh báo bằng giọng khi thiếu tài nguyên
+Luck Bonus,May mắn cộng thêm
+MMB,Chuột giữa
+MOD NAME,TÊN MOD
+MP,MP
+MWDOWN,Lăn chuột xuống
+MWUP,Lăn chuột lên
+Mace,Chùy
+Magic,Ma thuật
+Magic Damage,Sát thương phép
+Magical,Ma thuật
+Magma Spear,Giáo dung nham
+Makes spell effects and other highlights brighter on HDR displays.\nThe rest of the picture stays as it is.,Làm hiệu ứng phép và các điểm sáng khác sáng hơn trên màn hình HDR.\nPhần còn lại của hình ảnh giữ nguyên.
+Mana,Mana
+Mana Cost,Tốn mana
+Mana Pool,Lượng mana
+Mana Potion,Bình mana
+Mana Regeneration,Hồi mana
+Manage,Quản lý
+Manage Account,Quản lý tài khoản
+Manage hotbar,Quản lý thanh nhanh
+Manticore,Manticore
+Map,Bản đồ
+Map Control,Điều khiển bản đồ
+Map Overlay Opacity,Độ mờ bản đồ phủ
+Map Overlay Opacity controls the opacity of the \nmap when displayed over the playing area.,Độ mờ bản đồ phủ điều chỉnh độ trong suốt của \nbản đồ khi hiển thị đè lên màn chơi.
+Map Visibility,Hiển thị bản đồ
+Mapworks,Xưởng Bản Đồ (Mapworks)
+Mapworks Initiating,Mapworks đang khởi động
+Mapworks Safety,An toàn Mapworks
+Master Key,Chìa khóa chủ
+Max HP,HP tối đa
+Max HP/MP,HP/MP tối đa
+Max MP,MP tối đa
+Max Players,Số người chơi tối đa
+Max enchantments,Số phù phép tối đa
+Max sockets,Số lỗ khảm tối đa
+Maximum Enchantments: <STAT1>,Phù phép tối đa: <STAT1>
+Maximum Health (HP),Máu tối đa (HP)
+Maximum Level,Cấp tối đa
+Maximum Mana (MP),Mana tối đa (MP)
+Maximum level a player can be to join the game,Cấp tối đa người chơi được vào game
+Maximum number of players allowed in the game,Số người chơi tối đa trong game
+Maximum rank,Bậc tối đa
+Medium,Trung bình
+Memory Using/Max: <STAT1>/<STAT2>,Bộ nhớ dùng/tối đa: <STAT1>/<STAT2>
+Menu,Menu
+Menus,Menu
+Messages Recieved,Tin nhắn đã nhận
+Messages Sent,Tin nhắn đã gửi
+Min HP,HP tối thiểu
+Min HP/MP,HP/MP tối thiểu
+Min MP,MP tối thiểu
+Minimum Level,Cấp tối thiểu
+Minimum level a player can be to join the game,Cấp tối thiểu người chơi được vào game
+Miscellaneous items for sale,Vật phẩm linh tinh đang bán
+Miss,Trượt
+Missile Range Bonus,Tầm bắn cộng thêm
+Missile Reflect Chance,Tỉ lệ phản đạn
+Missile Reflect DPS,DPS phản đạn
+Missing Mod,Thiếu mod
+Missing Mods Detected!,Phát hiện thiếu mod!
+Mod Collection Details,Chi tiết bộ sưu tập mod
+Mod Configurations,Cấu hình mod
+Mod Details,Chi tiết mod
+Mod Filter,Lọc mod
+Mod History,Lịch sử mod
+Mod Mode Active - Using Mod Save Folder,Đang bật chế độ mod - Dùng thư mục lưu riêng cho mod
+Mod Warning,Cảnh báo mod
+Mod: ,Mod: 
+Modified Damage per Second for this weapon,DPS đã điều chỉnh của vũ khí này
+Modified electrical damage per attack for this weapon,Sát thương điện mỗi đòn đã điều chỉnh của vũ khí này
+Modified fire damage per attack for this weapon,Sát thương lửa mỗi đòn đã điều chỉnh của vũ khí này
+Modified ice damage per attack for this weapon,Sát thương băng mỗi đòn đã điều chỉnh của vũ khí này
+Modified physical damage per attack for this weapon,Sát thương vật lý mỗi đòn đã điều chỉnh của vũ khí này
+Modified poison damage per attack for this weapon,Sát thương độc mỗi đòn đã điều chỉnh của vũ khí này
+Modifier,Phím bổ trợ
+Mods Active,Mod đang bật
+Mods Currently Installed,Mod đã cài
+Monitor,Màn hình
+Monsters,Quái vật
+Monsters Exploded,Quái vật bị nổ tung
+Monsters Killed,Quái vật đã hạ
+Most Recent Mods,Mod gần đây
+Move,Di chuyển
+Move the gem to your bag to socket it.,Chuyển ngọc vào túi để khảm.
+Move/Attack,Di chuyển/Tấn công
+Multiplayer,Nhiều người chơi
+Music Volume,Âm lượng nhạc
+"Music, effects and spoken alerts.","Nhạc, hiệu ứng và cảnh báo bằng giọng."
+Mute Music,Tắt nhạc
+Mute Sound,Tắt âm thanh
+NA,NA
+NG,NG
+NOTE: You may only reclaim Skill Points while your character is of level 10 or below.,LƯU Ý: Bạn chỉ có thể lấy lại điểm kỹ năng khi nhân vật ở cấp 10 trở xuống.
+NOTE: You may only reclaim the last 3 Skill Points you have invested.,LƯU Ý: Bạn chỉ có thể lấy lại 3 điểm kỹ năng đã đầu tư gần nhất.
+NUM 0,NUM 0
+NUM 1,NUM 1
+NUM 2,NUM 2
+NUM 3,NUM 3
+NUM 4,NUM 4
+NUM 5,NUM 5
+NUM 6,NUM 6
+NUM 7,NUM 7
+NUM 8,NUM 8
+NUM 9,NUM 9
+NVIDIA DLSS,NVIDIA DLSS
+NVIDIA DLSS uses AI to boost frame rates while maintaining great image quality and responsiveness. This feature requires a GeForce RTX graphics card.\nPress Ctrl+D in game to switch it off and on again for a quick comparison.,NVIDIA DLSS dùng AI để tăng FPS mà vẫn giữ chất lượng hình ảnh và độ phản hồi tốt. Cần card đồ họa GeForce RTX.\nNhấn Ctrl+D trong game để bật/tắt nhanh và so sánh.
+Name of the game,Tên game
+Navigate,Điều hướng
+Near My Level,Gần cấp của tôi
+Necklace,Dây chuyền
+Network bytes/sec out: <STAT1> in: <STAT2>,Mạng byte/s gửi: <STAT1> nhận: <STAT2>
+New Game,Trò chơi mới
+New Game Plus,New Game Plus (Chơi lại nâng cao)
+New Game Plus Rank,Bậc New Game Plus
+New Quest,Nhiệm vụ mới
+New skill learned. Put it in an empty combat slot?,Đã học kỹ năng mới. Đặt vào ô chiến đấu trống?
+Next,Tiếp
+Next Appearance,Ngoại hình tiếp
+Next Face,Khuôn mặt tiếp
+Next Hair Color,Màu tóc tiếp
+Next Hair Style,Kiểu tóc tiếp
+Next Item,Vật phẩm tiếp
+Next Level,Cấp tiếp theo
+Next Page,Trang sau
+Next Rank,Bậc tiếp theo
+Next Unlock Level,Cấp mở khóa tiếp theo
+No,Không
+No Active Portal,Không có cổng đang mở
+No Steam friends available. Check your Steam connection.,Không có bạn bè Steam. Hãy kiểm tra kết nối Steam.
+No Tier upgrades available.,Không có nâng cấp bậc nào.
+No destination is available here yet.,Chưa có điểm đến nào ở đây.
+No enchantments,Không có phù phép
+No games found,Không tìm thấy game
+No games found. Change filters or create a game.,Không tìm thấy game. Đổi bộ lọc hoặc tạo game.
+No identified equipment with an empty socket.,Không có trang bị đã giám định còn lỗ khảm trống.
+No maps in inventory,Không có bản đồ trong túi đồ
+No orders,Không có lệnh
+No password,Không mật khẩu
+No player with the given name exists in the current level.,Không có người chơi nào tên này trong màn hiện tại.
+No potions,Không có bình
+No skill points,Không có điểm kỹ năng
+No skills\nto reset.,Không có kỹ năng\nđể đặt lại.
+"No space for this item in your equipment, backpack or pet bag. Nothing purchased.","Không còn chỗ cho vật phẩm này trong trang bị, ba lô hay túi thú cưng. Chưa mua gì."
+No space in the bag for this item. Nothing moved.,Túi không còn chỗ cho vật phẩm này. Chưa di chuyển gì.
+None,Không
+Normal,Thường
+Not Enough Storage,Không đủ chỗ chứa
+Not Logged In,Chưa đăng nhập
+Not enough XP for current level.,Không đủ XP cho cấp hiện tại.
+Not enough gold,Không đủ vàng
+Not enough inventory space. Equipment unchanged.,Không đủ chỗ trong túi đồ. Trang bị giữ nguyên.
+Not ready,Chưa sẵn sàng
+Note,Ghi chú
+Nothing in your bag fits this slot.,Không có gì trong túi vừa ô này.
+Number of Players,Số người chơi
+OK,OK
+OUTLANDER CHARGE BAR,THANH TÍCH LŨY OUTLANDER
+Off,Tắt
+Offensive Spell,Phép tấn công
+Offline,Ngoại tuyến
+Ogre3d\nCEGUI\nParticle Universe\nFMOD\nBink\n,Ogre3d\nCEGUI\nParticle Universe\nFMOD\nBink\n
+One,Một
+One of these accounts is restricted and cannot be linked.,Một trong các tài khoản này bị hạn chế và không thể liên kết.
+One or more mods have been disabled since this character was last played. Continuing may result in loss of data. Check the Mod Details for more information.,Một hoặc nhiều mod đã bị tắt kể từ lần chơi trước của nhân vật này. Tiếp tục có thể mất dữ liệu. Xem Chi tiết mod để biết thêm.
+Online,Trực tuyến
+Online services connected,Đã kết nối dịch vụ trực tuyến
+Online services unavailable,Dịch vụ trực tuyến không khả dụng
+Only people in your friends list can join your game,Chỉ người trong danh sách bạn bè mới vào được game của bạn
+Onslaught,Tấn công dồn dập
+Open,Mở
+Option3,Option3
+Options,Tùy chọn
+Options Menu,Menu tùy chọn
+Or,Hoặc
+Orders ,Lệnh 
+Orders cleared; prepaid gold refunded.,Đã xóa lệnh; vàng trả trước đã được hoàn.
+Organize Inventory,Sắp xếp túi đồ
+Other,Khác
+Outlander,Outlander
+Overload,Quá tải
+Panel Tabs,Tab bảng
+Parried,Đã gạt
+Parry Chance,Tỉ lệ gạt đòn
+Particle Detail,Chi tiết hạt
+Particle Detail sets the graphical quality of particles.\nLowering the detail improves frame rate.,Chi tiết hạt quyết định chất lượng hiệu ứng hạt.\nGiảm chi tiết sẽ tăng FPS.
+Party and Friends,Tổ đội và bạn bè
+Passive,Bị động
+Passive (skill),Bị động (kỹ năng)
+Passive Skills,Kỹ năng bị động
+Password,Mật khẩu
+Password (Optional),Mật khẩu (tùy chọn)
+Password Protected,Có mật khẩu
+Password Required,Cần mật khẩu
+Password for the game. Can be blank.,Mật khẩu của game. Có thể để trống.
+Password required,Cần mật khẩu
+Peer Data,Dữ liệu người chơi
+Percent Dexterity Bonus,Khéo léo cộng thêm (%)
+Percent Focus Bonus,Tập trung cộng thêm (%)
+Percent Strength Bonus,Sức mạnh cộng thêm (%)
+Percent Vitality Bonus,Thể lực cộng thêm (%)
+Percent chance to resist immobilization effects,Tỉ lệ % kháng hiệu ứng bất động
+Percent of your DPS dealt when reflecting missiles,% DPS của bạn gây ra khi phản đạn
+Percent reduction to slowing effects,% giảm hiệu ứng làm chậm
+Percentage increase in the amount of gold\nfound in any loot from monsters or chests,% tăng lượng vàng\ntìm được từ quái vật hoặc rương
+Percentage of attack damage applied to non-targeted\nenemies within the weapon's damage arc,% sát thương áp dụng lên kẻ địch không bị nhắm\ntrong vòng sát thương của vũ khí
+Percentage reduction in incoming electrical damage \nafter it has passed through any Elemental Resistance,% giảm sát thương điện nhận vào \nsau khi đã qua Kháng nguyên tố
+Percentage reduction in incoming fire damage \nafter it has passed through any Elemental Resistance,% giảm sát thương lửa nhận vào \nsau khi đã qua Kháng nguyên tố
+Percentage reduction in incoming ice damage \nafter it has passed through any Elemental Resistance,% giảm sát thương băng nhận vào \nsau khi đã qua Kháng nguyên tố
+Percentage reduction in incoming physical damage \nafter it has passed through any physical resistance,% giảm sát thương vật lý nhận vào \nsau khi đã qua kháng vật lý
+Percentage reduction in incoming poison damage \nafter it has passed through any Elemental Resistance,% giảm sát thương độc nhận vào \nsau khi đã qua Kháng nguyên tố
+Permafrost,Băng vĩnh cửu
+Pet,Thú cưng
+Pet Armor,Giáp thú cưng
+Pet Collar,Vòng cổ thú cưng
+Pet Consumables,Vật phẩm tiêu hao thú cưng
+Pet Consumables Inventory,Túi tiêu hao thú cưng
+Pet Electric Armor,Giáp điện thú cưng
+Pet Equipment,Trang bị thú cưng
+Pet Equipment Inventory,Túi trang bị thú cưng
+Pet Fire Armor,Giáp lửa thú cưng
+Pet Health,Máu thú cưng
+Pet Health and Mana,Máu và mana thú cưng
+Pet Ice Armor,Giáp băng thú cưng
+Pet Inventory,Túi đồ thú cưng
+Pet Mana Pool,Mana thú cưng
+Pet Panel,Bảng thú cưng
+Pet Panel [[KB:PetMenu]],Bảng thú cưng [[KB:PetMenu]]
+Pet Poison Armor,Giáp độc thú cưng
+Pet Spells,Phép thú cưng
+Pet Spells Inventory,Túi phép thú cưng
+Pet Tag Slot\n\n |c00ff9933The best way to find\nPet Tags is to fish \nin dangerous areas!|u,Ô thẻ thú cưng\n\n |c00ff9933Cách tốt nhất để tìm\nthẻ thú cưng là câu cá \nở khu vực nguy hiểm!|u
+Pet in town,Thú cưng đang ở thị trấn
+Pet is away. Recall to change orders.,Thú cưng đi vắng. Gọi về để đổi lệnh.
+Pet items or merchant changed. Review the sale again.,Vật phẩm thú cưng hoặc thương nhân đã đổi. Hãy xem lại đơn bán.
+Pet recalled; unfulfilled orders are kept.,Đã gọi thú cưng về; lệnh chưa xong vẫn được giữ.
+Pet sale processed. Gold received: ,Đã bán xong qua thú cưng. Vàng nhận được: 
+Pet sent to town.,Đã gửi thú cưng về thị trấn.
+Pet shopping,Thú cưng đi mua sắm
+Pet will return from town in,Thú cưng sẽ về từ thị trấn sau
+Phase Beast,Phase Beast
+Phase Beast Challenge,Thử thách Phase Beast
+Phase Room Intro Text,Phase Room Intro Text
+Phone Vibration,Rung điện thoại
+Physical,Vật lý
+Physical Armor,Giáp vật lý
+Physical Damage,Sát thương vật lý
+Physical Damage Bonus,Sát thương vật lý cộng thêm
+Physical Damage Reduction,Giảm sát thương vật lý
+Pick up / Place,Nhặt / Đặt
+Pin Open,Ghim mở
+Ping,Ping
+Pistol,Súng lục
+"Place an item here to destroy it, and recover any socketed Gems",Đặt vật phẩm vào đây để phá hủy nó và lấy lại ngọc đã khảm
+Place an item here to destroy socketed Gems,Đặt vật phẩm vào đây để phá hủy ngọc đã khảm
+Place in slot ,Đặt vào ô 
+Place ingredients here,Đặt nguyên liệu vào đây
+Play,Chơi
+Play a Game on the Internet,Chơi game qua Internet
+Play a Game on the Local Network,Chơi game qua mạng nội bộ
+Play a Single Player Game,Chơi đơn
+Player Effect Data,Dữ liệu hiệu ứng người chơi
+Player Is Typing,Người chơi đang gõ
+Player Options,Tùy chọn người chơi
+Player Quest Data,Dữ liệu nhiệm vụ người chơi
+Players,Người chơi
+Players In Game,Người chơi trong game
+Players and Pets,Người chơi và thú cưng
+Players on the same account cannot add each other as friends.,Người chơi cùng tài khoản không thể kết bạn với nhau.
+Playing Torchlight II,Đang chơi Torchlight II
+Playing as,Đang chơi bằng
+Please enter the account name or email address,Vui lòng nhập tên tài khoản hoặc email
+Please sign in with Steam once before linking.,Vui lòng đăng nhập Steam một lần trước khi liên kết.
+Please wait while Mapworks creates a stable connection.,Vui lòng chờ Mapworks tạo kết nối ổn định.
+Point Of Interest,Điểm đáng chú ý
+Poison,Độc
+Poison Armor,Giáp độc
+Poison Resist,Kháng độc
+Polearm,Vũ khí cán dài
+Portal,Cổng dịch chuyển
+Portals Used,Số cổng đã dùng
+Possible rewards,Phần thưởng có thể nhận
+Potion,Bình thuốc
+Potions Used,Số bình đã dùng
+Prefix of the server name,Tiền tố tên máy chủ
+Press a key or button,Nhấn một phím hoặc nút
+Press button to exit to the main menu.,Nhấn nút để thoát ra menu chính.
+"Press the |cFFFFBA00[Space Bar]|u to quickly close any currently open interface panels. If no panels are open, instead it will access your Inventory and Character panels.","Nhấn |cFFFFBA00[Space Bar]|u để nhanh chóng đóng các bảng giao diện đang mở. Nếu không có bảng nào mở, phím này sẽ mở Túi đồ và Bảng nhân vật."
+"Press |cFFFFBA00M|u to toggle the |cFFFFBA00minimap|u, and use the |cFFFFBA00[|u and |cFFFFBA00]|u keys to zoom in and out.","Nhấn |cFFFFBA00M|u để bật/tắt |cFFFFBA00bản đồ nhỏ|u, và dùng phím |cFFFFBA00[|u và |cFFFFBA00]|u để phóng to, thu nhỏ."
+Previous,Trước
+Previous Appearance,Ngoại hình trước
+Previous Face,Khuôn mặt trước
+Previous Hair Color,Màu tóc trước
+Previous Hair Style,Kiểu tóc trước
+Previous Item,Vật phẩm trước
+Previous Page,Trang trước
+Primary Weapon Set,Bộ vũ khí chính
+Prismatic Bolt,Tia lăng kính
+Put in,Cho vào
+QUEST ACCEPTED,ĐÃ NHẬN NHIỆM VỤ
+QUIT?,THOÁT?
+Quest,Nhiệm vụ
+Quest Complete,Hoàn thành nhiệm vụ
+Quest Item,Vật phẩm nhiệm vụ
+Quest Items Acquired,Vật phẩm nhiệm vụ đã nhận
+Quest Journal,Nhật ký nhiệm vụ
+Quest Menu,Menu nhiệm vụ
+Quest Panel,Bảng nhiệm vụ
+Quest Reward,Thưởng nhiệm vụ
+Quests,Nhiệm vụ
+Quests Completed,Nhiệm vụ đã xong
+Quests [[KB:QuestMenu]],Nhiệm vụ [[KB:QuestMenu]]
+Quick Save,Lưu nhanh
+Quickbar,Thanh nhanh
+Quickslot 0,Ô nhanh 0
+Quickslot 1,Ô nhanh 1
+Quickslot 2,Ô nhanh 2
+Quickslot 3,Ô nhanh 3
+Quickslot 4,Ô nhanh 4
+Quickslot 5,Ô nhanh 5
+Quickslot 6,Ô nhanh 6
+Quickslot 7,Ô nhanh 7
+Quickslot 8,Ô nhanh 8
+Quickslot 9,Ô nhanh 9
+Quit,Thoát
+Quit Menu,Menu thoát
+Quit to Main Menu,Thoát ra menu chính
+READ SCROLL,ĐỌC CUỘN GIẤY
+REMOVE,GỠ BỎ
+RMB,Chuột phải
+ROOM: <STAT1>,PHÒNG: <STAT1>
+Raleigh Briggs\nJuniper Brown\nRichard and Sandra Schaefer\nBud and Lulu\nTricia Lapp\nKirk and Maria Trevor\nNathan Rightnour\nLienn Lefler\nKelton Lefler\nMarshall and Barbara Chew\nMichael and Rita Lefler\n,Raleigh Briggs\nJuniper Brown\nRichard and Sandra Schaefer\nBud and Lulu\nTricia Lapp\nKirk and Maria Trevor\nNathan Rightnour\nLienn Lefler\nKelton Lefler\nMarshall and Barbara Chew\nMichael and Rita Lefler\n
+Randomize Features,Ngẫu nhiên ngoại hình
+Randomize Pet Name,Ngẫu nhiên tên thú cưng
+Range,Tầm đánh
+Rank,Bậc
+Rank ,Bậc 
+Rare,Hiếm
+Rare ,Hiếm · 
+Rare Fishing Hole,Hố câu hiếm
+Rate of Health naturally recovered when under \nthe character's maximum amount,Tốc độ máu tự hồi khi chưa \nđầy máu
+Rate of Mana naturally recovered when under\nthe character's maximum amount,Tốc độ mana tự hồi khi chưa\nđầy mana
+Recall Pet,Gọi thú cưng về
+Recall pet,Gọi thú cưng về
+Recall your pet before changing orders.,Hãy gọi thú cưng về trước khi đổi lệnh.
+Recalling pet will stop them from selling and purchasing.,Gọi thú cưng về sẽ dừng việc mua bán của nó.
+Recipes,Công thức
+Reconnecting...,Đang kết nối lại...
+Recover Skill Point,Lấy lại điểm kỹ năng
+Recovering ,Đang hồi 
+Recreate the world with randomized dungeons and fresh spawns,Tạo lại thế giới với hầm ngục ngẫu nhiên và quái mới
+Reduces the damage penalty if an attack is fumbled,Giảm mức phạt sát thương khi hụt tay
+Reel,Kéo cần
+Reflected,Đã phản
+Reflows Occuring: <STAT1>,Đang reflow: <STAT1>
+Refresh Game List,Làm mới danh sách game
+Remap Controls,Đổi phím điều khiển
+Remember Username,Nhớ tên đăng nhập
+Remove,Gỡ bỏ
+Remove One,Bớt một
+Remove Spell,Gỡ phép
+Remove any current enchantments on this item,Gỡ mọi phù phép hiện có trên vật phẩm này
+Remove point,Bớt điểm
+Remove the item in the enchantment slot first.,Hãy lấy vật phẩm ở ô phù phép ra trước.
+Removed [CHARACTERNAME] as a friend!,Đã xóa [CHARACTERNAME] khỏi danh sách bạn bè!
+Render Behind Walls,Hiện sau tường
+Render Behind Walls causes a mesh highlight to show objects hidden behind walls.\nDisabling Render Behind Walls improves frame rate.,Hiện sau tường sẽ làm nổi viền các vật bị tường che.\nTắt tùy chọn này sẽ tăng FPS.
+Required Mods,Mod bắt buộc
+Requirements not met,Chưa đủ yêu cầu
+Requires,Yêu cầu
+Requires Class,Yêu cầu lớp nhân vật
+Requires Level,Yêu cầu cấp
+Requires an\nIdentify Scroll.,Cần một\nCuộn giám định.
+Requires another skill,Cần kỹ năng khác
+Requires item level,Yêu cầu cấp vật phẩm
+Requires level ,Yêu cầu cấp 
+Requires level 99,Yêu cầu cấp 99
+Reroll World,Tạo lại thế giới
+Reset,Đặt lại
+Reset Camera,Đặt lại camera
+Reset Skills,Đặt lại kỹ năng
+Resetting your Skill Investment will reclaim <STAT1> |cFFEAAA15Skill Points|u.,Đặt lại kỹ năng sẽ hoàn lại <STAT1> |cFFEAAA15điểm kỹ năng|u.
+Resistance to Immobilization,Kháng bất động
+Resistance to Slowing Effects,Kháng làm chậm
+Restart And Activate,Khởi động lại và kích hoạt
+Restart And Install These Mods,Khởi động lại và cài các mod này
+Restart Required,Cần khởi động lại
+Restart required for mod(s): ,Cần khởi động lại cho mod: 
+Resume,Chơi tiếp
+Retry Steam sign-in,Thử đăng nhập Steam lại
+Retry connection,Thử kết nối lại
+Return To Last Map,Về bản đồ trước
+Return to Portal,Quay lại cổng
+Return to Town,Về thị trấn
+Reward Choices,Lựa chọn phần thưởng
+Rewards,Phần thưởng
+Right Hand Weapon Slot (Empty),Ô vũ khí tay phải (Trống)
+Right Mouse Button Active Skill,Kỹ năng chủ động chuột phải
+Right and left hands require,Tay phải và trái yêu cầu
+Right hand require,Tay phải yêu cầu
+Right-click to Equip,Chuột phải để trang bị
+Right-click to \nlearn this ability,Chuột phải để \nhọc kỹ năng này
+Right-click to drink elixir,Chuột phải để uống thuốc tiên
+Right-click to drink potion,Chuột phải để uống bình
+Right-click to drink tonic,Chuột phải để uống thuốc bổ
+Right-click to eat fish,Chuột phải để ăn cá
+Right-click to eat polyp,Chuột phải để ăn polyp
+Right-click to eat tooth,Chuột phải để ăn răng
+Right-click to feed fish to pet,Chuột phải để cho thú cưng ăn cá
+Right-click to identify the item.,Chuột phải để giám định vật phẩm.
+Right-click to open a portal to a Strange Land,Chuột phải để mở cổng tới Vùng đất lạ
+Right-click to open a portal to a lost dungeon,Chuột phải để mở cổng tới hầm ngục thất lạc
+Right-click to open a portal to the Wilds.,Chuột phải để mở cổng tới Vùng hoang dã.
+Right-click to open portal,Chuột phải để mở cổng
+Right-click to swallow eye,Chuột phải để nuốt mắt
+"Right-click to use scroll, then Left-click on an unidentified item","Chuột phải để dùng cuộn, rồi chuột trái vào vật phẩm chưa giám định"
+Rim Lighting *,Ánh sáng viền *
+"Rim Lighting adds highlight effects to the game, improving visibility and contrast.\nRim Lighting does not have a noticeable impact on frame rate.","Ánh sáng viền thêm hiệu ứng làm nổi bật, giúp dễ nhìn và tăng tương phản.\nKhông ảnh hưởng đáng kể tới FPS."
+Ring,Nhẫn
+Ring Slot (Empty),Ô nhẫn (Trống)
+Room search timed out. Refresh to try again.,Hết thời gian tìm phòng. Làm mới để thử lại.
+Rotate Left,Xoay trái
+Rotate Right,Xoay phải
+Run Speed,Tốc độ chạy
+Runic Log In,Đăng nhập Runic
+SAVED,ĐÃ LƯU
+SKILLS,KỸ NĂNG
+SOUND DRIVER: <STAT1>,DRIVER ÂM THANH: <STAT1>
+Sandstorm,Bão cát
+Save,Lưu
+Save and Leave,Lưu và rời đi
+Save and Quit,Lưu và thoát
+Save and Resume,Lưu và chơi tiếp
+Say [Enter],Nói [Enter]
+Scroll,Cuộn giấy
+Searching for games...,Đang tìm game...
+Secondary Effects,Hiệu ứng phụ
+Secondary Weapon Set,Bộ vũ khí phụ
+Secret Room,Phòng bí mật
+Seismic Slam,Nện địa chấn
+Select,Chọn
+Select Game In List,Chọn game trong danh sách
+Select Item Reward,Chọn vật phẩm thưởng
+Select a Reward,Chọn phần thưởng
+Select a Reward to Continue,Chọn phần thưởng để tiếp tục
+Select a character first.,Hãy chọn nhân vật trước.
+"Select a friend to join, invite or view their Steam profile.","Chọn một người bạn để vào game, mời hoặc xem hồ sơ Steam."
+Select a language - requires a restart,Chọn ngôn ngữ - cần khởi động lại
+Select a player to view the existing party actions. Use the Friends tab to invite more players.,Chọn một người chơi để xem các thao tác tổ đội. Dùng tab Bạn bè để mời thêm người chơi.
+Select an item or skill to assign,Chọn vật phẩm hoặc kỹ năng để gán
+"Select an unidentified item, then tap ""Identify""","Chọn vật phẩm chưa giám định, rồi chạm ""Giám định"""
+Select which items should appear when the Show Items button is pressed or Show Items is toggled on,Chọn những vật phẩm sẽ hiện khi nhấn nút Hiện vật phẩm hoặc khi bật Hiện vật phẩm
+Sell,Bán
+Sell all,Bán hết
+Sell all the items in your pet's inventory,Bán hết vật phẩm trong túi thú cưng
+Sell pet bag,Bán túi thú cưng
+Sell selected,Bán mục đã chọn
+Send Pet to Town,Gửi thú cưng về thị trấn
+Send Pet to Town\n\nYour pet will sell all items in its \ninventory and buy any items \nrequested on your shopping list.,Gửi thú cưng về thị trấn\n\nThú cưng sẽ bán hết vật phẩm trong \ntúi của nó và mua các vật phẩm \ncó trong danh sách mua sắm.
+Send pet,Gửi thú cưng
+Send to town,Gửi về thị trấn
+"Send your pet to town, to sell and buy items",Gửi thú cưng về thị trấn để mua bán vật phẩm
+Server Name,Tên máy chủ
+Set,Bộ
+Set Item Display Filters,Bộ lọc hiển thị vật phẩm
+Set Item:,Vật phẩm bộ:
+Set Item: ,Vật phẩm bộ: 
+Settings,Cài đặt
+Shadow,Bóng tối
+Shadow Detail,Chi tiết bóng
+Shadow Detail sets the quality level of shadows in the game.\nTurning off shadows will improve frame rate.,Chi tiết bóng quyết định chất lượng bóng đổ trong game.\nTắt bóng sẽ tăng FPS.
+Shadow Skills,Kỹ năng Shadow
+Shadowbind,Trói bóng
+Shadowmantle,Áo choàng bóng tối
+Shadowshot,Bắn bóng tối
+Share the Wealth,Chia sẻ của cải
+Shared Stash,Kho đồ chung
+Shattered,Đã vỡ
+Shield,Khiên
+Shield Bash,Đập khiên
+Shift-click to Buy,Shift-click để mua
+Shift-click to Sell,Shift-click để bán
+Shift-click to Transfer,Shift-click để chuyển
+Shock Grenade,Lựu đạn điện
+Shockbolts,Tia sét
+Shopping List,Danh sách mua sắm
+Shotgonne,Shotgonne
+Shotgonne Mastery,Tinh thông súng hoa cải
+"Should you succeed in your quest, return to me to proceed to the next |cFFEAAA15New Game Plus|u mode for more challenges.\n\n\nYou may also choose to use the |cFFA1D0FCMapworks|u to hone your skills in additional mysterious dungeons.","Nếu hoàn thành nhiệm vụ, hãy quay lại gặp ta để chuyển sang chế độ |cFFEAAA15New Game Plus|u tiếp theo với nhiều thử thách hơn.\n\n\nBạn cũng có thể dùng |cFFA1D0FCMapworks|u để rèn luyện trong các hầm ngục bí ẩn khác."
+Shoulder Armor,Giáp vai
+Shoulders Slot (Empty),Ô giáp vai (Trống)
+Show Blood,Hiện máu
+Show Blood adds blood particles to the game.,Hiện máu thêm hiệu ứng máu vào game.
+Show Game,Hiện game
+Show Health Bars,Hiện thanh máu
+Show Helmet,Hiện mũ
+Show Helmet toggles the display of your character's helmet.,Hiện mũ bật/tắt hiển thị mũ của nhân vật.
+Show Item Comparisons,Hiện so sánh vật phẩm
+Show Items,Hiện vật phẩm
+Show Offline Players,Hiện người chơi ngoại tuyến
+Show Tips,Hiện mẹo
+Show Tips sets helpful tooltips to be displayed during gameplay.,Hiện mẹo sẽ hiển thị các gợi ý hữu ích trong lúc chơi.
+Show Weather,Hiện thời tiết
+Show Weather adds weather effect particles to the game.,Hiện thời tiết thêm hiệu ứng thời tiết vào game.
+Show password rooms,Hiện phòng có mật khẩu
+Showing <STAT1> of <STAT2> games,Đang hiện <STAT1> trên <STAT2> game
+Shred Armor,Xé giáp
+Sigil Skills,Kỹ năng Sigil
+Sign in with Steam,Đăng nhập bằng Steam
+Signed in,Đã đăng nhập
+Signing in with Steam...,Đang đăng nhập bằng Steam...
+Single Player,Chơi đơn
+Single-player remains available when online services are unavailable.,Vẫn chơi đơn được khi dịch vụ trực tuyến không khả dụng.
+Skill,Kỹ năng
+Skill Menu,Menu kỹ năng
+Skill Name,Tên kỹ năng
+Skill Panel,Bảng kỹ năng
+Skill Reset,Đặt lại kỹ năng
+Skill Respec,Tẩy điểm kỹ năng
+Skills,Kỹ năng
+Skills Used,Số kỹ năng đã dùng
+Skills [[KB:SkillMenu]],Kỹ năng [[KB:SkillMenu]]
+Slot ,Ô 
+Slow Attack Speed,Tốc độ đánh chậm
+Smallest health potion,Bình máu nhỏ nhất
+Smallest mana potion,Bình mana nhỏ nhất
+Smallest rejuvenation potion,Bình hồi phục nhỏ nhất
+Smash,Đập nát
+Socket,Khảm
+Socketable,Có thể khảm
+Sockets,Lỗ khảm
+Some items could not be sold. Check your bag before trying again.,Không bán được một số vật phẩm. Hãy kiểm tra túi trước khi thử lại.
+Some orders could not be refunded.,Không hoàn tiền được một số đơn.
+Sound Debug,Gỡ lỗi âm thanh
+Sound Volume,Âm lượng hiệu ứng
+Sounds Playing/Max Allowed: <STAT1>/<STAT2>,Âm thanh đang phát/tối đa: <STAT1>/<STAT2>
+"Sounds come from where they are on screen, on stereo, surround speakers and spatial headphones.","Âm thanh phát ra từ vị trí trên màn hình, với loa stereo, loa vòm và tai nghe không gian."
+Space,Phím cách
+Sparse,Ít
+Spells,Phép
+Spells Inventory,Túi phép
+Spells Tab,Tab phép
+Splash Damage,Sát thương lan
+Split,Tách
+Split quantity: ,Số lượng tách: 
+Staff,Trượng
+Staff Mastery,Tinh thông Trượng
+Standard,Tiêu chuẩn
+Start Server,Mở máy chủ
+Stash,Kho đồ
+Stat Points,Điểm chỉ số
+Stat points remaining to be spent,Điểm chỉ số chưa dùng
+Stats,Chỉ số
+Steam Friends,Bạn bè Steam
+Steam Log In,Đăng nhập Steam
+Steam Overlay is unavailable.,Steam Overlay không khả dụng.
+Steam Profile,Hồ sơ Steam
+Steam Stats,Thống kê Steam
+Steam Stats Data,Dữ liệu thống kê Steam
+Steam account,Tài khoản Steam
+Steam could not verify your account. Make sure Steam is running and try again.,Steam không xác minh được tài khoản. Hãy chắc chắn Steam đang chạy rồi thử lại.
+Steam friendship is no longer available.,Không còn kết bạn Steam.
+Steam invitation received. Select a character and open Internet games to join.,Đã nhận lời mời Steam. Chọn nhân vật và mở game Internet để vào.
+Steam is offline.,Steam đang ngoại tuyến.
+Steam sign-in failed. Please try again or cancel.,Đăng nhập Steam thất bại. Vui lòng thử lại hoặc hủy.
+Steam unavailable,Steam không khả dụng
+Steps Taken,Số bước đã đi
+Storm Skills,Kỹ năng Storm
+Stormclaw,Stormclaw
+Strength,Sức mạnh
+Strength Bonus,Sức mạnh cộng thêm
+Strict NAT Detected,Phát hiện NAT nghiêm ngặt
+Stud,Đinh tán
+Subtle,Nhẹ nhàng
+Summation of all attack speed bonuses,Tổng mọi thưởng tốc độ đánh
+Summation of all cast speed bonuses,Tổng mọi thưởng tốc độ thi triển
+Surround Sound,Âm thanh vòm
+Swap,Đổi
+Swap Weapon Sets,Đổi bộ vũ khí
+Swap set,Đổi bộ
+Swap skill,Đổi kỹ năng
+Swipe for more,Vuốt để xem thêm
+Switch To Primary Weapon Set 'W',Chuyển sang bộ vũ khí chính 'W'
+Switch To Secondary Weapon Set 'W',Chuyển sang bộ vũ khí phụ 'W'
+Switch freely between controller and keyboard.,Chuyển tự do giữa tay cầm và bàn phím.
+Switch pet to be aggressive,Cho thú cưng hung hăng
+Switch pet to be defensive,Cho thú cưng phòng thủ
+Switch pet to be passive,Cho thú cưng bị động
+Sword,Kiếm
+TEST,TEST
+Tabs,Tab
+Tag,Thẻ
+Take,Lấy
+Talk,Nói chuyện
+"Tap ""Identify"" to identify the item.","Chạm ""Giám định"" để giám định vật phẩm."
+"Tap ""Use"" to \nlearn this ability","Chạm ""Dùng"" để \nhọc kỹ năng này"
+"Tap ""Use"" to drink elixir","Chạm ""Dùng"" để uống thuốc tiên"
+"Tap ""Use"" to drink potion","Chạm ""Dùng"" để uống bình"
+"Tap ""Use"" to drink tonic","Chạm ""Dùng"" để uống thuốc bổ"
+"Tap ""Use"" to eat fish","Chạm ""Dùng"" để ăn cá"
+"Tap ""Use"" to eat polyp","Chạm ""Dùng"" để ăn polyp"
+"Tap ""Use"" to eat tooth","Chạm ""Dùng"" để ăn răng"
+"Tap ""Use"" to feed fish to pet","Chạm ""Dùng"" để cho thú cưng ăn cá"
+"Tap ""Use"" to feed fish to pet.","Chạm ""Dùng"" để cho thú cưng ăn cá."
+"Tap ""Use"" to learn spell.","Chạm ""Dùng"" để học phép."
+"Tap ""Use"" to open a portal to a Lost Dungeon.","Chạm ""Dùng"" để mở cổng tới hầm ngục thất lạc."
+"Tap ""Use"" to open a portal to a Strange Land","Chạm ""Dùng"" để mở cổng tới Vùng đất lạ"
+"Tap ""Use"" to open a portal to a lost dungeon","Chạm ""Dùng"" để mở cổng tới hầm ngục thất lạc"
+"Tap ""Use"" to open a portal to the Wilds.","Chạm ""Dùng"" để mở cổng tới Vùng hoang dã."
+"Tap ""Use"" to open portal","Chạm ""Dùng"" để mở cổng"
+"Tap ""Use"" to summon Boon the Collector, a vendor of Set Equipment.","Chạm ""Dùng"" để triệu hồi Boon the Collector, thương nhân bán trang bị bộ."
+"Tap ""Use"" to swallow eye","Chạm ""Dùng"" để nuốt mắt"
+TapTap account linked. Please sign in again.,Đã liên kết tài khoản TapTap. Vui lòng đăng nhập lại.
+TapTap authorization failed or was cancelled.,Ủy quyền TapTap thất bại hoặc đã bị hủy.
+TapTap linking is not available right now.,Hiện chưa liên kết TapTap được.
+Target Dummy,Hình nộm luyện tập
+Teleport,Dịch chuyển
+Teleport to your allies or their portals,Dịch chuyển tới đồng đội hoặc cổng của họ
+Thank you for playing the Beta,Cảm ơn bạn đã chơi bản Beta
+That game name already exists. Please choose another name for this game.,Tên game này đã tồn tại. Vui lòng chọn tên khác.
+"The Berserker gains charge by attacking enemies. Upon fully charging the Berserker enters a sped-up |cFFFFBF61Frenzy|u state, where all direct attacks result in critical hits, and other attacks have an increased critical chance. Charge decays after a period of inactivity. \n\nFrenzy lasts for 6(|cFF03BD17+<STAT1>|u) seconds after the first strike.","Berserker tích lũy khi tấn công kẻ địch. Khi đầy, Berserker vào trạng thái |cFFFFBF61Cuồng nộ|u tăng tốc, mọi đòn đánh trực tiếp đều chí mạng và các đòn khác tăng tỉ lệ chí mạng. Tích lũy giảm dần nếu không chiến đấu một lúc. \n\nCuồng nộ kéo dài 6(|cFF03BD17+<STAT1>|u) s sau đòn đánh đầu tiên."
+"The Embermage gains charge by damaging enemies. When the charge bar is full, the Embermage achieves total concentration for 12 seconds. During this period, skills cost no mana, and skill damage is increased by 25%. Charge will decay after a period of inactivity.","Embermage tích lũy khi gây sát thương lên kẻ địch. Khi thanh tích lũy đầy, Embermage đạt trạng thái tập trung tuyệt đối trong 12 s. Trong thời gian này, kỹ năng không tốn mana và sát thương kỹ năng tăng 25%. Tích lũy giảm dần nếu không chiến đấu một lúc."
+"The Embermage is finely attuned to the elements, inflicting elemental effects on nearby enemies and extending the duration of all elemental effects.","Embermage hòa hợp với các nguyên tố, gây hiệu ứng nguyên tố lên kẻ địch gần đó và kéo dài mọi hiệu ứng nguyên tố."
+"The Engineer gains charges by damaging enemies, up to a maximum of five charges. If charges are available, certain skills, like Flame Hammer, will consume a charge to significantly increase power. Some skills consume all available charges, while others help to gain charges more rapidly. Charge will decay after a period of inactivity.","Engineer tích lũy điện tích khi gây sát thương, tối đa năm điện tích. Khi có điện tích, một số kỹ năng như Búa lửa sẽ tiêu một điện tích để tăng mạnh uy lực. Có kỹ năng tiêu hết điện tích, có kỹ năng giúp tích nhanh hơn. Điện tích giảm dần nếu không chiến đấu một lúc."
+The Eve of War,Đêm trước chiến tranh
+The Fate of the World,Số phận thế giới
+The Mapworks,Xưởng Bản Đồ (The Mapworks)
+"The Outlander gains charge by damaging enemies. Charge will decay after a period of inactivity. Combat bonuses are received based on the current amount of charge accrued.  Additionally, Outlanders with no charge get a ""first shot"" bonus, stunning the next enemy they hit.","Outlander tích lũy khi gây sát thương lên kẻ địch. Tích lũy giảm dần nếu không chiến đấu một lúc. Thưởng chiến đấu nhận được tùy theo mức tích lũy hiện tại. Ngoài ra, Outlander khi chưa tích lũy được thưởng ""phát bắn đầu"", làm choáng kẻ địch trúng đòn tiếp theo."
+The Slovak National Symphony Orchestra\n|cFFF5DB94Conducted By|u\nKirk Trevor,The Slovak National Symphony Orchestra\n|cFFF5DB94Chỉ huy|u\nKirk Trevor
+"The amount of electrical damage subtracted from incoming attacks. \nIf an attack is partially electrical and partially other elements, the armor's \neffective reduction is proportionally scaled to the percentage of electrical damage.","Lượng sát thương điện bị trừ khỏi đòn đánh nhận vào. \nNếu đòn đánh vừa điện vừa nguyên tố khác, mức giảm của giáp \nđược tính theo tỉ lệ phần sát thương điện."
+"The amount of fire damage subtracted from incoming attacks. \nIf an attack is partially fire and partially other elements, the armor's \neffective reduction is proportionally scaled to the percentage of fire damage.","Lượng sát thương lửa bị trừ khỏi đòn đánh nhận vào. \nNếu đòn đánh vừa lửa vừa nguyên tố khác, mức giảm của giáp \nđược tính theo tỉ lệ phần sát thương lửa."
+"The amount of ice damage subtracted from incoming attacks. \nIf an attack is partially ice and partially other elements, the armor's \neffective reduction is proportionally scaled to the percentage of ice damage.","Lượng sát thương băng bị trừ khỏi đòn đánh nhận vào. \nNếu đòn đánh vừa băng vừa nguyên tố khác, mức giảm của giáp \nđược tính theo tỉ lệ phần sát thương băng."
+"The amount of poison damage subtracted from incoming attacks. \nIf an attack is partially poison and partially other elements, the armor's \neffective reduction is proportionally scaled to the percentage of poison damage.","Lượng sát thương độc bị trừ khỏi đòn đánh nhận vào. \nNếu đòn đánh vừa độc vừa nguyên tố khác, mức giảm của giáp \nđược tính theo tỉ lệ phần sát thương độc."
+The arc in front of a weapon attack in which non-targeted \nenemies will be damaged by a 'splash' effect,"Vòng cung phía trước đòn đánh, nơi kẻ địch không bị nhắm \nvẫn chịu sát thương 'lan'"
+The average level of all items currently equipped.,Cấp trung bình của mọi vật phẩm đang trang bị.
+The character's base movement speed,Tốc độ di chuyển gốc của nhân vật
+The description is either empty or contains invalid text,Mô tả trống hoặc chứa ký tự không hợp lệ
+The difficulty of the game,Độ khó của game
+The enchanter adds a powerful enchantment!,Thợ phù phép thêm một phù phép mạnh!
+The enchanter performs the ancient rites on the,Thợ phù phép thực hiện nghi thức cổ xưa lên
+The game closed unexpectedly last time and macOS saved a crash report. Send it to us to help fix the problem. Confirm to show it in Finder.,Lần trước game đã đóng đột ngột và macOS đã lưu báo cáo lỗi. Gửi cho chúng tôi để giúp sửa lỗi. Xác nhận để mở trong Finder.
+The gems within the,Các viên ngọc bên trong
+"The item is destroyed, recovering the gems within","Vật phẩm bị phá hủy, lấy lại các ngọc bên trong"
+The key has a chest carved on it.,Chiếc chìa khóa có khắc hình rương.
+The large key for a large chest,Chìa khóa lớn cho rương lớn
+The level delta needs to be a number and cannot be blank.,Chênh lệch cấp phải là số và không được để trống.
+The max players allowed into game,Số người chơi tối đa được vào game
+The phone itself vibrates while you play by touch.,Điện thoại rung khi bạn chơi bằng cảm ứng.
+The request expired or the account changed. Please try again.,Yêu cầu đã hết hạn hoặc tài khoản đã đổi. Vui lòng thử lại.
+The selected settings require a restart of the game.\n\nDo you want to restart now?,Thiết lập đã chọn cần khởi động lại game.\n\nBạn có muốn khởi động lại ngay?
+The server name is either blank or contains invalid text,Tên máy chủ trống hoặc chứa ký tự không hợp lệ
+"The slot is taken, or this item cannot go here. Nothing moved.","Ô đã có đồ, hoặc vật phẩm này không đặt vào đây được. Chưa di chuyển gì."
+The story so far..,Câu chuyện đến nay..
+The |cFFFFBA00[Z]|u key will drink your best Health Potion. The |cFFFFBA00[X]|u key will drink your best Mana Potion. |cFFFFBA00[Shift-Z]|u key will heal your pet instead of you.,Phím |cFFFFBA00[Z]|u sẽ uống bình máu tốt nhất. Phím |cFFFFBA00[X]|u sẽ uống bình mana tốt nhất. Phím |cFFFFBA00[Shift-Z]|u sẽ hồi máu cho thú cưng thay vì bạn.
+"These games use an old version of one or more mods, and cannot be joined.",Các game này dùng phiên bản cũ của một hoặc nhiều mod nên không thể vào.
+This Steam account is already linked to a different TapTap account.,Tài khoản Steam này đã liên kết với một tài khoản TapTap khác.
+This Steam account is already linked to that TapTap account.,Tài khoản Steam này đã liên kết với tài khoản TapTap đó.
+This Steam friend is offline.,Người bạn Steam này đang ngoại tuyến.
+This Steam invitation is invalid or from an unsupported game version.,Lời mời Steam này không hợp lệ hoặc từ phiên bản game không hỗ trợ.
+This TapTap account is already linked to a different Steam account.,Tài khoản TapTap này đã liên kết với một tài khoản Steam khác.
+This account cannot be merged automatically. Please contact support.,Không thể tự động gộp tài khoản này. Vui lòng liên hệ hỗ trợ.
+This account is already online on 4 devices. Exit the game on another device and try again.,Tài khoản này đang trực tuyến trên 4 thiết bị. Thoát game trên thiết bị khác rồi thử lại.
+This change would invalidate equipped item requirements. Equipment unchanged.,Thay đổi này làm trang bị đang mặc không còn đủ yêu cầu. Trang bị giữ nguyên.
+This character requires one or more mods which are not currently active. Would you like to restart and activate these mods automatically?,Nhân vật này cần một hoặc nhiều mod đang không hoạt động. Bạn có muốn khởi động lại và tự động kích hoạt các mod này?
+"This concludes the demo of Torchlight II! We hope you had fun.\nFor |cFFA1D0FC<STAT1>|u's sake, purchase the full game to continue your journey!\n\n\n","Bản demo Torchlight II đến đây là hết! Hy vọng bạn đã chơi vui.\nVì |cFFA1D0FC<STAT1>|u, hãy mua bản đầy đủ để tiếp tục hành trình!\n\n\n"
+This concludes the demo of Torchlight! We hope you had fun.\nPurchase the full game to continue your journey!,Bản demo Torchlight đến đây là hết! Hy vọng bạn đã chơi vui.\nHãy mua bản đầy đủ để tiếp tục hành trình!
+"This dropdown displays all of the mod combinations currently used in active games. If your current mod combination matches, you may join.\nIf you have the required mods, but they are not currently active, choose 'Restart and Install' to enable them automatically.\nIf you do not have the required mods, you will need to download them first. Steam users can automatically subscribe to and download mods using the 'Restart and Install' button.","Danh sách này hiện mọi tổ hợp mod đang dùng trong các game đang chạy. Nếu tổ hợp mod của bạn khớp, bạn có thể vào.\nNếu bạn có mod cần thiết nhưng chưa bật, chọn 'Khởi động lại và cài' để tự động bật.\nNếu chưa có mod cần thiết, bạn phải tải về trước. Người dùng Steam có thể tự động đăng ký và tải mod bằng nút 'Khởi động lại và cài'."
+"This dungeon already exists!  Join that player via direct warp or portal, or ensure that all players have vacated that realm and closed their portals and try again.","Hầm ngục này đã tồn tại! Hãy tới chỗ người chơi đó bằng dịch chuyển hoặc cổng, hoặc đảm bảo mọi người đã rời vùng đó và đóng cổng rồi thử lại."
+This friend has no joinable room.,Người bạn này không có phòng để vào.
+This invitation is for a different online service. Use the same test or release server as your friend.,Lời mời này dành cho dịch vụ trực tuyến khác. Hãy dùng cùng máy chủ thử nghiệm hoặc chính thức với bạn của bạn.
+This is a |cFFFFBA00fishing hole|u. Click the hook icon when the circle goes red and you hear the splash of a bite. Most of the fish you catch may be used to transform your pet into other creatures. You may even catch special items from the depths.,Đây là |cFFFFBA00hố câu cá|u. Bấm biểu tượng lưỡi câu khi vòng tròn chuyển đỏ và bạn nghe tiếng cá cắn câu. Phần lớn cá câu được có thể dùng để biến thú cưng thành sinh vật khác. Bạn còn có thể câu được vật phẩm đặc biệt dưới đáy.
+This is a |cFFFFBA00fishing hole|u. Tap the hook icon when the circle goes red and you hear the splash of a bite. Most of the fish you catch may be used to transform your pet into other creatures. You may even catch special items from the depths.,Đây là |cFFFFBA00hố câu cá|u. Chạm biểu tượng lưỡi câu khi vòng tròn chuyển đỏ và bạn nghe tiếng cá cắn câu. Phần lớn cá câu được có thể dùng để biến thú cưng thành sinh vật khác. Bạn còn có thể câu được vật phẩm đặc biệt dưới đáy.
+"This is the |cFFFFBA00merchant interface|u - drag items from the left to the right to buy them, and vice-versa to sell.  You can perform an instantaneous transaction by holding |cFFFFBA00[SHIFT]|u while clicking on an item. You can also buy and sell from your pet's inventory, located in the bottom left.","Đây là |cFFFFBA00giao diện thương nhân|u - kéo vật phẩm từ trái sang phải để mua, và ngược lại để bán. Có thể giao dịch ngay bằng cách giữ |cFFFFBA00[SHIFT]|u khi bấm vào vật phẩm. Bạn cũng có thể mua bán từ túi đồ của thú cưng, nằm ở góc dưới bên trái."
+"This is the |cFFFFBA00merchant interface|u. Tap an item to see its price, then tap |cFFFFBA00""Buy""|u or |cFFFFBA00""Sell""|u to trade it at once. You can also sell your pet's inventory here with ""Sell pet bag"".","Đây là |cFFFFBA00giao diện thương nhân|u. Chạm vào vật phẩm để xem giá, rồi chạm |cFFFFBA00""Mua""|u hoặc |cFFFFBA00""Bán""|u để giao dịch ngay. Bạn cũng có thể bán túi đồ thú cưng ở đây bằng ""Bán túi thú cưng""."
+"This is your |cFFFFBA00inventory screen|u. Drag weapons and armor into the appropriate slots to equip them. Drop items by dragging them into the play area. Useable items may be activated by right-clicking on them. To use items on your pet, drag them to the pet bowl icon at the top left of the screen, or hold |cFFFFBA00[SHIFT]|u while right-clicking them.","Đây là |cFFFFBA00màn hình túi đồ|u. Kéo vũ khí và giáp vào ô phù hợp để trang bị. Thả vật phẩm bằng cách kéo ra vùng chơi. Vật phẩm dùng được có thể kích hoạt bằng chuột phải. Để dùng vật phẩm cho thú cưng, kéo chúng vào biểu tượng bát ăn ở góc trên bên trái, hoặc giữ |cFFFFBA00[SHIFT]|u khi bấm chuột phải."
+"This is your |cFFFFBA00inventory screen|u. Tap an item to see its details and what you can do with it. Press and hold an item to drag it into another slot, or onto the play area to drop it. To heal your pet, use the potion buttons on your pet's page.","Đây là |cFFFFBA00màn hình túi đồ|u. Chạm vào vật phẩm để xem chi tiết và những gì có thể làm. Nhấn giữ vật phẩm để kéo sang ô khác, hoặc ra vùng chơi để thả. Để hồi máu cho thú cưng, dùng các nút bình thuốc trên trang thú cưng."
+This is your |cFFFFBA00pet's inventory|u. Your pet can carry as many items as you can. You can also have your pet pick up items directly from the ground by holding |cFFFFBA00[SHIFT]|u and clicking on them. Your pet can also equip a limited selection of items to improve its abilities.,Đây là |cFFFFBA00túi đồ của thú cưng|u. Thú cưng mang được nhiều đồ như bạn. Bạn cũng có thể cho thú cưng nhặt đồ trực tiếp trên đất bằng cách giữ |cFFFFBA00[SHIFT]|u và bấm vào chúng. Thú cưng còn trang bị được một số vật phẩm nhất định để tăng sức mạnh.
+This is your |cFFFFBA00pet's inventory|u. Your pet can carry as many items as you can. Your pet can also equip a limited selection of items to improve its abilities.,Đây là |cFFFFBA00túi đồ của thú cưng|u. Thú cưng mang được nhiều đồ như bạn. Thú cưng còn trang bị được một số vật phẩm nhất định để tăng sức mạnh.
+This item cannot be equipped in this slot.,Không thể trang bị vật phẩm này vào ô này.
+This item cannot be transferred here.,Không thể chuyển vật phẩm này vào đây.
+"This item does not meet your class, level or attribute requirements.","Vật phẩm này không đáp ứng yêu cầu về lớp, cấp hoặc chỉ số của bạn."
+This item has no empty socket for the gem.,Vật phẩm này không còn lỗ khảm trống cho ngọc.
+This room is full.,Phòng này đã đầy.
+This room is no longer available.,Phòng này không còn nữa.
+This room is no longer available. Ask your friend for a new invitation.,Phòng này không còn nữa. Hãy xin bạn của bạn lời mời mới.
+This weapon's speed for one attack,Tốc độ một đòn đánh của vũ khí này
+Thrown,Ném
+Tier I Bonus,Thưởng bậc I
+Tier II Bonus,Thưởng bậc II
+Tier III Bonus,Thưởng bậc III
+Time Of Day,Thời điểm trong ngày
+Time Played,Thời gian chơi
+Time Since Last Message,Thời gian từ tin nhắn cuối
+Time Since Last Server Refresh,Thời gian từ lần làm mới máy chủ cuối
+Time played per level is too short.,Thời gian chơi mỗi cấp quá ngắn.
+Times Gambled,Số lần đánh bạc
+Tip,Mẹo
+To bag,Vào túi
+To pet,Cho thú cưng
+"To purchase an enchantment, place weapons, armor or trinkets here.\n\nThe item may receive magical enchantments,\nor if you are unlucky, the enchantment may fizzle with no effect.","Để mua phù phép, đặt vũ khí, giáp hoặc trang sức vào đây.\n\nVật phẩm có thể nhận phù phép ma thuật,\nhoặc nếu xui, phù phép có thể xịt và không có tác dụng."
+To stash,Vào kho đồ
+"To switch accounts, exit the game and switch accounts in Steam.","Để đổi tài khoản, hãy thoát game và đổi tài khoản trong Steam."
+Toggle Active Quest Display,Bật/tắt hiển thị nhiệm vụ đang làm
+Toggle Map,Bật/tắt bản đồ
+Toggle Names for Items on Ground,Bật/tắt tên vật phẩm trên đất
+Total Damage this weapon does on a Critcal Hit,Tổng sát thương của vũ khí này khi chí mạng
+Total Dexterity,Tổng Khéo léo
+Total Focus,Tổng Tập trung
+Total Strength,Tổng Sức mạnh
+Total Vitality,Tổng Thể lực
+Total dexterity after bonuses,Tổng Khéo léo sau khi cộng thưởng
+Total focus after bonuses,Tổng Tập trung sau khi cộng thưởng
+Total gold: ,Tổng vàng: 
+Total strength after bonuses,Tổng Sức mạnh sau khi cộng thưởng
+Total vitality after bonuses,Tổng Thể lực sau khi cộng thưởng
+Touch Screen,Màn hình cảm ứng
+Town,Thị trấn
+Town Portal,Cổng về thị trấn
+Track Quest,Theo dõi nhiệm vụ
+Trade,Giao dịch
+Trade Pending,Đang chờ giao dịch
+Trade Request,Yêu cầu giao dịch
+Trade With Player,Giao dịch với người chơi
+Transmuter,Thợ biến đổi
+"Transmuters can combine items to create new items.\n\nTo perform a transmutation place the ingredients into the slots below.  If the ingredients are appropriate for a recipe, the transmutation button will become active and allow you to perform the transmutation! This will remove the necessary items and place the new item into your bag.\n\nThe recipe list will show the results from transmutations you've performed.  Not all of the transmutation recipes are listed so experimenters may find new recipes!\n","Thợ biến đổi có thể kết hợp vật phẩm để tạo vật phẩm mới.\n\nĐể biến đổi, hãy đặt nguyên liệu vào các ô bên dưới. Nếu nguyên liệu khớp một công thức, nút biến đổi sẽ sáng lên để bạn thực hiện! Các vật phẩm cần thiết sẽ bị lấy đi và vật phẩm mới được đặt vào túi.\n\nDanh sách công thức hiện kết quả các lần biến đổi bạn đã làm. Không phải công thức nào cũng được liệt kê nên người hay thử nghiệm có thể tìm ra công thức mới!\n"
+Traps Sprung,Bẫy đã kích hoạt
+Travel,Di chuyển
+Travis Baldree\nBrian Barhorst\nJason Beck\nPatrick Blank\nGreg Brown\nSirio Brozzi\nKyle Cornelius\nJohn Dunbar\nBen Evans\nMike Fisher\nMike Franchina\nAllen Fong\nPeter Hu\nJeremy Huxley\nBrock Jones\nJason Lamb\nMatt Lefferts\nMarsh Lefler\nJeff Mianowski\n,Travis Baldree\nBrian Barhorst\nJason Beck\nPatrick Blank\nGreg Brown\nSirio Brozzi\nKyle Cornelius\nJohn Dunbar\nBen Evans\nMike Fisher\nMike Franchina\nAllen Fong\nPeter Hu\nJeremy Huxley\nBrock Jones\nJason Lamb\nMatt Lefferts\nMarsh Lefler\nJeff Mianowski\n
+Tremor,Rung chấn
+Trinket,Trang sức
+Trinkets,Trang sức
+Tundra Skills,Kỹ năng Tundra
+Turn off to keep the joystick in a fixed position.,Tắt để giữ joystick cố định một chỗ.
+Type,Loại
+UI Scale (Updates on Apply),Tỉ lệ UI (cập nhật khi Áp dụng)
+UI Textures( <STAT1>) Size: <STAT2>,Texture UI( <STAT1>) Kích thước: <STAT2>
+UNKNOWN,KHÔNG RÕ
+UNKNOWN MOD WITH GUID:,MOD KHÔNG RÕ CÓ GUID:
+Unable To Warp,Không thể dịch chuyển
+Unable to complete the trade. Check the item and available space.,Không thể hoàn tất giao dịch. Hãy kiểm tra vật phẩm và chỗ trống.
+Unable to connect to authentication server,Không thể kết nối máy chủ xác thực
+Unable to disconnect,Không thể ngắt kết nối
+Unable to identify this item. Check the required resource.,Không thể giám định vật phẩm này. Hãy kiểm tra vật phẩm cần dùng.
+"Unable to join this room. Check its player limit, character requirements and availability.","Không thể vào phòng này. Hãy kiểm tra giới hạn người chơi, yêu cầu nhân vật và tình trạng phòng."
+Unable to send invitation.,Không thể gửi lời mời.
+Unable to socket the gem. Nothing changed.,Không thể khảm ngọc. Không có gì thay đổi.
+Unable to teleport to the player's current area.,Không thể dịch chuyển tới khu vực hiện tại của người chơi.
+Unable to unequip this item.,Không thể tháo vật phẩm này.
+Unable to use dynamite on this fishing hole!,Không thể dùng thuốc nổ ở hố câu này!
+Unavailable,Không khả dụng
+Unblock,Bỏ chặn
+Unblock Player,Bỏ chặn người chơi
+Unblocked [CHARACTERNAME].,Đã bỏ chặn [CHARACTERNAME].
+Unconfirm Trade,Hủy xác nhận giao dịch
+Unequip,Tháo ra
+Unfriend,Hủy kết bạn
+Unfriend Player,Hủy kết bạn người chơi
+Unidentified,Chưa giám định
+Unidentified items may be identified by using an |cFFFFBA00identify scroll|u. Right-click on the item to identify it if and it will automatically use any identify scrolls you have.,"Vật phẩm chưa giám định có thể giám định bằng |cFFFFBA00cuộn giám định|u. Bấm chuột phải vào vật phẩm để giám định, game sẽ tự dùng cuộn giám định bạn đang có."
+Unique,Độc nhất
+Unique ,Độc nhất · 
+Unknown,Không rõ
+Unknown mod: ,Mod không rõ: 
+Unlearn Spells,Xóa phép đã học
+Unlock at Level 1,Mở khóa ở cấp 1
+Unspent\nSkill Points,Điểm kỹ năng\nchưa dùng
+Unspent\nStat Points,Điểm chỉ số\nchưa dùng
+Up / Down,Lên / Xuống
+Updating...,Đang cập nhật...
+Upgrade,Nâng cấp
+Upon |cFFA1D0FCleveling up |uyou will be given 5 |cFFA1D0FCstat points|u and 1 |cFFA1D0FCskill point|u. The |cFFA1D0FCCharacter Panel|u and |cFFA1D0FCSkill Panel |utabs will blink when you have points to invest.,Khi |cFFA1D0FClên cấp |ubạn sẽ nhận 5 |cFFA1D0FCđiểm chỉ số|u và 1 |cFFA1D0FCđiểm kỹ năng|u. Tab |cFFA1D0FCBảng nhân vật|u và |cFFA1D0FCBảng kỹ năng |usẽ nhấp nháy khi bạn có điểm để cộng.
+Use,Dùng
+Use / Equip,Dùng / Trang bị
+Use Best Health Potion,Dùng bình máu tốt nhất
+Use Best Mana Potion,Dùng bình mana tốt nhất
+Use Skill,Dùng kỹ năng
+Use the directional buttons to type. You can also use your keyboard.,Dùng các nút hướng để gõ chữ. Bạn cũng có thể dùng bàn phím.
+Use the mouse-wheel to zoom in and out. Clicking the mouse-wheel button will reset your view.,"Dùng con lăn chuột để phóng to, thu nhỏ. Bấm nút con lăn để đặt lại góc nhìn."
+"Use the |cFFA1D0FCLeft Mouse Button|u to move, attack and pick up items.\n\nUse the |cFFA1D0FCRight Mouse Button|u to use the currently active skill. Skills consume mana when used.  Mana will recharge over time.","Dùng |cFFA1D0FCchuột trái|u để di chuyển, tấn công và nhặt đồ.\n\nDùng |cFFA1D0FCchuột phải|u để dùng kỹ năng đang chọn. Kỹ năng tốn mana khi dùng. Mana sẽ tự hồi theo thời gian."
+Verbose,Chi tiết
+"Versed in arcane arts and ancient pacts, Outlanders wield guns and magic with equal skill.","Tinh thông bí thuật và các khế ước cổ xưa, Outlander dùng súng và phép thuật điêu luyện như nhau."
+Vertical Sync fixes screen tearing.\nDisabling VSync can improve frame rate.,Đồng bộ dọc sửa lỗi xé hình.\nTắt VSync có thể tăng FPS.
+Vertical Synchronization (VSync) *,Đồng bộ dọc (VSync) *
+Very Fast Attack Speed,Tốc độ đánh rất nhanh
+Very Hard,Rất khó
+Very High,Rất cao
+Very Slow Attack Speed,Tốc độ đánh rất chậm
+Veteran,Lão luyện
+View modded game sets,Xem các bộ game có mod
+Visual Quality,Chất lượng hình ảnh
+Vitality,Thể lực
+Vitality Bonus,Thể lực cộng thêm
+Vivid,Sống động
+Vortex Hex,Bùa xoáy
+Vote To Kick Player From Game,Bỏ phiếu đuổi người chơi khỏi game
+Voted to kick player [CHARACTERNAME] from game.,Đã bỏ phiếu đuổi [CHARACTERNAME] khỏi game.
+WARNING: High Latency Connection.  You may experience problems playing with this person.,CẢNH BÁO: Kết nối độ trễ cao. Bạn có thể gặp vấn đề khi chơi với người này.
+WARNING: NAT Problems Detected.  You may have experience problems playing the game with this person.,CẢNH BÁO: Phát hiện vấn đề NAT. Bạn có thể gặp vấn đề khi chơi với người này.
+Waiting for\n<STAT1>\nto accept trade request.,Đang chờ\n<STAT1>\nđồng ý giao dịch.
+Wake of the Alchemist,Hậu quả của Alchemist
+Wand,Đũa phép
+Warfare Skills,Kỹ năng Warfare
+Warnings,Cảnh báo
+Warp,Dịch chuyển
+Warp To Player,Dịch chuyển tới người chơi
+Warp to,Dịch chuyển tới
+Warp to Player,Dịch chuyển tới người chơi
+Warp to Player's Portal,Dịch chuyển tới cổng của người chơi
+Warp to your portal,Dịch chuyển tới cổng của bạn
+Wave 1,Đợt 1
+Waypoint,Điểm dịch chuyển
+Waypoint Activated,Đã kích hoạt điểm dịch chuyển
+Waypoint Portal Scroll,Cuộn cổng dịch chuyển
+Waypoints,Điểm dịch chuyển
+Weapon,Vũ khí
+Weapon Damage,Sát thương vũ khí
+Weapon Set Swap Toggle,Bật/tắt đổi bộ vũ khí
+Weapon Swap,Đổi vũ khí
+Weapons,Vũ khí
+Weapons for sale,Vũ khí đang bán
+"Welcome to |cFFFFBA00Torchlight 2|u! Explore the area by |cFFFFBA00left-clicking to move around|u. Visit the individuals at the inn, and then, when you are ready, find your way northeast. Thank you for playing Torchlight 2!","Chào mừng tới |cFFFFBA00Torchlight 2|u! Khám phá khu vực bằng cách |cFFFFBA00bấm chuột trái để di chuyển|u. Hãy ghé thăm những người trong quán trọ, rồi khi đã sẵn sàng, hãy đi về hướng đông bắc. Cảm ơn bạn đã chơi Torchlight 2!"
+"Welcome to |cFFFFBA00Torchlight 2|u! Explore the area by |cFFFFBA00moving with the joystick at the bottom left|u. Visit the individuals at the inn, and then, when you are ready, find your way northeast. Thank you for playing Torchlight 2!","Chào mừng tới |cFFFFBA00Torchlight 2|u! Khám phá khu vực bằng cách |cFFFFBA00di chuyển với joystick ở góc dưới bên trái|u. Hãy ghé thăm những người trong quán trọ, rồi khi đã sẵn sàng, hãy đi về hướng đông bắc. Cảm ơn bạn đã chơi Torchlight 2!"
+"When Show Item Comparisons is enabled, item tooltips will also display a \ncomparison tooltip showing your equipped items of the same type.","Khi bật Hiện so sánh vật phẩm, khung thông tin vật phẩm sẽ hiện thêm \nkhung so sánh với vật phẩm cùng loại bạn đang trang bị."
+"When quest items are picked up, they are stored in your Quest Log |cFFFFBA00[Q]|u, not in your inventory","Vật phẩm nhiệm vụ khi nhặt sẽ được cất trong Nhật ký nhiệm vụ |cFFFFBA00[Q]|u, không phải trong túi đồ"
+Whisper,Nhắn riêng
+Whisper To Player,Nhắn riêng cho người chơi
+Will list games near my level,Sẽ liệt kê game gần cấp của tôi
+Windowed,Cửa sổ
+Windowed Fullscreen,Toàn màn hình dạng cửa sổ
+Wolf Shade,Bóng sói
+Wolfpack,Bầy sói
+Wolfstrike,Đòn sói
+XP,XP
+Yes,Có
+Yoon Im\nAlly Gu\nAllen Fong\nJason Lee\nDavis Li\nLukasz Pason\nBill Wang\nMatt Wyatt\nChuck Yang\n\n,Yoon Im\nAlly Gu\nAllen Fong\nJason Lee\nDavis Li\nLukasz Pason\nBill Wang\nMatt Wyatt\nChuck Yang\n\n
+You Will Receive,Bạn sẽ nhận
+You are no longer flagged for PvP.,Bạn không còn bật PvP.
+You are now flagged for PvP.,Bạn đã bật PvP.
+You attain the rank of,Bạn đạt bậc
+You can teleport to any player in the game from a waygate. Select the player below to teleport to them.,Bạn có thể dịch chuyển tới bất kỳ người chơi nào trong game từ cổng dịch chuyển. Chọn người chơi bên dưới để tới chỗ họ.
+"You can't create this type of dungeon, because another player or portal exists in a similar dungeon. Either close portals to that dungeon and try again or join that player.","Bạn không thể tạo loại hầm ngục này vì có người chơi hoặc cổng khác đang ở hầm ngục tương tự. Hãy đóng cổng tới hầm ngục đó rồi thử lại, hoặc vào chỗ người chơi đó."
+You cannot join this room.,Bạn không thể vào phòng này.
+You cannot open a Waypoint Portal here.,Không thể mở cổng dịch chuyển ở đây.
+You caught a,Bạn câu được
+You caught a fish containing,Bạn câu được con cá chứa
+You caught nothing,Bạn không câu được gì
+"You have discovered a |cFFFFBA00magical item|u! It is |cFFFFBA00unidentified|u, which means that its magic powers are undiscovered. Identify it by |cFFFFBA00right-clicking an Identify Scroll|u, then |cFFFFBA00left-clicking on the item|u.","Bạn đã tìm thấy |cFFFFBA00vật phẩm ma thuật|u! Nó |cFFFFBA00chưa giám định|u, nghĩa là sức mạnh ma thuật chưa được khám phá. Giám định bằng cách |cFFFFBA00bấm chuột phải vào Cuộn giám định|u, rồi |cFFFFBA00bấm chuột trái vào vật phẩm|u."
+"You have discovered a |cFFFFBA00magical item|u! It is |cFFFFBA00unidentified|u, which means that its magic powers are undiscovered. Identify it by |cFFFFBA00selecting the item and tapping ""Identify""|u.","Bạn đã tìm thấy |cFFFFBA00vật phẩm ma thuật|u! Nó |cFFFFBA00chưa giám định|u, nghĩa là sức mạnh ma thuật chưa được khám phá. Giám định bằng cách |cFFFFBA00chọn vật phẩm và chạm ""Giám định""|u."
+"You have discovered a |cFFFFBA00socketable item|u! Socketable items imbue your weapons and armor with new magical properties when inserted. If you discover an item with sockets, simply install the gemstone by |cFFFFBA00dropping it onto the item|u.","Bạn đã tìm thấy |cFFFFBA00vật phẩm khảm được|u! Vật phẩm khảm sẽ ban thuộc tính ma thuật mới cho vũ khí và giáp. Nếu tìm được vật phẩm có lỗ khảm, chỉ cần |cFFFFBA00thả ngọc lên vật phẩm|u để khảm."
+"You have discovered a |cFFFFBA00socketable item|u! Socketable items imbue your weapons and armor with new magical properties when inserted. If you discover an item with sockets, simply select the gem, |cFFFFBA00tap ""Socket""|u and choose the item.","Bạn đã tìm thấy |cFFFFBA00vật phẩm khảm được|u! Vật phẩm khảm sẽ ban thuộc tính ma thuật mới cho vũ khí và giáp. Nếu tìm được vật phẩm có lỗ khảm, chỉ cần chọn ngọc, |cFFFFBA00chạm ""Khảm""|u và chọn vật phẩm."
+"You have found a |cFFFFBA00spell scroll|u! In the Spells tab of your inventory, you can |cFFFFBA00right-click on the scroll|u or drop it into one of your spell slots to learn it, and you'll gain a new ability. You can also teach your pet spells by dropping them into the appropriate slots in their inventory.","Bạn đã tìm thấy |cFFFFBA00cuộn phép|u! Trong tab Phép của túi đồ, |cFFFFBA00bấm chuột phải vào cuộn|u hoặc thả vào một ô phép để học, bạn sẽ có kỹ năng mới. Bạn cũng có thể dạy phép cho thú cưng bằng cách thả vào ô phù hợp trong túi đồ của nó."
+"You have found a |cFFFFBA00spell scroll|u! In the Spells tab of your inventory, you can |cFFFFBA00select the scroll and tap ""Use""|u or drag it into one of your spell slots to learn it, and you'll gain a new ability. You can also teach your pet spells by dragging them into the appropriate slots in their inventory.","Bạn đã tìm thấy |cFFFFBA00cuộn phép|u! Trong tab Phép của túi đồ, |cFFFFBA00chọn cuộn và chạm ""Dùng""|u hoặc kéo vào một ô phép để học, bạn sẽ có kỹ năng mới. Bạn cũng có thể dạy phép cho thú cưng bằng cách kéo vào ô phù hợp trong túi đồ của nó."
+You have inscribed a |cFFFFBA00new spell|u to your spellbook; you may now cast it as you would any other skill.  Skills and spells can be mapped to the quickslots on the bottom of the screen by clicking on them.,Bạn đã ghi |cFFFFBA00phép mới|u vào sách phép; giờ bạn có thể dùng nó như mọi kỹ năng khác. Kỹ năng và phép có thể gán vào ô nhanh ở dưới màn hình bằng cách bấm vào chúng.
+You have inscribed a |cFFFFBA00new spell|u to your spellbook; you may now cast it as you would any other skill. Skills and spells can be placed on your combat buttons from the Skills page.,Bạn đã ghi |cFFFFBA00phép mới|u vào sách phép; giờ bạn có thể dùng nó như mọi kỹ năng khác. Kỹ năng và phép có thể đặt vào nút chiến đấu từ trang Kỹ năng.
+You have new |cFFFFBA00Stat Points|u to distribute! Click the button next to each attribute to improve that aspect of your character. You also have new Skill Points that may be used to improve your character's abilities in the Skill Menu (press S).,Bạn có |cFFFFBA00điểm chỉ số|u mới để phân bổ! Bấm nút cạnh mỗi chỉ số để tăng mặt đó của nhân vật. Bạn cũng có điểm kỹ năng mới để nâng cấp kỹ năng trong Menu kỹ năng (nhấn S).
+"You have new |cFFFFBA00Stat Points|u to distribute! Tap the button next to each attribute, then confirm, to improve that aspect of your character. You also have new Skill Points that may be used to improve your character's abilities on the Skills page.",Bạn có |cFFFFBA00điểm chỉ số|u mới để phân bổ! Chạm nút cạnh mỗi chỉ số rồi xác nhận để tăng mặt đó của nhân vật. Bạn cũng có điểm kỹ năng mới để nâng cấp kỹ năng trong trang Kỹ năng.
+You have points to spend,Bạn có điểm chưa dùng
+"You may now enter |cFFEAAA15New Game Plus|u mode!\n\nIf you choose this path, you will restart your adventure with your current character, and the world will be increased in level to match. ","Giờ bạn có thể vào chế độ |cFFEAAA15New Game Plus|u!\n\nNếu chọn con đường này, bạn sẽ bắt đầu lại cuộc phiêu lưu với nhân vật hiện tại, và cấp độ thế giới sẽ tăng tương ứng. "
+You must first speak with the Grand Regent before using portals.,Bạn phải nói chuyện với Grand Regent trước khi dùng cổng.
+You plunge the,Bạn nhúng
+You were kicked from the game!,Bạn đã bị đuổi khỏi game!
+You've gained a level! Click on the |cFFFFBA00Level Up|u button on the left side of the screen to apply your newfound wisdom.,Bạn đã lên cấp! Bấm nút |cFFFFBA00Lên cấp|u ở bên trái màn hình để áp dụng hiểu biết mới.
+You've gained a level! Tap the button with the |cFFFFBA00red dot|u at the top right of the screen to apply your newfound wisdom.,Bạn đã lên cấp! Chạm nút có |cFFFFBA00chấm đỏ|u ở góc trên bên phải màn hình để áp dụng hiểu biết mới.
+Your New Game Plus does not match this room.,New Game Plus của bạn không khớp với phòng này.
+Your active Mods do not match this room.,Mod đang bật của bạn không khớp với phòng này.
+Your active Mods do not match this room. Use the same Mods and versions before joining.,Mod đang bật của bạn không khớp với phòng này. Hãy dùng cùng mod và phiên bản trước khi vào.
+Your basic attack.,Đòn đánh thường của bạn.
+Your character is outside this room's level range.,Nhân vật của bạn nằm ngoài khoảng cấp của phòng này.
+"Your current Steam account ({0} friends) will be merged into TapTap account ""{1}"" ({2} friends). Friends and blocked players are combined, and Steam will sign in to the TapTap account from now on. This cannot be undone.","Tài khoản Steam hiện tại ({0} bạn bè) sẽ được gộp vào tài khoản TapTap ""{1}"" ({2} bạn bè). Bạn bè và người bị chặn sẽ được gộp chung, và từ nay Steam sẽ đăng nhập vào tài khoản TapTap. Không thể hoàn tác."
+"Your fight is ended.\nMemories of you will fade.\nSilence, all is lost.","Trận chiến của bạn đã kết thúc.\nKý ức về bạn sẽ phai mờ.\nIm lặng, tất cả đã mất."
+Your game version does not match this room.,Phiên bản game của bạn không khớp với phòng này.
+Your game version does not match your friend's game. Update both games before joining.,Phiên bản game của bạn không khớp với game của bạn bè. Hãy cập nhật cả hai trước khi vào.
+Your next adventure will begin at Level |cFFA1D0FC<STAT1>|u,Cuộc phiêu lưu tiếp theo sẽ bắt đầu ở cấp |cFFA1D0FC<STAT1>|u
+Your pet cannot depart from here!,Thú cưng không thể khởi hành từ đây!
+Your pet cannot depart here.,Thú cưng không thể khởi hành ở đây.
+Your pet cannot depart now.,Thú cưng không thể khởi hành lúc này.
+Your pet has no carried items to sell.,Thú cưng không mang vật phẩm nào để bán.
+"Your progress was not saved. Free up space on this device, then confirm to save again and return to the main menu. If it still cannot be saved, your previous save is kept.","Chưa lưu được tiến độ. Hãy giải phóng dung lượng trên thiết bị, rồi xác nhận để lưu lại và về menu chính. Nếu vẫn không lưu được, bản lưu trước sẽ được giữ."
+"Your progress was not saved. Free up space on this device. Your previous save is kept, and the game will try again the next time it saves.","Chưa lưu được tiến độ. Hãy giải phóng dung lượng trên thiết bị. Bản lưu trước vẫn được giữ, và game sẽ thử lại ở lần lưu tiếp theo."
+"Your |cFFFFBA00Mana is low|u. Mana is used to perform skills or cast spells. Mana recharges over time, but for a quick boost, |cFFFFBA00drink a mana potion by right-clicking on it|u. You may also press the corresponding number key of any potion mapped to the quick-slot bar at the bottom of the screen.","Bạn |cFFFFBA00sắp hết mana|u. Mana dùng để thi triển kỹ năng hoặc phép. Mana tự hồi theo thời gian, nhưng để hồi nhanh, |cFFFFBA00bấm chuột phải vào bình mana để uống|u. Bạn cũng có thể nhấn phím số tương ứng với bình đã gán trên thanh ô nhanh ở dưới màn hình."
+"Your |cFFFFBA00Mana is low|u. Mana is used to perform skills or cast spells. Mana recharges over time, but for a quick boost, |cFFFFBA00tap the blue mana globe|u to drink a mana potion.","Bạn |cFFFFBA00sắp hết mana|u. Mana dùng để thi triển kỹ năng hoặc phép. Mana tự hồi theo thời gian, nhưng để hồi nhanh, |cFFFFBA00chạm quả cầu mana xanh|u để uống bình mana."
+"Your |cFFFFBA00health is low|u. To heal yourself and avoid an untimely demise, |cFFFFBA00right-click on a health potion|u to drink it. You may also press the corresponding number key of any potion mapped to the quick-slot bar at the bottom of the screen.","Bạn |cFFFFBA00sắp hết máu|u. Để hồi máu và tránh chết oan, |cFFFFBA00bấm chuột phải vào bình máu|u để uống. Bạn cũng có thể nhấn phím số tương ứng với bình đã gán trên thanh ô nhanh ở dưới màn hình."
+"Your |cFFFFBA00health is low|u. To heal yourself and avoid an untimely demise, |cFFFFBA00tap the red health globe|u to drink a health potion.","Bạn |cFFFFBA00sắp hết máu|u. Để hồi máu và tránh chết oan, |cFFFFBA00chạm quả cầu máu đỏ|u để uống bình máu."
+"Your |cFFFFBA00pet is fleeing|u: It will no longer attack and cannot pick up items for you. Pet health will slowly recover automatically, but you may heal your pet by dragging a potion to the pet bowl icon at the top left of the screen, holding |cFFFFBA00[SHIFT]|u while right-clicking it, or hitting |cFFFFBA00[SHIFT-Z]|u.","|cFFFFBA00Thú cưng đang bỏ chạy|u: Nó sẽ không tấn công và không nhặt đồ cho bạn. Máu thú cưng sẽ tự hồi chậm, nhưng bạn có thể hồi máu cho nó bằng cách kéo bình thuốc vào biểu tượng bát ăn ở góc trên bên trái, giữ |cFFFFBA00[SHIFT]|u khi bấm chuột phải vào bình, hoặc nhấn |cFFFFBA00[SHIFT-Z]|u."
+"Your |cFFFFBA00pet is fleeing|u: It will no longer attack and cannot pick up items for you. Pet health will slowly recover automatically, but you may heal your pet: tap the |cFFFFBA00pet button with the red dot|u at the top right of the screen and use the potion buttons on its page.","|cFFFFBA00Thú cưng đang bỏ chạy|u: Nó sẽ không tấn công và không nhặt đồ cho bạn. Máu thú cưng sẽ tự hồi chậm, nhưng bạn có thể hồi máu cho nó: chạm |cFFFFBA00nút thú cưng có chấm đỏ|u ở góc trên bên phải màn hình rồi dùng các nút bình thuốc trên trang của nó."
+Your |cFFFFBA00pet's inventory is full|u. You can |cFFFFBA00send your pet back to town|u by clicking on the |cFFFFBA00green arrow button|u in the pet interface. Your pet will depart for a short time to go sell the contents of its inventory and then bring the profits back to you!,|cFFFFBA00Túi đồ thú cưng đã đầy|u. Bạn có thể |cFFFFBA00gửi thú cưng về thị trấn|u bằng cách bấm |cFFFFBA00nút mũi tên xanh lá|u trong giao diện thú cưng. Thú cưng sẽ đi một lúc để bán đồ trong túi rồi mang tiền về cho bạn!
+Your |cFFFFBA00pet's inventory is full|u. You can |cFFFFBA00send your pet back to town|u from your pet's page. Your pet will depart for a short time to go sell the contents of its inventory and then bring the profits back to you!,|cFFFFBA00Túi đồ thú cưng đã đầy|u. Bạn có thể |cFFFFBA00gửi thú cưng về thị trấn|u từ trang thú cưng. Thú cưng sẽ đi một lúc để bán đồ trong túi rồi mang tiền về cho bạn!
+Zeryphesh,Zeryphesh
+Zoom In,Phóng to
+Zoom Out,Thu nhỏ
+[CHARACTERNAME1] voted to kick [CHARACTERNAME2] from the game.,[CHARACTERNAME1] đã bỏ phiếu đuổi [CHARACTERNAME2] khỏi game.
+[CHARACTERNAME] is not suspicious.,[CHARACTERNAME] không đáng ngờ.
+[CHARACTERNAME] is suspicious,[CHARACTERNAME] đáng ngờ
+[CHARACTERNAME] was kicked from the game.,[CHARACTERNAME] đã bị đuổi khỏi game.
+[KB:Automap],[KB:Automap]
+[KB:BESTMANA],[KB:BESTMANA]
+[KB:BESTPOTION],[KB:BESTPOTION]
+[KB:CastSkill],[KB:CastSkill]
+[KB:F1],[KB:F1]
+[KB:InventoryMenu],[KB:InventoryMenu]
+[KB:Journal],[KB:Journal]
+[KB:Move/Attack],[KB:Move/Attack]
+[KB:OptionsMenu],[KB:OptionsMenu]
+[KB:PetMenu],[KB:PetMenu]
+[KB:QK0],[KB:QK0]
+[KB:QK1],[KB:QK1]
+[KB:QK2],[KB:QK2]
+[KB:QK3],[KB:QK3]
+[KB:QK4],[KB:QK4]
+[KB:QK5],[KB:QK5]
+[KB:QK6],[KB:QK6]
+[KB:QK7],[KB:QK7]
+[KB:QK8],[KB:QK8]
+[KB:QK9],[KB:QK9]
+[KB:QuestMenu],[KB:QuestMenu]
+[KB:ShowItems],[KB:ShowItems]
+[KB:SkillMenu],[KB:SkillMenu]
+[KB:StatMenu],[KB:StatMenu]
+[KB:WeaponSwap],[KB:WeaponSwap]
+\n,\n
+and accidentally removes all enchantments,và vô tình xóa mọi phù phép
+and adds new enchantments,và thêm phù phép mới
+and creates new sockets,và tạo lỗ khảm mới
+any,bất kỳ
+are destroyed,đã bị phá hủy
+armor,giáp
+as All Damage Types,dưới dạng mọi loại sát thương
+as Electric Damage,dưới dạng sát thương điện
+as Fire Damage,dưới dạng sát thương lửa
+as Ice Damage,dưới dạng sát thương băng
+as Magical Damage,dưới dạng sát thương phép
+as Physical Damage,dưới dạng sát thương vật lý
+as Poison Damage,dưới dạng sát thương độc
+bootsImageState,bootsImageState
+but nothing happens,nhưng không có gì xảy ra
+cancel,hủy
+del,del
+down arrow,mũi tên xuống
+end,end
+equipped,đang trang bị
+h,g
+h (hours),g (giờ)
+has blocked you.,đã chặn bạn.
+has disconnected.,đã ngắt kết nối.
+has entered the area,đã vào khu vực
+has removed you as a friend.,đã xóa bạn khỏi danh sách bạn bè.
+has unblocked you.,đã bỏ chặn bạn.
+home,home
+hour,giờ
+hours,giờ
+ins,ins
+into the light,vào ánh sáng
+left arrow,mũi tên trái
+left hand,tay trái
+m,p
+m (minutes),p (phút)
+media/ui/pieces/arbiter_charge_bar_tooltip.layout,media/ui/pieces/arbiter_charge_bar_tooltip.layout
+media/ui/pieces/berserker_charge_bar_tooltip.layout,media/ui/pieces/berserker_charge_bar_tooltip.layout
+media/ui/pieces/dexterity_rollover.layout,media/ui/pieces/dexterity_rollover.layout
+media/ui/pieces/effect_tooltip.layout,media/ui/pieces/effect_tooltip.layout
+media/ui/pieces/engineer_charge_bar_tooltip.layout,media/ui/pieces/engineer_charge_bar_tooltip.layout
+media/ui/pieces/equipment_rollover.layout,media/ui/pieces/equipment_rollover.layout
+media/ui/pieces/mp_tooltip.layout,media/ui/pieces/mp_tooltip.layout
+media/ui/pieces/outlander_charge_bar_tooltip.layout,media/ui/pieces/outlander_charge_bar_tooltip.layout
+media/ui/pieces/perk_rollover.layout,media/ui/pieces/perk_rollover.layout
+media/ui/pieces/recipe_rollover.layout,media/ui/pieces/recipe_rollover.layout
+media/ui/pieces/skill_rollover.layout,media/ui/pieces/skill_rollover.layout
+media/ui/pieces/skilltier_rollover.layout,media/ui/pieces/skilltier_rollover.layout
+media/ui/pieces/unit_data.layout,media/ui/pieces/unit_data.layout
+media/ui/pieces/xpbar_tooltip.layout,media/ui/pieces/xpbar_tooltip.layout
+melee,cận chiến
+minute,phút
+minutes,phút
+mon,mon
+of Weapon DPS,DPS vũ khí
+of Weapon Damage,sát thương vũ khí
+one handed,một tay
+per second,mỗi giây
+pgdn,pgdn
+pgup,pgup
+pieces,mảnh
+ranged,tầm xa
+reached,đạt
+right arrow,mũi tên phải
+right hand,tay phải
+s,g
+s (seconds),s (giây)
+second,s
+seconds,s
+single handed melee,cận chiến một tay
+single handed ranged,tầm xa một tay
+space,phím cách
+two handed,hai tay
+two-handed melee,cận chiến hai tay
+two-handed ranged,tầm xa hai tay
+up arrow,mũi tên lên
+version: <STAT1>,phiên bản: <STAT1>
+was killed.,đã bị giết.
+whispers,nhắn riêng
+|c0097ffa1Left Hand Weapon|u,|c0097ffa1Vũ khí tay trái|u
+|c0097ffa1Right Hand Weapon|u,|c0097ffa1Vũ khí tay phải|u
+|cB4FFFFFF<STAT1>|u,|cB4FFFFFF<STAT1>|u
+|cFF1596EF<STAT1>|u,|cFF1596EF<STAT1>|u
+|cFF4B4B4B<STAT1>|u,|cFF4B4B4B<STAT1>|u
+|cFF4B4B4BSkill Points: <STAT1>|u,|cFF4B4B4BĐiểm kỹ năng: <STAT1>|u
+|cFF4B4B4BStat Points|u,|cFF4B4B4BĐiểm chỉ số|u
+|cFF917D56Password|u,|cFF917D56Mật khẩu|u
+|cFF917D56Username|u,|cFF917D56Tên đăng nhập|u
+|cFFA1D0FCCasual Mode|u is great for players of all ages who favor fun action without deeper challenge.,|cFFA1D0FCChế độ Thong thả|u hợp với người chơi mọi lứa tuổi thích hành động vui vẻ mà không cần thử thách sâu.
+|cFFA1D0FCCurrent Room|u: <STAT1>,|cFFA1D0FCPhòng hiện tại|u: <STAT1>
+|cFFA1D0FCElite Mode|u is for advanced or brave players. The monsters are significantly tougher and you may die often. Your adventure will likely take more time than in other game modes.,|cFFA1D0FCChế độ Tinh nhuệ|u dành cho người chơi giỏi hoặc dũng cảm. Quái vật mạnh hơn hẳn và bạn có thể chết thường xuyên. Cuộc phiêu lưu có lẽ sẽ lâu hơn các chế độ khác.
+|cFFA1D0FCLevelSeed|u: <STAT1>,|cFFA1D0FCHạt giống màn|u: <STAT1>
+|cFFA1D0FCPeer Data|u:\n<STAT1>,|cFFA1D0FCDữ liệu người chơi|u:\n<STAT1>
+|cFFA1D0FCPlayer Pos|u: <STAT1>,|cFFA1D0FCVị trí người chơi|u: <STAT1>
+|cFFA1D0FCRegion|u: <STAT1>,|cFFA1D0FCVùng|u: <STAT1>
+|cFFA1D0FCRooms|u:\n<STAT1>,|cFFA1D0FCPhòng|u:\n<STAT1>
+|cFFA1D0FCRule Set|u: <STAT1>,|cFFA1D0FCBộ luật|u: <STAT1>
+|cFFA1D0FCThemes|u:\n<STAT1>,|cFFA1D0FCChủ đề|u:\n<STAT1>
+"|cFFA1D0FCVeteran Mode|u is intended for players familiar with Torchlight. If the challenges become too difficult, you may need to take extra time to improve your character's abilities to progress.","|cFFA1D0FCChế độ Lão luyện|u dành cho người đã quen Torchlight. Nếu thử thách quá khó, bạn có thể cần thêm thời gian nâng cấp nhân vật để tiến lên."
+|cFFB29560Are you sure you wish to quit?|u,|cFFB29560Bạn có chắc muốn thoát?|u
+|cFFD1FF7ALeft-Hand|u,|cFFD1FF7ATay trái|u
+|cFFD1FF7ARight-Hand|u,|cFFD1FF7ATay phải|u
+|cFFE0E0E0Damage: <STAT1>-<STAT2>|u,|cFFE0E0E0Sát thương: <STAT1>-<STAT2>|u
+|cFFEAAA15( * Restart Required )|u,|cFFEAAA15( * Cần khởi động lại )|u
+|cFFEAAA15<STAT1>|u,|cFFEAAA15<STAT1>|u
+|cFFEAAA15Additional Artwork|u,|cFFEAAA15Minh họa bổ sung|u
+|cFFEAAA15Appearance|u,|cFFEAAA15Ngoại hình|u
+|cFFEAAA15Built Using|u,|cFFEAAA15Xây dựng bằng|u
+|cFFEAAA15Character Name|u,|cFFEAAA15Tên nhân vật|u
+|cFFEAAA15Dexterity|u increases the chance to perform |cFFA1D0FCcritical strikes|u and |cFFA1D0FCdodge|u enemy attacks. Dexterity also increases |cFFA1D0FCfumble recovery|u.,|cFFEAAA15Khéo léo|u tăng tỉ lệ ra |cFFA1D0FCđòn chí mạng|u và |cFFA1D0FCné|u đòn của kẻ địch. Khéo léo cũng tăng |cFFA1D0FChồi phục sau hụt tay|u.
+|cFFEAAA15Difficulty|u,|cFFEAAA15Độ khó|u
+|cFFEAAA15Face|u,|cFFEAAA15Khuôn mặt|u
+|cFFEAAA15Focus|u increases |cFFA1D0FCmana|u (MP) and all |cFFA1D0FCelemental damage|u.  Focus also increases the chance to |cFFA1D0FCexecute|u (strike with both hands simultaneously).,|cFFEAAA15Tập trung|u tăng |cFFA1D0FCmana|u (MP) và mọi |cFFA1D0FCsát thương nguyên tố|u. Tập trung cũng tăng tỉ lệ |cFFA1D0FCkết liễu|u (đánh bằng cả hai tay cùng lúc).
+|cFFEAAA15Hair Color|u,|cFFEAAA15Màu tóc|u
+|cFFEAAA15Hair|u,|cFFEAAA15Tóc|u
+|cFFEAAA15Hardcore Mode|u,|cFFEAAA15Chế độ Hardcore|u
+|cFFEAAA15Klei Entertainment|u,|cFFEAAA15Klei Entertainment|u
+|cFFEAAA15Level <STAT1>|u,|cFFEAAA15Cấp <STAT1>|u
+|cFFEAAA15Level <STAT1>|u  <STAT2>,|cFFEAAA15Cấp <STAT1>|u  <STAT2>
+|cFFEAAA15Orchestral Recording|u,|cFFEAAA15Thu âm dàn nhạc|u
+|cFFEAAA15Perfect World|u,|cFFEAAA15Perfect World|u
+|cFFEAAA15Pet Name|u,|cFFEAAA15Tên thú cưng|u
+|cFFEAAA15Requires restart for mods to be installed.|u,|cFFEAAA15Cần khởi động lại để cài mod.|u
+|cFFEAAA15Runic Games|u,|cFFEAAA15Runic Games|u
+|cFFEAAA15Select Class|u,|cFFEAAA15Chọn lớp nhân vật|u
+|cFFEAAA15Select Pet|u,|cFFEAAA15Chọn thú cưng|u
+|cFFEAAA15Skill Points: <STAT1>|u,|cFFEAAA15Điểm kỹ năng: <STAT1>|u
+|cFFEAAA15Special Thanks|u,|cFFEAAA15Cảm ơn đặc biệt|u
+|cFFEAAA15Stat Points|u,|cFFEAAA15Điểm chỉ số|u
+|cFFEAAA15Strength|u increases |cFFA1D0FCall weapon damage |uas well as the amount of bonus damage done when performing |cFFA1D0FCcritical strikes|u.,|cFFEAAA15Sức mạnh|u tăng |cFFA1D0FCmọi sát thương vũ khí |ucũng như sát thương cộng thêm khi ra |cFFA1D0FCđòn chí mạng|u.
+|cFFEAAA15Thank you for playing!|u,|cFFEAAA15Cảm ơn bạn đã chơi!|u
+"|cFFEAAA15Vitality|u increases |cFFA1D0FChealth|u (HP), total |cFFA1D0FCarmor|u and the chance to |cFFA1D0FCblock|u with shields.","|cFFEAAA15Thể lực|u tăng |cFFA1D0FCmáu|u (HP), tổng |cFFA1D0FCgiáp|u và tỉ lệ |cFFA1D0FCđỡ đòn|u bằng khiên."
+|cFFEAAA15Voice Talent|u,|cFFEAAA15Lồng tiếng|u
+|cFFF2BF4D<STAT1>|u,|cFFF2BF4D<STAT1>|u
+|cFFF2BF4DAvg. Item Level:|u\n <STAT1>,|cFFF2BF4DCấp vật phẩm TB:|u\n <STAT1>
+|cFFF2BF4DTime Played:|u\n <STAT1>,|cFFF2BF4DThời gian chơi:|u\n <STAT1>
+|cFFF5DB94-You Found-|u ,|cFFF5DB94-Bạn tìm thấy-|u 
+|cFFF5DB94<STAT1>|u,|cFFF5DB94<STAT1>|u
+|cFFF5DB94<STAT1>|u demands you fight on!,|cFFF5DB94<STAT1>|u muốn bạn tiếp tục chiến đấu!
+|cFFF5DB94<STAT1>|u loves you.,|cFFF5DB94<STAT1>|u yêu bạn.
+|cFFF5DB94Animation|u\nJeff Agala\nAaron Bouthillier\nAllan Cortez\nJordan Krahn\nEugene Trakhtenberg\n\n|cFFF5DB94Backgrounds|u\nMeghan Shaw\nVangelis Christou,|cFFF5DB94Hoạt hình|u\nJeff Agala\nAaron Bouthillier\nAllan Cortez\nJordan Krahn\nEugene Trakhtenberg\n\n|cFFF5DB94Hậu cảnh|u\nMeghan Shaw\nVangelis Christou
+|cFFF5DB94At Current Level|u,|cFFF5DB94Ở cấp hiện tại|u
+|cFFF5DB94Attack Statistics|u,|cFFF5DB94Chỉ số tấn công|u
+|cFFF5DB94Defense Statistics|u,|cFFF5DB94Chỉ số phòng thủ|u
+|cFFF5DB94Director|u \nJeff Agala\n\n|cFFF5DB94Production Coordinator |u\nSharon Roberts\n\n\n|cFFF5DB94Sound |u\nAlan Wong-Moon\nMatthew Marteinsson,|cFFF5DB94Đạo diễn|u \nJeff Agala\n\n|cFFF5DB94Điều phối sản xuất |u\nSharon Roberts\n\n\n|cFFF5DB94Âm thanh |u\nAlan Wong-Moon\nMatthew Marteinsson
+|cFFF5DB94Engineer|u\nHubert Geschwandtner\n\n|cFFF5DB94Producer|u\nEmil Niznansky\n\n|cFFF5DB94Orchestra Management|u\nMarian Turner\n\n|cFFF5DB94Score Preparation|u\nJason Poss and Danita Ng-Poss,|cFFF5DB94Kỹ sư âm thanh|u\nHubert Geschwandtner\n\n|cFFF5DB94Nhà sản xuất|u\nEmil Niznansky\n\n|cFFF5DB94Quản lý dàn nhạc|u\nMarian Turner\n\n|cFFF5DB94Chuẩn bị tổng phổ|u\nJason Poss and Danita Ng-Poss
+|cFFF5DB94Game Data|u,|cFFF5DB94Dữ liệu game|u
+|cFFF5DB94General Statistics|u,|cFFF5DB94Thống kê chung|u
+|cFFF5DB94Miscellaneous Statistics|u,|cFFF5DB94Thống kê khác|u
+|cFFFF0000-<STAT1>%|u,|cFFFF0000-<STAT1>%|u
+|cFFFF0000Hardcore|u,|cFFFF0000Hardcore|u
+|cFFFF0000Unable to load because specific mods are missing( see mod details ).|u,|cFFFF0000Không thể tải vì thiếu một số mod ( xem chi tiết mod ).|u
+|cFFFF0000You Have Perished!|u,|cFFFF0000Bạn đã tử trận!|u
+|cFFFF0000You were rejected for not meeting this game's level requirements.|u,|cFFFF0000Bạn bị từ chối vì không đủ yêu cầu cấp của game này.|u
+"|cFFFFBA00Left click|u to attack an enemy with your weapon. |cFFFFBA00Right Click|u to cast your readied |cFFFFBA00Skill|u, which is more powerful than your regular attack, but consumes Mana.","|cFFFFBA00Chuột trái|u để tấn công kẻ địch bằng vũ khí. |cFFFFBA00Chuột phải|u để dùng |cFFFFBA00kỹ năng|u đang chọn, mạnh hơn đòn đánh thường nhưng tốn mana."
+|cFFFFBA00Left-click|u on monsters to attack them. Hold the left mouse button down to continuously attack.,|cFFFFBA00Bấm chuột trái|u vào quái vật để tấn công. Giữ chuột trái để tấn công liên tục.
+"|cFFFFBA00Purple Damage|u numbers mean you have 'fumbled' the attack, which reduces damage. Press |cFFFFBA00[ J ]|u to view the Arcane Statistics Panel and learn about this and other combat mechanics.","Số |cFFFFBA00sát thương màu tím|u nghĩa là bạn đã 'hụt tay', làm giảm sát thương. Nhấn |cFFFFBA00[ J ]|u để xem Bảng chỉ số bí thuật và tìm hiểu về cơ chế này cùng các cơ chế chiến đấu khác."
+"|cFFFFBA00Right-click|u to use your currently assigned |cFFFFBA00skill or spell|u.   You can also use |cFFFFBA00TAB|u to switch between it and an alternate skill, noted on the right skill interface at the bottom of the screen.","|cFFFFBA00Chuột phải|u để dùng |cFFFFBA00kỹ năng hoặc phép|u đang gán. Bạn cũng có thể dùng |cFFFFBA00TAB|u để đổi giữa nó và kỹ năng thay thế, hiện ở ô kỹ năng bên phải dưới màn hình."
+"|cFFFFBA00Tap the attack button|u to attack an enemy with your weapon. Tap a |cFFFFBA00Skill|u button beside it to use that skill, which is more powerful than your regular attack, but consumes Mana.","|cFFFFBA00Chạm nút tấn công|u để tấn công kẻ địch bằng vũ khí. Chạm nút |cFFFFBA00kỹ năng|u bên cạnh để dùng kỹ năng đó, mạnh hơn đòn đánh thường nhưng tốn mana."
