@@ -36,6 +36,7 @@ Nếu ModLauncher ghi "Compiled for outdated Game version" cho mod, hãy sửa `
 | `scripts/build-mod [thư mục payload]` | Đóng gói payload (mặc định `../toadfish/build/payload`, hoặc lấy từ `$TL2_VI_PAYLOAD`) thành `dist/TIENG_VIET.MOD`, rồi tự kiểm |
 | `scripts/install-mod` | Sao lưu `save/`, `modsave/`, `modlauncher.sch` và `local_settings.txt`, chép mod vào `mods/` và tích sẵn mod trong ModLauncher |
 | `scripts/uninstall-mod` | Xoá mod khỏi `mods/` và bỏ tích; không đụng vào save |
+| `scripts/publish-workshop check\|publish [--note …]` | Kiểm tra, đăng hoặc cập nhật mod trên Steam Workshop (xem mục bên dưới) |
 
 Đường dẫn mặc định (đổi bằng biến môi trường):
 
@@ -49,6 +50,26 @@ Không đổi `guid` trong `mod/mod.json`, vì nhân vật nhớ GUID của mod 
 ## Đưa nhân vật sẵn có sang chế độ mod
 
 Thoát game, sao lưu cả `save/` và `modsave/`, rồi chép mọi file (trừ `steam_autocloud.vdf`) từ `save/<steamid>/` sang `modsave/<steamid>/`. Không cần sửa file: nhân vật chơi thường không ghi mod nào, và game tự gắn cờ "đã dùng mod" ở lần lưu đầu tiên trong chế độ mod. Từ lúc đó hai bản nhân vật tách riêng. Bản trong `modsave/` không dùng được khi chơi không mod, còn bản gốc trong `save/` vẫn chơi thường được. Đã làm việc này ngày 2026-12-08; bản sao lưu nằm trong `backup/20261208-201544-before-copy-to-modsave/`, kèm `SHA256SUMS`.
+
+## Đăng lên Steam Workshop (từ Mac, không cần GUTS)
+
+`scripts/publish-workshop` đăng `dist/TIENG_VIET.MOD` lên Workshop của Torchlight II qua Steam đang mở sẵn trên máy. Script không hỏi mật khẩu. Lần đầu chạy, script tạo mục ở chế độ **ẩn (private)**.
+
+**Vì sao không dùng `steamcmd +workshop_build_item`.** Lệnh đó tạo mục kiểu ISteamUGC: một thư mục, không có tên file và không có link tải (`filename` và `file_url` rỗng). ModLauncher chỉ đọc mục kiểu cũ. Hàm `CSplashDialog::OnGetUserSubscribedFileDetails` lấy `m_pchFileName` ghép vào thư mục app data làm chỗ lưu, rồi gọi `UGCDownload(m_hFile)`. Mọi mod GUTS trên Workshop đều có dạng đó, ví dụ `filename = "mods/traducaoptbr/TraducaoPTBR.mod"`, `creator_app_id = 223070` (GUTS). Có mục đăng kiểu cũ bằng app 200710 (id 3840921717), nên đăng không qua GUTS vẫn được Steam nhận. Vì vậy `tools/workshop_publish.py` làm đúng như GUTS: dùng `libsteam_api.dylib` của game, `FileWrite` file `.MOD` và ảnh vào Steam Cloud dưới tên `mods/tieng_viet/…`, rồi gọi `PublishWorkshopFile` (lần đầu) hoặc `CommitPublishedFileUpdate` (các lần sau). steamcmd đã được cài ngoài repo ở `~/Developer/tools/steamcmd` để thử, nhưng quy trình này không dùng đến nó.
+
+Người đăng ký mod sẽ được ModLauncher tải file về `~/Library/Application Support/Runic Games/Torchlight 2/mods/tieng_viet/TIENG_VIET.MOD` trên Mac (trên Windows là thư mục mods tương ứng). Font có dấu nằm sẵn trong file `.MOD` (`MEDIA/TRANSLATIONS/VIETNAMESE/UI/*.TTF`), nên máy khác không cần cài thêm gì.
+
+**Các bước cho chủ:**
+
+1. Mở Steam và đăng nhập (tài khoản có Torchlight II). Thoát game.
+2. Kiểm tra (không ghi gì): `scripts/publish-workshop check`. Kết quả cần có "Steam API OK", Steam Cloud bật và còn đủ chỗ.
+3. Sửa nếu muốn: tiêu đề trong `workshop/item.json`, mô tả song ngữ (BBCode của Steam) trong `workshop/description.txt`, ảnh `workshop/preview.jpg` (dưới 1 MB).
+4. Đăng: `scripts/publish-workshop publish`. Script in ra link trang mục và ghi id vào `workshop/item.json`. Hãy commit file đó để các lần sau là cập nhật, không phải tạo mục mới.
+5. Mở link. Nếu Steam yêu cầu, đồng ý Workshop Legal Agreement. Mục vẫn đang ẩn.
+6. Thử như người chơi: chạy `scripts/uninstall-mod` (để không có hai bản cùng GUID), bấm Subscribe trên trang mục, mở game từ Steam. ModLauncher phải báo tải mod về. Bấm "Mods", tích "Tieng Viet (Vietnamese)", vào game, kiểm tra tiếng Việt.
+7. Khi đã ổn, đổi Visibility sang Public ngay trên trang mục. Script không đổi visibility khi cập nhật.
+
+**Cập nhật bản mới:** build lại như mục "Sau khi Steam cập nhật game", rồi chạy `scripts/publish-workshop publish --note "Mô tả thay đổi"`.
 
 ## Game nạp mod thế nào (bằng chứng từ binary 1.27.0.1 beta)
 

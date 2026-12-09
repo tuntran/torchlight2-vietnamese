@@ -1,0 +1,33 @@
+[h1]Tiếng Việt[/h1]
+Bản Việt hoá Torchlight II dưới dạng mod. Mod thêm một ngôn ngữ riêng "Tiếng Việt" kèm font có đủ dấu tiếng Việt. Mod không sửa ngôn ngữ nào có sẵn và không ghi đè file nào của game.
+
+[b]Cách dùng[/b]
+[list]
+[*]Bấm Subscribe, rồi mở Torchlight II từ Steam. ModLauncher sẽ tự tải mod về.
+[*]Trong ModLauncher, bấm nút "Mods" (nút thứ hai, ▶ + bánh răng), tích "Tieng Viet (Vietnamese)" rồi bấm chơi.
+[*]Trong game, vào Settings > Game & Interface > Language và chọn "Tiếng Việt".
+[/list]
+
+[b]Lưu ý[/b]
+[list]
+[*]Chơi có mod dùng thư mục lưu riêng (modsave), nên nhân vật chơi không mod sẽ không hiện ở đây.
+[*]Nhân vật đã chơi với mod này sẽ cần mod này mới vào được.
+[*]Các câu mới trong bản cập nhật game có thể còn hiện tiếng Anh cho đến khi mod được cập nhật.
+[/list]
+
+[h1]Vietnamese[/h1]
+A Vietnamese translation of Torchlight II, packaged as a mod. It adds a separate language, "Tiếng Việt", with fonts that support Vietnamese diacritics. No existing language is changed and no game file is overwritten.
+
+[b]How to use[/b]
+[list]
+[*]Subscribe, then start Torchlight II from Steam. The ModLauncher downloads the mod.
+[*]In the ModLauncher, press "Mods" (second button, ▶ + gear), tick "Tieng Viet (Vietnamese)" and play.
+[*]In game, open Settings > Game & Interface > Language and pick "Tiếng Việt".
+[/list]
+
+[b]Notes[/b]
+[list]
+[*]Modded play uses its own save folder (modsave), so characters from unmodded play are not listed.
+[*]Characters played with this mod need this mod to load.
+[*]Text added by later game patches may stay in English until the mod is updated.
+[/list]
