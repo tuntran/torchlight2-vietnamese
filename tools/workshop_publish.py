@@ -17,8 +17,8 @@ It uses the Steam client that is already running and logged in; it never asks fo
 a password. Settings live in workshop/item.json; the description in
 workshop/description.txt. New items are created with the visibility from item.json
 (2 = private). Updates do not change visibility, so a choice made on the web stays;
-the `visibility` command changes it (UpdatePublishedFileVisibility + commit) and records
-the new value in item.json.
+the `visibility` command changes it (UpdatePublishedFileVisibility + commit). The value
+in item.json only applies to a new item, so it stays private.
 """
 import argparse, ctypes, json, os, subprocess, sys, tempfile, time
 
@@ -229,12 +229,7 @@ def cmd_visibility(cfg, steam, name):
     res = steam.wait(steam.CommitPublishedFileUpdate(h), K_RemoteStorageUpdatePublishedFileResult)
     if res.result != 1:
         sys.exit("CommitPublishedFileUpdate failed: %s" % describe(res))
-    raw = json.load(open(cfg["_path"], encoding="utf-8"))
-    raw["visibility"] = VISIBILITY[name]
-    with open(cfg["_path"], "w", encoding="utf-8") as f:
-        json.dump(raw, f, ensure_ascii=False, indent=2)
-        f.write("\n")
-    print("Workshop item %d is now %s (saved to workshop/item.json)" % (file_id, name))
+    print("Workshop item %d is now %s" % (file_id, name))
 
 
 def main():

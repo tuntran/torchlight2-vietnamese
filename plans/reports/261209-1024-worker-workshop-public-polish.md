@@ -43,7 +43,7 @@ Chữ có dấu hiển thị đúng ở mọi màn hình đã chụp. Chưa ch�
 
 ## Thay đổi khác
 
-- `scripts/publish-workshop visibility public|friends|private`: gọi `UpdatePublishedFileVisibility` rồi `CommitPublishedFileUpdate`, và ghi giá trị mới vào `workshop/item.json`.
+- `scripts/publish-workshop visibility public|friends|private`: gọi `UpdatePublishedFileVisibility` rồi `CommitPublishedFileUpdate`. Giá trị `visibility` trong `workshop/item.json` vẫn là 2, vì nó chỉ dùng khi tạo mục mới.
 - `workshop/description.txt`: thêm ghi chú không bật chung với mod Việt hoá khác (cùng mã VIETNAMESE), ghi chú về kiểu tên, đơn vị viết tắt và font.
 - `docs/mod.md`, `toadfish/README.md`: thêm lệnh visibility, bảng font và quy ước dịch.
 

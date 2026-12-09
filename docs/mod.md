@@ -37,7 +37,7 @@ Nếu ModLauncher ghi "Compiled for outdated Game version" cho mod, hãy sửa `
 | `scripts/install-mod` | Sao lưu `save/`, `modsave/`, `modlauncher.sch` và `local_settings.txt`, chép mod vào `mods/` và tích sẵn mod trong ModLauncher |
 | `scripts/uninstall-mod` | Xoá mod khỏi `mods/` và bỏ tích; không đụng vào save |
 | `scripts/publish-workshop check\|publish [--note …]` | Kiểm tra, đăng hoặc cập nhật mod trên Steam Workshop (xem mục bên dưới) |
-| `scripts/publish-workshop visibility public\|friends\|private` | Đổi chế độ hiển thị của mục Workshop và ghi lại vào `workshop/item.json` |
+| `scripts/publish-workshop visibility public\|friends\|private` | Đổi chế độ hiển thị của mục Workshop (giá trị `visibility` trong `workshop/item.json` chỉ dùng khi tạo mục mới) |
 
 Đường dẫn mặc định (đổi bằng biến môi trường):
 
