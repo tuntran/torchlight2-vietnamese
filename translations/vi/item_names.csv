@@ -450,7 +450,7 @@ Brainsnatcher,Kẻ Cướp Não (Brainsnatcher)
 Brass Brand,Kiếm lửa đồng thau
 Brass Knuckles,Nắm đấm đồng thau
 Brass Torc,Vòng cổ kim loại đồng thau
-Brass-Barrel Fullbore,Súng nòng lớn nòng đồng thau
+Brass-Barrel Fullbore,Súng nòng lớn đồng thau
 Brass-Barrel Shotgonne,Shotgonne nòng đồng thau
 Brass-Bound Culverin,Súng culverin bọc đồng thau
 Brassbarrel Pistol,Súng lục nòng đồng thau
@@ -609,13 +609,13 @@ Chainmail Armor,Giáp lưới xích
 Chainmail Belt,Thắt lưng lưới xích
 Chainmail Boots,Giày lưới xích
 Chainmail Cataphract,Giáp kỵ binh lưới xích
-Chainmail Cervelliere,Mũ chỏm sắt lưới xích
-Chainmail Chausses,Quần lưới lưới xích
+Chainmail Cervelliere,Mũ chỏm lưới xích
+Chainmail Chausses,Quần lưới xích
 Chainmail Coif,Mũ trùm lưới xích
 Chainmail Fists,Nắm đấm lưới xích
 Chainmail Gauntlets,Găng giáp lưới xích
 Chainmail Gloves,Găng tay lưới xích
-Chainmail Hauberk,Giáp lưới dài lưới xích
+Chainmail Hauberk,Giáp lưới xích dài
 Chainmail Helm,Mũ trụ lưới xích
 Chainmail Leggings,Quần giáp lưới xích
 Chainmail Pants,Quần lưới xích
@@ -667,7 +667,7 @@ Cloth Coif,Mũ trùm vải
 Cloth Doublet,Áo chẽn vải
 Cloth Gloves,Găng tay vải
 Cloth Hose,Quần bó vải
-Cloth Jack,Áo giáp vải vải
+Cloth Jack,Áo giáp vải
 Cloth Leggings,Quần giáp vải
 Cloth Mittens,Găng bao tay vải
 Cloth Mitts,Găng hở ngón vải
@@ -759,7 +759,7 @@ Corpseleather Gloves,Găng tay da xác chết (Corpseleather Gloves)
 Corpseleather Mantle,Áo choàng vai da xác chết (Corpseleather Mantle)
 Corpseleather Robe,Áo choàng dài da xác chết (Corpseleather Robe)
 Corpseleather Slippers,Dép da xác chết (Corpseleather Slippers)
-Corsair's Cutlass,Đao hải tặc của hải tặc
+Corsair's Cutlass,Đao hải tặc
 Corseque,Giáo Corseque
 Coupler Ring,Nhẫn khớp nối (Coupler Ring)
 Coward's Heart,Trái tim kẻ hèn nhát
@@ -1280,7 +1280,7 @@ Forest Cloak,Áo choàng rừng
 Forest Gauntlets,Găng giáp rừng
 Forest Gloves,Găng tay rừng
 Forest Helm,Mũ trụ rừng
-Forest Jack o' Plates,Giáp tấm Jack o' rừng
+Forest Jack o' Plates,Áo giáp tấm rừng
 Forest Mantle,Áo choàng vai rừng
 Forest Moccasins,Giày da mềm rừng
 Forest Pants,Quần rừng
@@ -1476,7 +1476,7 @@ Golden Bow,Cung hoàng kim
 Golden Gear,Bánh răng vàng
 Golden Lantern,Đèn lồng vàng
 Golden Sickle,Liềm vàng
-Golden Torc,Vòng cổ kim loại hoàng kim
+Golden Torc,Vòng cổ vàng
 Golden Trobet,Trobet vàng
 Goldwing Longbow,Trường cung cánh vàng
 Golem Soul,Linh hồn Golem
@@ -1857,7 +1857,7 @@ Iron Pants,Quần sắt
 Iron Pauldrons,Giáp vai sắt
 Iron Poleyns,Giáp gối sắt
 Iron Sabatons,Giày giáp sắt
-Iron Sallet,Mũ sắt sắt
+Iron Sallet,Mũ sắt
 Iron Shoulders,Giáp vai sắt
 Iron Sollerets,Giày giáp sắt
 Iron Spaulders,Giáp vai sắt
@@ -1876,7 +1876,7 @@ Ironblade Claw,Vuốt lưỡi sắt
 Ironblock Greathammer,Búa lớn khối sắt
 Ironlord,Chúa Tể Sắt (Ironlord)
 Ironmail Cataphract,Giáp kỵ binh lưới sắt
-Ironmail Cervelliere,Mũ chỏm sắt lưới sắt
+Ironmail Cervelliere,Mũ chỏm lưới sắt
 Ironmail Gauntlets,Găng giáp lưới sắt
 Ironmail Pants,Quần lưới sắt
 Ironmail Sabatons,Giày giáp lưới sắt
@@ -1888,7 +1888,7 @@ Ironside Buckler,Khiên nhỏ sườn sắt
 Ironstar,Sao sắt
 Ironwood Thorns,Gai gỗ lim
 Ironwrought Cataphract,Giáp kỵ binh sắt rèn
-Ironwrought Cervelliere,Mũ chỏm sắt sắt rèn
+Ironwrought Cervelliere,Mũ chỏm sắt rèn
 Ironwrought Gauntlets,Găng giáp sắt rèn
 Ironwrought Pants,Quần sắt rèn
 Ironwrought Sabatons,Giày giáp sắt rèn
@@ -1963,23 +1963,23 @@ Killseeker,Kẻ Tìm Giết (Killseeker)
 Killswitch,Công Tắc Tử Thần (Killswitch)
 Kilt of Ire,Váy Giận Dữ (Kilt of Ire)
 King Mob's Crown,Vương miện của vua Mob (King Mob's Crown)
-King's Mail Armor,Giáp giáp lưới của vua
-King's Mail Aventail,Giáp lưới cổ giáp lưới của vua
+King's Mail Armor,Giáp lưới của vua
+King's Mail Aventail,Giáp lưới cổ của vua
 King's Mail Boots,Giày giáp lưới của vua
-King's Mail Camail,Giáp lưới cổ giáp lưới của vua
-King's Mail Cataphract,Giáp kỵ binh giáp lưới của vua
-King's Mail Chausses,Quần lưới giáp lưới của vua
+King's Mail Camail,Giáp lưới cổ của vua
+King's Mail Cataphract,Giáp kỵ binh lưới của vua
+King's Mail Chausses,Quần lưới của vua
 King's Mail Coat,Áo khoác giáp lưới của vua
 King's Mail Coif,Mũ trùm giáp lưới của vua
 King's Mail Fists,Nắm đấm giáp lưới của vua
-King's Mail Gauntlets,Găng giáp giáp lưới của vua
+King's Mail Gauntlets,Găng giáp lưới của vua
 King's Mail Gloves,Găng tay giáp lưới của vua
 King's Mail Helm,Mũ trụ giáp lưới của vua
-King's Mail Leggings,Quần giáp giáp lưới của vua
+King's Mail Leggings,Quần giáp lưới của vua
 King's Mail Pants,Quần giáp lưới của vua
-King's Mail Poleyns,Giáp gối giáp lưới của vua
-King's Mail Sabatons,Giày giáp giáp lưới của vua
-King's Mail Shoulders,Giáp vai giáp lưới của vua
+King's Mail Poleyns,Giáp gối lưới của vua
+King's Mail Sabatons,Giày giáp lưới của vua
+King's Mail Shoulders,Giáp vai lưới của vua
 King's mail Belt,Thắt lưng giáp lưới của vua
 Kite Shield,Khiên diều
 Knock-Out Punch,Cú Đấm Hạ Gục (Knock-Out Punch)
@@ -2138,7 +2138,7 @@ Linen Coif,Mũ trùm vải lanh
 Linen Doublet,Áo chẽn vải lanh
 Linen Gloves,Găng tay vải lanh
 Linen Hose,Quần bó vải lanh
-Linen Jack,Áo giáp vải vải lanh
+Linen Jack,Áo giáp vải lanh
 Linen Leggings,Quần giáp vải lanh
 Linen Mittens,Găng bao tay vải lanh
 Linen Mitts,Găng hở ngón vải lanh
@@ -2251,13 +2251,13 @@ Mail Armor,Giáp lưới
 Mail Belt,Thắt lưng lưới
 Mail Boots,Giày lưới
 Mail Cataphract,Giáp kỵ binh lưới
-Mail Chausses,Quần lưới lưới
+Mail Chausses,Quần lưới
 Mail Coif,Mũ trùm lưới
 Mail Cuisses,Giáp đùi lưới
 Mail Fists,Nắm đấm lưới
 Mail Gauntlets,Găng giáp lưới
 Mail Gloves,Găng tay lưới
-Mail Hauberk,Giáp lưới dài lưới
+Mail Hauberk,Giáp lưới dài
 Mail Helm,Mũ trụ lưới
 Mail Leggings,Quần giáp lưới
 Mail Pants,Quần lưới
@@ -2773,11 +2773,11 @@ Praetorian Shoulders,Giáp vai cận vệ
 Praetorian Sollerets,Giày giáp cận vệ
 Praetorian Spaulders,Giáp vai cận vệ
 Precision Anamorphic Bodywear,Giáp thân Biến Hình Chính Xác (Precision Anamorphic Bodywear)
-Precision Manumorphic Gloves,Găng tay tay chính xác (Precision Manumorphic Gloves)
+Precision Manumorphic Gloves,Găng tay chính xác (Precision Manumorphic Gloves)
 Precision Pedimorphic Impulsors,Bộ đẩy Chân Chính Xác (Precision Pedimorphic Impulsors)
 Precision Pedometric Footgear,Giày Đo Bước Chính Xác (Precision Pedometric Footgear)
 Precision Phrenologic Headgear,Mũ Tướng Số Chính Xác (Precision Phrenologic Headgear)
-Precision Scapulotic Mantle,Áo choàng vai vai chính xác (Precision Scapulotic Mantle)
+Precision Scapulotic Mantle,Áo choàng vai chính xác (Precision Scapulotic Mantle)
 Preserved Keg,Thùng bảo quản
 Primal Ember,Ember nguyên thủy
 Primal Emblem,Biểu tượng nguyên thủy
@@ -2871,7 +2871,7 @@ Rawhide Helm,Mũ trụ da sống
 Rawhide Jack,Áo giáp vải da sống
 Rawhide Leggings,Quần giáp da sống
 Rawhide Mantle,Áo choàng vai da sống
-Rawhide Moccasins,Giày da mềm da sống
+Rawhide Moccasins,Giày moccasin da sống
 Rawhide Pants,Quần da sống
 Rawhide Shard Amulet,Bùa hộ mệnh mảnh da sống
 Rawhide Shard Ring,Nhẫn mảnh da sống
@@ -3388,7 +3388,7 @@ Smokebox Ring,Nhẫn hộp khói (Smokebox Ring)
 Smoothbore Pistol,Súng lục nòng trơn
 Snakebite,Rắn Cắn (Snakebite)
 Snaketongue Falchion,Đao lưỡi rắn
-Snaketongue Saber,Kiếm lưỡi cong lưỡi rắn
+Snaketongue Saber,Kiếm cong lưỡi rắn
 Snow Tag,Thẻ tuyết
 Snowcoursers,Kẻ Lướt Tuyết (Snowcoursers)
 Snowliners,Kẻ Vạch Tuyết (Snowliners)
@@ -4573,7 +4573,7 @@ Whisperstep Slippers,Dép bước thì thầm (Whisperstep Slippers)
 White Buckle,Khóa Trắng (White Buckle)
 Whootcord,Dây Whoot (Whootcord)
 Wicked Talisman,Bùa hộ thân gian ác
-Wicker Grove,Wicker Grove
+Wicker Grove,Rừng Mây Đan (Wicker Grove)
 Wightarrow Amulet,Bùa hộ mệnh tên ma (Wightarrow Amulet)
 Wightarrow Fragment,Mảnh Tên Ma (Wightarrow Fragment)
 Wightboots,Giày Ma (Wightboots)

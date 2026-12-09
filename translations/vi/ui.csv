@@ -401,11 +401,11 @@ Display,Hiển thị
 "Display, detail and visual effects.","Hiển thị, chi tiết và hiệu ứng hình ảnh."
 Do you wish to Exit?,Bạn muốn thoát?
 Do you wish to continue?,Bạn muốn tiếp tục?
-Do you wish to travel to Cacklespit's Realm?,Bạn muốn đi tới Cacklespit's Realm?
-Do you wish to travel to The Blightbogs?,Bạn muốn đi tới The Blightbogs?
+Do you wish to travel to Cacklespit's Realm?,Bạn muốn đi tới Cõi Cacklespit (Cacklespit's Realm)?
+Do you wish to travel to The Blightbogs?,Bạn muốn đi tới Đầm Lầy Úa Tàn (The Blightbogs)?
 Do you wish to travel to Zeryphesh?,Bạn muốn đi tới Zeryphesh?
-Do you wish to travel to the Estherian Enclave?,Bạn muốn đi tới Estherian Enclave?
-Do you wish to travel to the Imperial Camp?,Bạn muốn đi tới Imperial Camp?
+Do you wish to travel to the Estherian Enclave?,Bạn muốn đi tới Thánh Địa Estherian (Estherian Enclave)?
+Do you wish to travel to the Imperial Camp?,Bạn muốn đi tới Trại Đế Quốc (Imperial Camp)?
 Dodge,Né tránh
 Dodge Chance,Tỉ lệ né tránh
 Dodge Mastery,Tinh thông Né tránh
@@ -940,7 +940,7 @@ Pet Poison Armor,Giáp độc thú cưng
 Pet Spells,Phép thú cưng
 Pet Spells Inventory,Túi phép thú cưng
 Pet Tag Slot\n\n |c00ff9933The best way to find\nPet Tags is to fish \nin dangerous areas!|u,Ô thẻ thú cưng\n\n |c00ff9933Cách tốt nhất để tìm\nthẻ thú cưng là câu cá \nở khu vực nguy hiểm!|u
-Pet in town,Thú cưng đang ở thị trấn
+Pet in town,Thú cưng ở thị trấn
 Pet is away. Recall to change orders.,Thú cưng đi vắng. Gọi về để đổi lệnh.
 Pet items or merchant changed. Review the sale again.,Vật phẩm thú cưng hoặc thương nhân đã đổi. Hãy xem lại đơn bán.
 Pet recalled; unfulfilled orders are kept.,Đã gọi thú cưng về; lệnh chưa xong vẫn được giữ.
@@ -1392,7 +1392,7 @@ This item cannot be transferred here.,Không thể chuyển vật phẩm này v�
 This item has no empty socket for the gem.,Vật phẩm này không còn lỗ khảm trống cho ngọc.
 This room is full.,Phòng này đã đầy.
 This room is no longer available.,Phòng này không còn nữa.
-This room is no longer available. Ask your friend for a new invitation.,Phòng này không còn nữa. Hãy xin bạn của bạn lời mời mới.
+This room is no longer available. Ask your friend for a new invitation.,Phòng này không còn nữa. Hãy nhờ bạn bè gửi lời mời mới.
 This weapon's speed for one attack,Tốc độ một đòn đánh của vũ khí này
 Thrown,Ném
 Tier I Bonus,Thưởng bậc I

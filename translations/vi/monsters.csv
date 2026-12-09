@@ -41,7 +41,7 @@ Apprentice Enchanter Malo,Thợ phù phép tập sự Malo
 Armadax,Armadax
 Armor Rack,Giá giáp
 ArmorTrap,ArmorTrap
-Armored - Blocks Until Armor Is Destroyed,Bọc giáp - Chặn đòn cho đến khi giáp bị phá
+Armored - Blocks Until Armor Is Destroyed,Bọc giáp - Đỡ đòn cho đến khi giáp bị phá
 Armored Bloatwalker,Bloatwalker bọc giáp
 Armored Bog Shambler,Bog Shambler bọc giáp
 Armored Warbeast,Warbeast bọc giáp
@@ -105,7 +105,7 @@ Blightslug Lasher,Blightslug Lasher
 Bloated Mycon,Mycon phình
 Bloatfang,Bloatfang
 Bloatwalker Champion,Bloatwalker tinh anh
-Blocks Attacks until Plates are Destroyed,Chặn đòn cho đến khi giáp tấm bị phá
+Blocks Attacks until Plates are Destroyed,Đỡ đòn cho đến khi giáp tấm bị phá
 Blood Skeleton,Bộ xương máu
 Blood Zombie,Thây ma máu
 Boards,Ván gỗ
@@ -170,7 +170,7 @@ Chakawary,Chakawary
 Chamon,Chamon
 Champion Basilisk,Basilisk tinh anh
 Champion Beast - Births Dune Burrowers,Quái thú tinh anh - Đẻ ra Dune Burrower
-Champion Beast - Blocks Attacks until Plates are Destroyed,Quái thú tinh anh - Chặn đòn cho đến khi giáp tấm bị phá
+Champion Beast - Blocks Attacks until Plates are Destroyed,Quái thú tinh anh - Đỡ đòn cho đến khi giáp tấm bị phá
 Champion Beast - Dash Attack - Stomp Attack,Quái thú tinh anh - Lao tới - Dậm chân
 Champion Beast - Inflicts Bleeding,Quái thú tinh anh - Gây chảy máu
 Champion Beast - Petrifying Gaze,Quái thú tinh anh - Ánh nhìn hóa đá
@@ -217,7 +217,7 @@ Corpsefire Wolf,Sói Corpsefire
 Corrupted Guardian,Hộ vệ bị tha hóa
 Corrupted Sturmbeorn,Sturmbeorn bị tha hóa
 Crab,Cua
-Crab - Can Block Attacks - Interrupt Immune - Knockback Immune,Cua - Có thể chặn đòn - Miễn ngắt đòn - Miễn hất văng
+Crab - Can Block Attacks - Interrupt Immune - Knockback Immune,Cua - Có thể đỡ đòn - Miễn ngắt đòn - Miễn hất văng
 Crab - Shock When Struck,Cua - Gây sốc khi bị đánh
 Crab King,Crab King
 Crate,Thùng gỗ
@@ -329,8 +329,8 @@ Ember Surveyor,Nhà khảo sát Ember
 Embercraft Foreman,Đốc công Embercraft
 Embercraft Foreman:\nTakes you to Zeryphesh.,Đốc công Embercraft:\nĐưa bạn đến Zeryphesh.
 Embercraft Foreman:\nTakes you to Zeryphesh.\n,Đốc công Embercraft:\nĐưa bạn đến Zeryphesh.\n
-Embercraft Foreman\nTravel To Imperial Camp\n,Đốc công Embercraft\nĐi đến Imperial Camp\n
-Embercraft Foreman\nTravel To The Estherian Enclave\n,Đốc công Embercraft\nĐi đến Estherian Enclave\n
+Embercraft Foreman\nTravel To Imperial Camp\n,Đốc công Embercraft\nĐi đến Trại Đế Quốc (Imperial Camp)\n
+Embercraft Foreman\nTravel To The Estherian Enclave\n,Đốc công Embercraft\nĐi đến Thánh Địa Estherian (Estherian Enclave)\n
 Embercraft Foreman\nTravel To Zeryphesh\n,Đốc công Embercraft\nĐi đến Zeryphesh\n
 Embercraft Pilot,Phi công Embercraft
 Emberphage,Emberphage

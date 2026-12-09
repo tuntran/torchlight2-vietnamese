@@ -148,11 +148,11 @@ Attacks all foes in front of you\nwith all equipped weapons\n,Tấn công mọi 
 Aura cast on unit creation,Thi triển hào quang khi tạo đơn vị
 Aura range increases to 5 meters,Phạm vi hào quang tăng lên 5 m
 Aura range increases to 6 meters,Phạm vi hào quang tăng lên 6 m
-Blast radius increased to 5 meters. Increased Knockback.,Bán kính nổ tăng lên 5 m. Tăng đẩy lùi.
-Blast radius increased to 6 meters. Increased Knockback.,Bán kính nổ tăng lên 6 m. Tăng đẩy lùi.
-Blast radius increased to 7 meters. Increased Knockback.,Bán kính nổ tăng lên 7 m. Tăng đẩy lùi.
+Blast radius increased to 5 meters. Increased Knockback.,Bán kính nổ tăng lên 5 m. Tăng hất văng.
+Blast radius increased to 6 meters. Increased Knockback.,Bán kính nổ tăng lên 6 m. Tăng hất văng.
+Blast radius increased to 7 meters. Increased Knockback.,Bán kính nổ tăng lên 7 m. Tăng hất văng.
 Blasts a noxious cloud of poison gas around the caster,Phun đám mây khí độc quanh người thi triển
-Blasts all nearby foes with a shockwave that damages and knocks them back\n,Đánh mọi kẻ địch gần đó bằng sóng xung kích gây sát thương và đẩy lùi\n
+Blasts all nearby foes with a shockwave that damages and knocks them back\n,Đánh mọi kẻ địch gần đó bằng sóng xung kích gây sát thương và hất văng\n
 Blindness effect lasts 10 seconds,Hiệu ứng mù kéo dài 10 s
 Blindness effect lasts 11 seconds,Hiệu ứng mù kéo dài 11 s
 Blindness effect lasts 12 seconds,Hiệu ứng mù kéo dài 12 s
@@ -487,7 +487,7 @@ Influence range increased to 15 meters,Phạm vi ảnh hưởng tăng lên 15 m
 It comes back!,Nó quay lại!
 It's burning hot!,Nóng bỏng tay!
 Killed foes emit clouds of plague flies,Kẻ địch bị giết tỏa ra bầy ruồi dịch hạch
-Knockback added. Blindness extended to 5 seconds. Allows use of all weapon-based abilities.,Thêm đẩy lùi. Mù kéo dài tới 5 s. Cho phép dùng mọi kỹ năng dựa trên vũ khí.
+Knockback added. Blindness extended to 5 seconds. Allows use of all weapon-based abilities.,Thêm hất văng. Mù kéo dài tới 5 s. Cho phép dùng mọi kỹ năng dựa trên vũ khí.
 Lasts 30 seconds,Kéo dài 30 s
 Lasts 32 seconds,Kéo dài 32 s
 Lasts 34 seconds,Kéo dài 34 s
@@ -893,7 +893,7 @@ Weakened foes also do 20% less physical damage,Kẻ địch suy yếu cũng gây
 "While active, attacks cause a spectral echo to damage foes beyond their normal range, dealing 90% of the weapon's DPS.","Khi kích hoạt, đòn đánh tạo tiếng vọng ma quái gây sát thương kẻ địch ngoài tầm thường, gây 90% DPS vũ khí."
 "While active, attacks cause a spectral echo to damage foes beyond their normal range, dealing 96% of the weapon's DPS.","Khi kích hoạt, đòn đánh tạo tiếng vọng ma quái gây sát thương kẻ địch ngoài tầm thường, gây 96% DPS vũ khí."
 Wolves can strike multiple targets,Sói có thể đánh nhiều mục tiêu
-You are immune to knockback and slowing effects while casting Ravage,Bạn miễn nhiễm đẩy lùi và làm chậm khi dùng Tàn phá
+You are immune to knockback and slowing effects while casting Ravage,Bạn miễn nhiễm hất văng và làm chậm khi dùng Tàn phá
 You blast your foes with a bolt of Ember energy.,Bạn bắn kẻ địch bằng một tia năng lượng Ember.
 You call forth a targeted bolt of burning energy from the sky.,Bạn gọi một tia năng lượng cháy bỏng từ trời giáng xuống mục tiêu.
 "You cloak yourself in Ember Energy, absorbing physical damage.","Bạn khoác lên mình năng lượng Ember, hấp thụ sát thương vật lý."

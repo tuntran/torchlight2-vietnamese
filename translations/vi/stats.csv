@@ -20,7 +20,7 @@ english,vietnamese
 +[VALUE] Ice Armor,+[VALUE] Giáp băng
 +[VALUE] Ice Armor for [DURATION],+[VALUE] Giáp băng trong [DURATION]
 +[VALUE] Jauntiness,+[VALUE] Độ hoạt bát
-+[VALUE] Knockback,+[VALUE] Đẩy lùi
++[VALUE] Knockback,+[VALUE] Hất văng
 +[VALUE] Mana,+[VALUE] Mana
 +[VALUE] Mana for [DURATION],+[VALUE] Mana trong [DURATION]
 +[VALUE] Mana/sec for every monster within [VALUE4] meters,+[VALUE] Mana/s cho mỗi quái vật trong phạm vi [VALUE4] m
@@ -233,8 +233,8 @@ english,vietnamese
 -[VALUE]% Interrupt Resistance,-[VALUE]% Kháng ngắt đòn
 -[VALUE]% Interrupt chance,-[VALUE]% Tỉ lệ ngắt đòn
 -[VALUE]% Interrupt chance for [DURATION],-[VALUE]% Tỉ lệ ngắt đòn trong [DURATION]
--[VALUE]% Knock Back Resistance,-[VALUE]% Kháng đẩy lùi
--[VALUE]% Knock Back Resistance for [DURATION],-[VALUE]% Kháng đẩy lùi trong [DURATION]
+-[VALUE]% Knock Back Resistance,-[VALUE]% Kháng hất văng
+-[VALUE]% Knock Back Resistance for [DURATION],-[VALUE]% Kháng hất văng trong [DURATION]
 -[VALUE]% Mana,-[VALUE]% Mana
 -[VALUE]% Mana for [DURATION],-[VALUE]% Mana trong [DURATION]
 -[VALUE]% Mana stolen,-[VALUE]% Mana bị hút
@@ -398,8 +398,8 @@ Target Locked,Đã khóa mục tiêu
 Target Locked for [DURATION] seconds,Khóa mục tiêu trong [DURATION] s
 Time until |c00ff9933Charge|u decay increased by [VALUE] seconds,Thời gian trước khi |c00ff9933Tích lũy|u suy giảm tăng [VALUE] s
 Time until |c00ff9933Charge|u decay increased by [VALUE] seconds for [DURATION],Thời gian trước khi |c00ff9933Tích lũy|u suy giảm tăng [VALUE] s trong [DURATION]
-Time until |c00ff9933Charge|u decay reduced by [VALUE] seconds,Thời gian trước khi |c00ff9933Tích lũy|u suy giảm giảm [VALUE] s
-Time until |c00ff9933Charge|u decay reduced by [VALUE] seconds for [DURATION],Thời gian trước khi |c00ff9933Tích lũy|u suy giảm giảm [VALUE] s trong [DURATION]
+Time until |c00ff9933Charge|u decay reduced by [VALUE] seconds,|c00ff9933Tích lũy|u bắt đầu suy giảm sớm hơn [VALUE] s
+Time until |c00ff9933Charge|u decay reduced by [VALUE] seconds for [DURATION],|c00ff9933Tích lũy|u bắt đầu suy giảm sớm hơn [VALUE] s trong [DURATION]
 Transform into a [NAME] for [VALUE1ASDURATION],Biến thành [NAME] trong [VALUE1ASDURATION]
 Transform into a [NAME] permanently,Biến thành [NAME] vĩnh viễn
 Transformation time is decreased by [VALUE]%,Thời gian biến hình giảm [VALUE]%
@@ -473,8 +473,8 @@ Warps to a specific dungeon,Dịch chuyển tới một hầm ngục nhất đ�
 [VALUE]% Increased Chance to Miss,Tăng [VALUE]% tỉ lệ đánh trượt
 [VALUE]% Increased Chance to Miss for [DURATION],Tăng [VALUE]% tỉ lệ đánh trượt trong [DURATION]
 [VALUE]% Interrupt chance,[VALUE]% Tỉ lệ ngắt đòn
-[VALUE]% Knock Back Resistance,[VALUE]% Kháng đẩy lùi
-[VALUE]% Knock Back Resistance for [DURATION],[VALUE]% Kháng đẩy lùi trong [DURATION]
+[VALUE]% Knock Back Resistance,[VALUE]% Kháng hất văng
+[VALUE]% Knock Back Resistance for [DURATION],[VALUE]% Kháng hất văng trong [DURATION]
 [VALUE]% Mana stolen,Hút [VALUE]% mana
 [VALUE]% Mana stolen for [DURATION],Hút [VALUE]% mana trong [DURATION]
 [VALUE]% Resistance to Charm,[VALUE]% Kháng mê hoặc
