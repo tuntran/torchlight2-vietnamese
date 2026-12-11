@@ -444,7 +444,7 @@ Enables verbal alerts for low Mana or Health and fleeing pets,Bật cảnh báo 
 Enabling Always Show Player Names will set all other players \nto have their name visible above their head at all times.\n\nDisabling Always Show Player Names will cause them to be displayed \nonly if the Show Items Toggle is on or the Show Items Modifier button is pressed.,Bật Luôn hiện tên người chơi sẽ luôn hiển thị tên \ncủa người chơi khác trên đầu họ.\n\nTắt Luôn hiện tên người chơi thì tên chỉ hiện \nkhi bật Hiện vật phẩm hoặc khi giữ phím Hiện vật phẩm.
 Enchant,Phù phép
 Enchant Item Cost,Phí phù phép
-Enchanted,Đã phù phép
+Enchanted,Phù phép:
 Enchanter,Thợ phù phép
 "Enchanters can bestow new properties on your equipment.\n\nNot all Enchanters are the same - some can enchant an item only once, while others may do so 2 or more times.\n\nNot all Enchanters provide the same enchantments - some may even add sockets to your equipment.","Thợ phù phép có thể ban thuộc tính mới cho trang bị.\n\nMỗi thợ phù phép một khác - có người chỉ phù phép một lần, có người làm được 2 lần trở lên.\n\nHiệu ứng phù phép cũng khác nhau - có người còn thêm lỗ khảm cho trang bị."
 Enchantments,Phù phép
@@ -675,8 +675,8 @@ Left Hand Weapon Slot (Empty),Ô vũ khí tay trái (Trống)
 Left Mouse Button Attack,Tấn công bằng chuột trái
 Left hand require,Tay trái yêu cầu
 Left stick / D-pad,Cần trái / D-pad
-Legendary,Huyền thoại
-Legendary ,Huyền thoại · 
+Legendary,Huyền thoại:
+Legendary ,Huyền thoại 
 Leggings,Quần giáp
 Leggings Slot (Empty),Ô quần giáp (Trống)
 Level,Cấp
@@ -1045,8 +1045,8 @@ Randomize Pet Name,Ngẫu nhiên tên thú cưng
 Range,Tầm đánh
 Rank,Bậc
 Rank ,Bậc 
-Rare,Hiếm
-Rare ,Hiếm · 
+Rare,Hiếm:
+Rare ,Hiếm 
 Rare Fishing Hole,Hố câu hiếm
 Rate of Health naturally recovered when under \nthe character's maximum amount,Tốc độ máu tự hồi khi chưa \nđầy máu
 Rate of Mana naturally recovered when under\nthe character's maximum amount,Tốc độ mana tự hồi khi chưa\nđầy mana
@@ -1174,7 +1174,7 @@ Server Name,Tên máy chủ
 Set,Bộ
 Set Item Display Filters,Bộ lọc hiển thị vật phẩm
 Set Item:,Vật phẩm bộ:
-Set Item: ,Vật phẩm bộ: 
+Set Item: ,Vật phẩm bộ · 
 Settings,Cài đặt
 Shadow,Bóng tối
 Shadow Detail,Chi tiết bóng
@@ -1194,7 +1194,7 @@ Shift-click to Transfer,Shift-click để chuyển
 Shock Grenade,Lựu đạn điện
 Shockbolts,Tia sét
 Shopping List,Danh sách mua sắm
-Shotgonne,Shotgonne
+Shotgonne,Súng hoa cải
 Shotgonne Mastery,Tinh thông súng hoa cải
 "Should you succeed in your quest, return to me to proceed to the next |cFFEAAA15New Game Plus|u mode for more challenges.\n\n\nYou may also choose to use the |cFFA1D0FCMapworks|u to hone your skills in additional mysterious dungeons.","Nếu hoàn thành nhiệm vụ, hãy quay lại gặp ta để chuyển sang chế độ |cFFEAAA15New Game Plus|u tiếp theo với nhiều thử thách hơn.\n\n\nBạn cũng có thể dùng |cFFA1D0FCMapworks|u để rèn luyện trong các hầm ngục bí ẩn khác."
 Shoulder Armor,Giáp vai
@@ -1465,10 +1465,10 @@ Unconfirm Trade,Hủy xác nhận giao dịch
 Unequip,Tháo ra
 Unfriend,Hủy kết bạn
 Unfriend Player,Hủy kết bạn người chơi
-Unidentified,Chưa giám định
+Unidentified,Chưa giám định:
 Unidentified items may be identified by using an |cFFFFBA00identify scroll|u. Right-click on the item to identify it if and it will automatically use any identify scrolls you have.,"Vật phẩm chưa giám định có thể giám định bằng |cFFFFBA00cuộn giám định|u. Bấm chuột phải vào vật phẩm để giám định, game sẽ tự dùng cuộn giám định bạn đang có."
-Unique,Độc nhất
-Unique ,Độc nhất · 
+Unique,Độc nhất:
+Unique ,Độc nhất 
 Unknown,Không rõ
 Unknown mod: ,Mod không rõ: 
 Unlearn Spells,Xóa phép đã học

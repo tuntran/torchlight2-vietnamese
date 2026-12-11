@@ -623,7 +623,7 @@ Release a set of enchanted poison dirks which slowly seek out and pierce enemies
 Requires a Shield and any melee weapon,Cần khiên và bất kỳ vũ khí cận chiến nào
 Requires a Staff or Wand,Cần trượng hoặc đũa phép
 Requires a Wand,Cần đũa phép
-"Requires a bow, crossbow, shotgonne, or pistol","Cần cung, nỏ, shotgonne hoặc súng lục"
+"Requires a bow, crossbow, shotgonne, or pistol","Cần cung, nỏ, súng hoa cải hoặc súng lục"
 Requires a cannon,Cần đại bác
 "Requires a greataxe, greathammer, greatsword, polearm or cannon","Cần rìu lớn, búa lớn, đại kiếm, vũ khí cán dài hoặc đại bác"
 Requires a melee weapon,Cần vũ khí cận chiến
@@ -631,7 +631,7 @@ Requires a melee weapon equipped in the right hand,Cần vũ khí cận chiến 
 Requires a melee weapon in the right hand slot,Cần vũ khí cận chiến ở ô tay phải
 Requires a ranged weapon,Cần vũ khí tầm xa
 Requires a shield,Cần khiên
-Requires a shotgonne,Cần shotgonne
+Requires a shotgonne,Cần súng hoa cải
 Requires a staff,Cần trượng
 Requires an equipped shield,Cần đang trang bị khiên
 "Requires any axe, sword, hammer, staff or polearm","Cần rìu, kiếm, búa, trượng hoặc vũ khí cán dài"
