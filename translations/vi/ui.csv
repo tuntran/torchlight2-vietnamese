@@ -81,7 +81,7 @@ Aegis Skills,Kỹ năng Aegis
 After the Alchemist,Sau Alchemist
 Aggressive,Hung hăng
 All,Tất cả
-All (quantity),Tất cả (số lượng)
+All (quantity),Tất cả
 All Games,Mọi game
 All Skills,Mọi kỹ năng
 Already Looted!,Đã nhặt rồi!
@@ -896,7 +896,7 @@ Particle Detail,Chi tiết hạt
 Particle Detail sets the graphical quality of particles.\nLowering the detail improves frame rate.,Chi tiết hạt quyết định chất lượng hiệu ứng hạt.\nGiảm chi tiết sẽ tăng FPS.
 Party and Friends,Tổ đội và bạn bè
 Passive,Bị động
-Passive (skill),Bị động (kỹ năng)
+Passive (skill),Bị động
 Passive Skills,Kỹ năng bị động
 Password,Mật khẩu
 Password (Optional),Mật khẩu (tùy chọn)
@@ -1648,8 +1648,8 @@ del,del
 down arrow,mũi tên xuống
 end,end
 equipped,đang trang bị
-h,g
-h (hours),g (giờ)
+h,h
+h (hours),h
 has blocked you.,đã chặn bạn.
 has disconnected.,đã ngắt kết nối.
 has entered the area,đã vào khu vực
@@ -1663,7 +1663,7 @@ into the light,vào ánh sáng
 left arrow,mũi tên trái
 left hand,tay trái
 m,p
-m (minutes),p (phút)
+m (minutes),p
 media/ui/pieces/arbiter_charge_bar_tooltip.layout,media/ui/pieces/arbiter_charge_bar_tooltip.layout
 media/ui/pieces/berserker_charge_bar_tooltip.layout,media/ui/pieces/berserker_charge_bar_tooltip.layout
 media/ui/pieces/dexterity_rollover.layout,media/ui/pieces/dexterity_rollover.layout
@@ -1693,8 +1693,8 @@ ranged,tầm xa
 reached,đạt
 right arrow,mũi tên phải
 right hand,tay phải
-s,g
-s (seconds),s (giây)
+s,s
+s (seconds),s
 second,s
 seconds,s
 single handed melee,cận chiến một tay

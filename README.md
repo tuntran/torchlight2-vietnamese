@@ -69,6 +69,7 @@ Mọi font thay thế đều dùng SIL Open Font License 1.1 (xem `fonts/OFL-*.t
 
 - Tên vùng, địa điểm và boss: "Tên Việt (English)", ví dụ "Xưởng Cưa Bỏ Hoang (Abandoned Sawmill)". Tên riêng thuần (Estherian, Ezrohir, tên người) giữ tiếng Anh.
 - Số liệu kỹ năng và hiệu ứng viết tắt đơn vị: `s` (giây), `m` (mét), `/s` (mỗi giây trong chỉ số dạng "Máu/s"). Câu văn và lời thoại vẫn viết đầy đủ. HP/MP/XP giữ nguyên.
+- Khoá có chú thích trong ngoặc như `s (seconds)`, `All (quantity)` chỉ dịch phần trước ngoặc, vì game in nguyên bản dịch. Đồng hồ hồi chiêu trên ô kỹ năng dùng `s` (giây), `p` (phút), `h` (giờ). `tools/check_translations.py` báo lỗi nếu bản dịch còn giữ ngoặc.
 
 ## License
 
